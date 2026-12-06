@@ -123,7 +123,8 @@ def main() -> int:
     seq = testo(STATE_URL)
     ts = re.search(r"timestamp=(\S+)", seq).group(1).replace("\\:", ":")
     print(f"estratto Geofabrik: {ts}", flush=True)
-    aree_ok = (DATI / "aree_protette" / "comuni.csv").exists() and stato.get("aree_versione") == AREE_VERSIONE
+    aree_ok = (DATI / "aree_protette" / "comuni.csv").exists() and stato.get("aree_versione") == AREE_VERSIONE \
+        and (DATI / "infrastrutture" / "comuni.csv").exists()
     if stato.get("estratto") == ts and aree_ok and not os.environ.get("FORZA"):
         print("estratto già elaborato")
         return 0
@@ -202,6 +203,7 @@ def main() -> int:
         w.writerows(sorted([*k, v] for k, v in conteggi.items()))
     tot = sum(len(v) for v in per_regione.values())
     aree_protette(pbf, geoms, info)
+    elettrodotti_antenne(pbf, geoms, info)
     stato["aree_versione"] = AREE_VERSIONE
     stato.update({"estratto": ts, "punti": tot, "localita": len(localita), "elaborato": str(date.today())})
     STATO_PATH.write_text(json.dumps(stato, indent=1, ensure_ascii=False), encoding="utf-8")
@@ -281,6 +283,96 @@ def aree_protette(pbf: Path, geoms: list, info: list) -> None:
         w.writeheader()
         for i, a in enumerate(aree):
             w.writerow({**a, "comuni": " ".join(sorted(comuni_aree.get(i, [])))})
+
+
+# ------------------------------------------------------------ elettrodotti e antenne
+def elettrodotti_antenne(pbf: Path, geoms: list, info: list) -> None:
+    """Linee elettriche di alta tensione (da 100 kV in su) e antenne/ripetitori per telecomunicazioni,
+    con il riepilogo per comune (km di linee, numero di antenne)."""
+    import gzip
+    import numpy as np
+    import shapely
+    from pyproj import Transformer
+    from shapely.geometry import shape, Point
+    from shapely.strtree import STRtree
+    out = DATI / "infrastrutture"
+    out.mkdir(exist_ok=True)
+    f_pbf, f_seq = CACHE / "infra.osm.pbf", CACHE / "infra.geojsonseq"
+    subprocess.run(["osmium", "tags-filter", "--overwrite", "-o", str(f_pbf), str(pbf),
+                    "w/power=line,cable", "nw/tower:type=communication", "nw/man_made=mast,communications_tower",
+                    "n/telecom=antenna"], check=True)
+    subprocess.run(["osmium", "export", "--overwrite", "-f", "geojsonseq", "-a", "type,id", "-o", str(f_seq), str(f_pbf)],
+                   check=True)
+    tr = Transformer.from_crs("EPSG:4326", "EPSG:3035", always_xy=True)
+
+    def proietta(g):
+        return shapely.transform(g, lambda c: np.column_stack(tr.transform(c[:, 0], c[:, 1])))
+
+    def kv(v: str) -> int:
+        try:
+            return max(int(float(x)) for x in str(v).replace(",", ";").split(";") if x.strip()) // 1000
+        except ValueError:
+            return 0
+
+    linee, linee_geo, antenne = [], [], []
+    with f_seq.open(encoding="utf-8") as fh:
+        for riga in fh:
+            riga = riga.strip().lstrip("\x1e")
+            if not riga:
+                continue
+            f = json.loads(riga)
+            pr, g = f.get("properties", {}), f.get("geometry", {})
+            oid = f"{pr.get('@type', '')[:1]}{pr.get('@id', '')}"
+            if pr.get("power") in ("line", "cable") and g.get("type") in ("LineString", "MultiLineString"):
+                v = kv(pr.get("voltage", ""))
+                if v < 100:
+                    continue
+                gg = shape(g)
+                linee.append({"osm_id": oid, "tensione_kv": v, "gestore": pr.get("operator", ""),
+                              "nome": pr.get("name", ""), "interrata": "si" if pr.get("power") == "cable" else "no"})
+                linee_geo.append(gg)
+            elif pr.get("power") not in ("line", "cable"):
+                pt = punto(g)
+                if pt:
+                    antenne.append({"osm_id": oid, "lon": round(pt[0], 6), "lat": round(pt[1], 6),
+                                    "tipo": pr.get("man_made") or pr.get("telecom") or "torre",
+                                    "gestore": pr.get("operator", ""), "uso": pr.get("communication:mobile_phone") and "telefonia mobile" or pr.get("tower:type", "")})
+    print(f"elettrodotti: {len(linee)} linee >=100 kV, antenne: {len(antenne)}", flush=True)
+    # GeoJSON compresso delle linee (coordinate a 5 decimali)
+    with open(out / "elettrodotti.geojson.gz", "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as gz:
+        fc = {"type": "FeatureCollection", "features": [
+            {"type": "Feature", "properties": a, "geometry": shapely.geometry.mapping(shapely.set_precision(g, 0.00001))}
+            for a, g in zip(linee, linee_geo)]}
+        gz.write(json.dumps(fc, ensure_ascii=False, separators=(",", ":")).encode())
+    linee_p = [proietta(g) for g in linee_geo]
+    albero_l = STRtree(linee_p) if linee_p else None
+    albero_c = STRtree(geoms)
+    conta_ant = defaultdict(int)
+    for a in antenne:
+        p = Point(a["lon"], a["lat"])
+        a["codice_istat"] = ""
+        for i in albero_c.query(p):
+            if geoms[i].covers(p):
+                a["codice_istat"] = info[i][0]
+                conta_ant[info[i][0]] += 1
+                break
+    with (out / "antenne.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["osm_id", "lon", "lat", "tipo", "uso", "gestore", "codice_istat"])
+        w.writeheader()
+        w.writerows(antenne)
+    with (out / "comuni.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["codice_istat", "comune", "km_linee_alta_tensione", "tensione_max_kv", "antenne"])
+        for gc, (cod, nome, _) in zip(geoms, info):
+            km, vmax = 0.0, 0
+            if albero_l is not None:
+                gp = proietta(gc)
+                for i in albero_l.query(gp):
+                    pezzo = linee_p[i].intersection(gp)
+                    if not pezzo.is_empty:
+                        km += pezzo.length / 1000
+                        vmax = max(vmax, linee[i]["tensione_kv"])
+            w.writerow([cod, nome, round(km, 2), vmax or "", conta_ant.get(cod, 0)])
 
 if __name__ == "__main__":
     sys.exit(main())

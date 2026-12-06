@@ -27,3 +27,13 @@ Dati © OpenStreetMap contributors, licenza ODbL: chi li usa deve citare "© Ope
 | `dati/aree_protette/comuni.csv` | Per ogni comune: superficie totale, superficie in area protetta e percentuale (aree sovrapposte contate una volta), di cui parchi e riserve, nomi delle aree |
 
 Per chi compra terreni o ristruttura: in area protetta valgono vincoli edilizi e paesaggistici più stretti. Fonte: OpenStreetMap (ODbL), confini comunali Istat; superfici calcolate in proiezione equivalente (EPSG:3035). Aggiornamento insieme ai punti di interesse.
+
+## Elettrodotti e antenne
+
+| File | Contenuto |
+|---|---|
+| `dati/infrastrutture/elettrodotti.geojson.gz` | Linee elettriche di alta e altissima tensione (da 100 kV), aeree e interrate, con tensione e gestore |
+| `dati/infrastrutture/antenne.csv` | Antenne, tralicci e ripetitori per telecomunicazioni con coordinate e comune |
+| `dati/infrastrutture/comuni.csv` | Per ogni comune: km di linee ad alta tensione, tensione massima, numero di antenne |
+
+Per chi compra: la distanza da elettrodotti e ripetitori è una delle domande più frequenti. Fonte: OpenStreetMap (ODbL); la mappatura delle antenne in OSM non è completa.
