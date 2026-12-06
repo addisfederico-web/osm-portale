@@ -1,0 +1,56 @@
+chiave,valore,categoria,gruppo
+amenity,kindergarten,asilo,istruzione
+amenity,childcare,asilo nido,istruzione
+amenity,school,scuola,istruzione
+amenity,college,scuola superiore,istruzione
+amenity,university,università,istruzione
+amenity,library,biblioteca,istruzione
+amenity,pharmacy,farmacia,salute
+amenity,hospital,ospedale,salute
+amenity,clinic,ambulatorio,salute
+amenity,doctors,medico,salute
+amenity,dentist,dentista,salute
+amenity,veterinary,veterinario,salute
+shop,supermarket,supermercato,spesa
+shop,convenience,alimentari,spesa
+shop,bakery,panificio,spesa
+shop,butcher,macelleria,spesa
+shop,greengrocer,frutta e verdura,spesa
+shop,mall,centro commerciale,spesa
+shop,department_store,grande magazzino,spesa
+amenity,marketplace,mercato,spesa
+amenity,restaurant,ristorante,ristorazione
+amenity,cafe,bar caffetteria,ristorazione
+amenity,bar,bar,ristorazione
+amenity,pub,pub,ristorazione
+amenity,fast_food,fast food,ristorazione
+amenity,ice_cream,gelateria,ristorazione
+amenity,bank,banca,servizi
+amenity,atm,bancomat,servizi
+amenity,post_office,ufficio postale,servizi
+amenity,townhall,municipio,servizi
+amenity,police,polizia carabinieri,servizi
+amenity,fire_station,vigili del fuoco,servizi
+amenity,fuel,distributore carburante,servizi
+amenity,charging_station,ricarica auto elettriche,servizi
+amenity,place_of_worship,luogo di culto,servizi
+leisure,park,parco,tempo libero
+leisure,playground,parco giochi,tempo libero
+leisure,dog_park,area cani,tempo libero
+leisure,sports_centre,centro sportivo,tempo libero
+leisure,fitness_centre,palestra,tempo libero
+leisure,swimming_pool,piscina,tempo libero
+leisure,stadium,stadio,tempo libero
+leisure,marina,porto turistico,tempo libero
+amenity,cinema,cinema,tempo libero
+amenity,theatre,teatro,tempo libero
+natural,beach,spiaggia,tempo libero
+leisure,beach_resort,stabilimento balneare,tempo libero
+railway,station,stazione ferroviaria,trasporti
+railway,halt,fermata ferroviaria,trasporti
+station,subway,stazione metro,trasporti
+railway,tram_stop,fermata tram,trasporti
+amenity,bus_station,autostazione,trasporti
+amenity,ferry_terminal,porto passeggeri,trasporti
+aeroway,aerodrome,aeroporto,trasporti
+amenity,bicycle_rental,bike sharing,trasporti
