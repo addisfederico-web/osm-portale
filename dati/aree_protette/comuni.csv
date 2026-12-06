@@ -3388,7 +3388,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 028057,Montegrotto Terme,15.593,8.558,54.89,8.558,54.89,1,Parco dei Colli Euganei
 028058,Noventa Padovana,6.949,0.0,0.0,0.0,0.0,0,
 028059,Ospedaletto Euganeo,21.423,0.0,0.0,0.0,0.0,0,
-028060,Padova,92.77,0.21,0.23,0.0,0.0,1,Padua’s fourteenth-century fresco cycles
+028060,Padova,92.77,0.0,0.0,0.0,0.0,0,
 028061,Pernumia,13.533,0.056,0.42,0.056,0.42,1,Parco dei Colli Euganei
 028062,Piacenza d'Adige,18.191,0.0,0.0,0.0,0.0,0,
 028063,Piazzola sul Brenta,40.532,0.0,0.0,0.0,0.0,0,
@@ -3803,7 +3803,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 036020,Marano sul Panaro,45.392,2.06,4.54,2.06,4.54,6,IT4040003 - SIC-ZPS - Sassi di Roccamalatina e di Sant’Andrea | Parco regionale Sassi di Roccamalatina e di Sant’Andrea
 036021,Medolla,27.026,0.041,0.15,0.041,0.15,1,Area di riequilibrio ecologico San Matteo
 036022,Mirandola,137.124,27.129,19.78,27.129,19.78,1,IT4040014 - ZPS - Valli Mirandolesi
-036023,Modena,183.161,2.84,1.55,2.833,1.55,7,"Area di riequilibrio ecologico Area boscata di Marzaglia | Area di riequilibrio ecologico Fontanile di Montale | Casse di espansione Fiume Panaro | Cattedrale, Torre Civica e Piazza Grande | IT4030011 - SIC-ZPS - Casse di espansione del Secchia | Riserva naturale della Cassa di espansione del fiume Secchia | Zona di protezione ambientale Tiepido"
+036023,Modena,183.161,2.833,1.55,2.833,1.55,6,Area di riequilibrio ecologico Area boscata di Marzaglia | Area di riequilibrio ecologico Fontanile di Montale | Casse di espansione Fiume Panaro | IT4030011 - SIC-ZPS - Casse di espansione del Secchia | Riserva naturale della Cassa di espansione del fiume Secchia | Zona di protezione ambientale Tiepido
 036024,Montecreto,31.42,1.845,5.87,1.845,5.87,2,"Monte Cimone, Libro Aperto, Lago di Pratignano"
 036025,Montefiorino,45.262,1.288,2.85,1.288,2.85,1,IT4040006 - SIC - Poggio Dragone
 036026,Montese,80.377,0.0,0.0,0.0,0.0,0,
@@ -4515,10 +4515,10 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 056018,Castiglione in Teverina,20.489,0.007,0.04,0.007,0.04,1,SIC Calanchi Civita di Bagnoregio
 056019,Celleno,23.923,0.0,0.0,0.0,0.0,0,
 056020,Cellere,37.381,0.0,0.0,0.0,0.0,0,
-056021,Civita Castellana,83.946,0.039,0.05,0.039,0.05,1,Falerii Novi
+056021,Civita Castellana,83.946,0.0,0.0,0.0,0.0,0,
 056022,Civitella d'Agliano,32.617,5.145,15.77,5.145,15.77,2,Oasi del Lago di Alviano | SIC Calanchi Civita di Bagnoregio
 056023,Corchiano,33.624,1.884,5.6,1.884,5.6,2,Forre di Corchiano | Monumento Naturale Pian Sant'Angelo
-056024,Fabrica di Roma,34.607,0.276,0.8,0.227,0.66,2,Falerii Novi
+056024,Fabrica di Roma,34.607,0.05,0.14,0.0,0.0,1,
 056025,Faleria,25.838,0.054,0.21,0.054,0.21,2,Parco Regionale Valle del Treja | SIC Fosso Cerreto
 056026,Farnese,52.5,25.782,49.11,25.782,49.11,2,Riserva Naturale Selva del Lamone | SIC Selva del Lamone
 056027,Gallese,36.564,1.201,3.28,1.184,3.24,2,Monumento Naturale Pian Sant'Angelo | Via Guglielmo Marconi
@@ -4718,7 +4718,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 058088,Rocca Priora,28.547,26.392,92.45,26.392,92.45,2,Monumento naturale Madonna della Neve | Parco Regionale dei Castelli Romani
 058089,Rocca Santo Stefano,9.782,0.0,0.0,0.0,0.0,0,
 058090,Roiate,10.466,0.0,0.0,0.0,0.0,0,
-058091,Roma,1287.084,415.431,32.28,407.932,31.69,35,"Area Residenziale ""Santa Cornelia"" | Centro Habitat Mediterraneo | Cimitero Militare Francese | Dune Di Castel Porziano e Capocotta | Monumento Naturale Parco della Cellulosa | Monumento Naturale di Galeria Antica | Monumento naturale di Mazzalupetto – Quarto degli Ebrei | Oasi LIPU Castel di Guido - Alta fruibilità | Oasi LIPU Castel di Guido - Bassa Fruibilità | Ostia Antica | Parco Agricolo di Casal del Marmo | Parco Naturale Regionale Appia Antica | Parco Naturale Regionale di Bracciano - Ma"
+058091,Roma,1287.084,415.431,32.28,407.932,31.69,33,"Area Residenziale ""Santa Cornelia"" | Centro Habitat Mediterraneo | Cimitero Militare Francese | Dune Di Castel Porziano e Capocotta | Monumento Naturale Parco della Cellulosa | Monumento Naturale di Galeria Antica | Monumento naturale di Mazzalupetto – Quarto degli Ebrei | Oasi LIPU Castel di Guido - Alta fruibilità | Oasi LIPU Castel di Guido - Bassa Fruibilità | Parco Agricolo di Casal del Marmo | Parco Naturale Regionale Appia Antica | Parco Naturale Regionale di Bracciano - Martignano | Parc"
 058092,Roviano,8.437,0.0,0.0,0.0,0.0,0,
 058093,Sacrofano,28.445,23.477,82.54,23.477,82.54,1,Parco regionale di Veio
 058094,Sambuci,8.576,0.433,5.05,0.0,0.0,1,Basso corso del Rio Fiumicino
@@ -4747,7 +4747,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 058117,Ardea,71.994,0.0,0.0,0.0,0.0,0,
 058118,Ciampino,13.353,0.522,3.91,0.522,3.91,1,Parco Naturale Regionale Appia Antica
 058119,San Cesareo,23.235,0.143,0.61,0.143,0.61,1,Parco Regionale dei Castelli Romani
-058120,Fiumicino,214.31,78.66,36.7,78.66,36.7,9,Oasi WWF Bosco Foce dell'Arrone | Oasi WWF di Macchiagrande | Ostia Antica | Riserva Naturale Statale Litorale Romano | Riserva Naturale Statale del Litorale Romano
+058120,Fiumicino,214.31,78.66,36.7,78.66,36.7,8,Oasi WWF Bosco Foce dell'Arrone | Oasi WWF di Macchiagrande | Riserva Naturale Statale Litorale Romano | Riserva Naturale Statale del Litorale Romano
 058122,Fonte Nuova,20.078,4.955,24.68,0.42,2.09,2,Riserva Naturale Nomentum | Riserva Naturale della Marcigliana
 059001,Aprilia,178.072,0.0,0.0,0.0,0.0,0,
 059002,Bassiano,32.082,0.0,0.0,0.0,0.0,0,
@@ -5622,7 +5622,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 068042,Tocco da Casauria,29.408,9.758,33.18,9.758,33.18,1,Parco Nazionale della Majella
 068043,Torre de' Passeri,5.895,0.0,0.0,0.0,0.0,0,
 068044,Turrivalignani,6.189,0.0,0.0,0.0,0.0,0,
-068045,Vicoli,9.131,0.1,1.09,0.0,0.0,1,Parco territoriale attrezzato di Vicoli
+068045,Vicoli,9.131,0.0,0.0,0.0,0.0,0,
 068046,Villa Celiera,13.162,8.622,65.5,8.622,65.5,1,Parco Nazionale del Gran Sasso e Monti della Laga
 069001,Altino,15.223,0.608,3.99,0.608,3.99,1,Riserva Naturale Regionale Lago di Serranella
 069002,Archi,28.396,0.0,0.0,0.0,0.0,0,
@@ -6810,7 +6810,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 086011,Leonforte,84.216,0.387,0.46,0.387,0.46,1,Riserva naturale orientata Monte Altesina
 086012,Nicosia,216.928,7.126,3.28,7.126,3.28,2,Parco dei Nebrodi | Riserva naturale orientata Monte Altesina
 086013,Nissoria,61.759,0.0,0.0,0.0,0.0,0,
-086014,Piazza Armerina,303.287,4.94,1.63,4.877,1.61,2,Riserva Naturale Orientata Rossomanno-Grottascura-Bellia | Villa Romana del Casale
+086014,Piazza Armerina,303.287,4.877,1.61,4.877,1.61,1,Riserva Naturale Orientata Rossomanno-Grottascura-Bellia
 086015,Pietraperzia,118.241,0.0,0.0,0.0,0.0,0,
 086016,Regalbuto,169.784,0.0,0.0,0.0,0.0,0,
 086017,Sperlinga,59.116,0.0,0.0,0.0,0.0,0,
@@ -7196,7 +7196,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 098028,Graffignana,10.683,0.054,0.51,0.054,0.51,1,Parco della Collina di San Colombano
 098029,Guardamiglio,10.441,1.033,9.89,0.0,0.0,1,Zona di protezione speciale
 098030,Livraga,12.307,0.0,0.0,0.0,0.0,0,
-098031,Lodi,41.124,13.269,32.27,13.257,32.24,3,Parco Adda Sud | Parco del Fiume Tormo
+098031,Lodi,41.124,13.257,32.24,13.257,32.24,2,Parco Adda Sud | Parco del Fiume Tormo
 098032,Lodi Vecchio,16.547,0.491,2.97,0.491,2.97,1,Parco dei Sillari
 098033,Maccastorna,5.438,5.438,100.0,5.438,100.0,1,Parco Adda Sud
 098034,Mairago,11.186,0.768,6.87,0.768,6.87,1,Parco Adda Sud
@@ -7675,7 +7675,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 115010,Baradili,5.642,0.0,0.0,0.0,0.0,0,
 115011,Baratili San Pietro,6.006,0.0,0.0,0.0,0.0,0,
 115012,Baressa,12.547,0.0,0.0,0.0,0.0,0,
-115013,Bauladu,23.918,0.019,0.08,0.0,0.0,1,Area Archeologica Pidighi
+115013,Bauladu,23.918,0.0,0.0,0.0,0.0,0,
 115014,Bidonì,11.784,0.0,0.0,0.0,0.0,0,
 115015,Bonarcado,28.208,0.0,0.0,0.0,0.0,0,
 115016,Boroneddu,4.723,0.0,0.0,0.0,0.0,0,
@@ -7710,7 +7710,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 115045,Oristano,84.636,0.0,0.0,0.0,0.0,0,
 115046,Palmas Arborea,39.482,0.0,0.0,0.0,0.0,0,
 115047,Pau,13.893,0.0,0.0,0.0,0.0,0,
-115048,Paulilatino,104.408,2.231,2.14,2.231,2.14,2,Cantiere Forestale di Paulilatino | Parco Archeologico Santa Cristina
+115048,Paulilatino,104.408,2.09,2.0,2.09,2.0,1,Cantiere Forestale di Paulilatino
 115049,Pompu,5.387,0.0,0.0,0.0,0.0,0,
 115050,Riola Sardo,47.974,0.0,0.0,0.0,0.0,0,
 115051,Ruinas,30.61,0.0,0.0,0.0,0.0,0,
@@ -7721,7 +7721,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 115056,Santa Giusta,69.507,0.0,0.0,0.0,0.0,0,
 115057,Santu Lussurgiu,99.985,0.0,0.0,0.0,0.0,0,
 115058,Scano di Montiferro,60.511,0.008,0.01,0.008,0.01,1,Sa Roda Manna
-115059,Sedilo,68.573,3.058,4.46,2.936,4.28,3,Area Archeologica di Iloi | Area Archeologica di Ispiluncas | Cantiere Forestale Omodeo-Sedilo
+115059,Sedilo,68.573,2.936,4.28,2.936,4.28,1,Cantiere Forestale Omodeo-Sedilo
 115060,Seneghe,57.854,0.0,0.0,0.0,0.0,0,
 115061,Senis,16.251,0.0,0.0,0.0,0.0,0,
 115062,Sennariolo,15.85,0.0,0.0,0.0,0.0,0,
@@ -7733,9 +7733,9 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 115068,Sini,8.859,0.254,2.86,0.0,0.0,1,La Giara
 115069,Siris,6.074,0.0,0.0,0.0,0.0,0,
 115070,Soddì,5.497,0.0,0.0,0.0,0.0,0,
-115071,Solarussa,31.79,0.126,0.4,0.004,0.01,2,Area Archeologica Pidighi | Cantiere Forestale di Paulilatino
+115071,Solarussa,31.79,0.004,0.01,0.004,0.01,1,Cantiere Forestale di Paulilatino
 115072,Sorradile,26.504,1.619,6.11,1.619,6.11,1,Cantiere Forestale Omodeo-Sedilo
-115073,Suni,47.338,0.005,0.01,0.0,0.0,1,"Suni, area del Nuraddeo"
+115073,Suni,47.338,0.0,0.0,0.0,0.0,0,
 115074,Tadasuni,5.154,0.0,0.0,0.0,0.0,0,
 115075,Terralba,49.772,0.0,0.0,0.0,0.0,0,
 115076,Tinnura,3.83,0.0,0.0,0.0,0.0,0,
@@ -7849,7 +7849,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 118046,Sant'Andrea Frius,36.126,0.0,0.0,0.0,0.0,0,
 118047,Sarroch,68.381,0.0,0.0,0.0,0.0,0,
 118048,Selargius,26.697,0.0,0.0,0.0,0.0,0,
-118049,Selegas,20.304,0.0,0.0,0.0,0.0,1,Parco Archeologico Suelli
+118049,Selegas,20.304,0.0,0.0,0.0,0.0,0,
 118050,Senorbì,34.756,0.0,0.0,0.0,0.0,0,
 118051,Serdiana,55.493,0.0,0.0,0.0,0.0,0,
 118052,Serri,19.116,0.0,0.0,0.0,0.0,0,
@@ -7860,7 +7860,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 118058,Sinnai,224.254,100.825,44.96,100.825,44.96,6,Area Marina Protetta di Capo Carbonara | Cantiere forestale Mont'Arrubiu Villasalto | Cantiere forestale Monte Genis | Monti dei Sette Fratelli | Zona di Protezione Speciale Capo Carbonara
 118059,Siurgus Donigala,76.18,0.0,0.0,0.0,0.0,0,
 118060,Soleminis,12.885,0.0,0.0,0.0,0.0,0,
-118061,Suelli,19.299,0.023,0.12,0.023,0.12,1,Parco Archeologico Suelli
+118061,Suelli,19.299,0.0,0.0,0.0,0.0,0,
 118063,Ussana,32.826,0.0,0.0,0.0,0.0,0,
 118064,Uta,134.668,0.0,0.0,0.0,0.0,0,
 118065,Vallermosa,61.616,0.0,0.0,0.0,0.0,0,

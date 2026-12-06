@@ -85,7 +85,6 @@ w28192702,,protected_area,,no,,,,0.563,015105 015206
 w28192905,Garzaia di Porta Chiossa,nature_reserve,,si,,https://www.regione.lombardia.it/wps/portal/istituzionale/HP/DettaglioRedazionale/scopri-la-lombardia/ambiente/riserve-naturali/fascia-di-pianura/garzaia-di-porta-chiossa,,0.054,018141
 w28574336,Parco dei Mulini,protected_area,,no,,,,0.008,052030
 w28590906,Oasi degli stagni di Casale “Alberto Carta”,nature_reserve,,si,WWF,https://www.wwf-vicenza-padova.it/oasi-stagni-di-casale/,,0.233,024116
-w29241538,"Cattedrale, Torre Civica e Piazza Grande","The Cathedral, Torre Civica 827 Italy C(i)(ii)(iii)(iv) and Piazza Grande, Modena",22,no,,,,0.007,036023
 w30377004,Olla e Boschetti Località Spinedo,nature_reserve,,si,,,,0.087,093013 093041
 w31233387,Riserva della Biosfera UNESCO,nature_reserve,,si,,,,2.207,059024 059032
 w31233408,,nature_reserve,,si,,,,0.04,059024
@@ -371,7 +370,6 @@ w142699653,Riserva naturale del Lago di Sibolla,protected_area,4,si,,,Q979004,0.
 w143737288,Isola della Scuola,,,no,,,,0.001,011022
 w145819287,,protected_area,,no,,,,0.291,037008
 w145820813,,protected_area,,no,,,,0.33,037008
-w146021538,Parco Archeologico Santa Cristina,protected_area,22,si,,https://pozzosantacristina.com,Q2222846,0.141,115048
 w146780755,Parco Archeologico Palmintelli,protected_area,,no,,,,0.013,085004
 w146789089,Parco Monte Serra,nature_reserve,,si,,,,0.269,087053
 w147351884,,Proprieta Moratelli,,no,,,,0.001,022089
@@ -808,7 +806,6 @@ w303152950,Riserva naturale Paludi di Ostiglia,nature_reserve,,si,Regione Lombar
 w303250433,Parco Regionale dell'Olivo di Venafro,nature_reserve,,si,,https://www.parcodellolivodivenafro.eu/,Q3895727,5.954,094018 094050 094052
 w303330962,Isola Boschina,Riserva Nationale,4,si,,,Q55646468,0.423,020038
 w304256576,,protected_area,,no,,,,0.017,021094
-w304804695,Villa Romana del Casale,protected_area,22,no,,https://www.villaromanadelcasale.it/,Q505617,0.062,086014
 w306165164,Riserva Naturale Paludi di Ostiglia,Riserva Naturale,5,si,Com. di Ostiglia,https://www.paludidiostiglia.it/,Q3892846,1.056,020038 020062 023037
 w306656790,Valle Cupa,nature_reserve,,si,,,,1.016,079043 079129
 w307134950,Dune di Marinella SIC IT9320100,nature_reserve,,si,,,,0.748,101007 101008
@@ -819,8 +816,6 @@ w309607712,Riserva Naturale dell'Isolone di Bertolla,nature_reserve,,si,,,Q16596
 w314391597,Riserva Naturale Regionale Monte San Vicino e Canfaito,protected_area,4,si,,http://www.riservamontesanvicino.it/,Q55710849,19.521,042013 043002 043020 043024 043040 043047
 w314638039,Parco Regionale Gola della Rossa e Frasassi,protected_area,2,si,,https://parcogolarossa.it/,Q3895681,101.139,042003 042013 042017 042020 042047 043040
 w318725672,Parco Regionale del Monte Cucco,protected_area,2,si,,https://www.discovermontecucco.it/,Q3895495,106.627,041008 041018 041061 042017 042044 054016 054019 054046 054049
-w318988067,Parco Archeologico Suelli,protected_area,22,si,,,,0.023,118049 118061
-w320421934,Area Archeologica Pidighi,protected_area,22,no,,,,0.142,115013 115071
 r2992269,Parco Naturale Regionale delle Serre,protected_area,2,si,,https://www.parcodelleserre.it/,Q3895683,179.287,079008 079018 079042 079061 079116 079117 079123 079148 080010 080075 080092 102001 102002 102004 102010 102014 102016 102020 102022 102023 102024 102027 102028 102029 102037 102038 102039 102041
 r3174626,Parco Regionale del Partenio,protected_area,2,si,,,Q3895740,149.538,061004 061075 062005 062032 062047 062048 063065 064007 064010 064025 064049 064054 064065 064067 064073 064076 064080 064083 064091 064100 064103 064105
 w320634692,Biotopo La Rupe,protected_area,4,si,,http://www.areeprotette.provincia.tn.it/riserve_provinciali/biotopi_riserve/-riserve_provinciali/pagina28.html,Q47510835,0.4,022117 022251
@@ -828,8 +823,6 @@ w323664282,Bosco di Suzzara,oasi,5,si,WWF,https://www.wwf.it/oasi/lombardia/bosc
 r2690711,Montemarcello - Magra,Area Protetta Regionale,2,si,,,,9.33,011001 011002 011016
 r2690713,Parco Regionale Montemarcello - Magra,Area Protetta Regionale,2,si,,,,7.431,011001 011016
 r3164710,Parco Nazionale del Gran Sasso e Monti della Laga,national_park,,si,,https://www.gransassolagapark.it/,Q1027914,1433.702,044001 044006 057001 057002 066008 066009 066013 066014 066016 066019 066021 066024 066026 066030 066049 066056 066060 066072 066088 066091 066104 067003 067008 067012 067017 067022 067023 067024 067026 067028 067034 067036 067043 067045 067046 068004 068005 068008 068009 068014 068016 068019 068023 068029 068033 068046
-w329420709,Area Archeologica di Iloi,protected_area,22,no,,,Q19284053,0.037,115059
-w329420710,Area Archeologica di Ispiluncas,protected_area,22,no,,,Q24933079,0.085,115059
 w329441773,Fondo chiuso ENEL,nature_reserve,,si,,,,0.341,089021
 w329848840,Saline di Augusta,nature_reserve,,si,,,,0.272,089001
 w329993756,Cantiere Forestale di Paulilatino,nature_reserve,,si,Ente Foreste: Servizio Territoriale di Oristano,,,2.156,115048 115071 115087
@@ -995,7 +988,6 @@ w423650043,Diga Foranea,,,no,,,,0.033,
 r6308876,Biotopo Taio,protected_area,,si,,,Q3640245,0.036,022128 022224
 w424752671,,nature_reserve,,si,,,,0.002,056050
 w425567685,Parco delle Roggie,parco locale di interesse sovracomunale,5,si,,,,5.128,012026 015007 015038 015041 015062 015099 015131
-w428308060,"Suni, area del Nuraddeo",protected_area,22,no,,http://www.sardegnacultura.it/j/v/253?s=20569&v=2&c=2489&c1=2125&t=1,Q55386324,0.005,115073
 w428705754,,,,no,,,,0.024,015229
 w428705755,,,,no,,,,0.021,015179
 w428705756,,,,no,,,,0.012,015176 015229
@@ -1865,7 +1857,6 @@ w825050020,,,,no,,,,0.002,049009
 w830680339,ZPS Fiume Mignone (basso corso),Direttiva 92/43/CEE (Habitat),97,si,Ministero dell'Ambiente,https://www.regione.lazio.it/binary/rl_ambiente/tbl_contenuti/cartografia/Roma/IT6030001.PDF,Q3312885,0.897,056037 056050 058004 058105
 w830736769,Oasi a libera evoluzione,nature_reserve,,si,,,,0.002,037006 037054
 r7641531,Parco Agricolo Nord Est,parco locale di interesse sovracomunale,5,si,,https://www.parcoagricolonordest.it/,,29.618,015014 015040 015044 015051 015070 015106 015108 015114 015136 015172 097044 097061 097091 108001 108002 108006 108007 108013 108016 108017 108031 108036 108038 108042 108044 108050 108051 108052 108053 108055
-w833638438,,protected_area,22,no,,,,0.012,098031
 w836492837,Monte Falco - Poggio Piancancelli,Riserva Naturale Integrale,1,si,,,,0.355,040043 048039 051041
 w838221519,"Parco Naturale Regionale ""Molentargius-Saline""",protected_area,,si,,https://www.parcomolentargius.it/index.php,,14.563,118006 118038 118039
 r9645619,Parco del Mincio,nature_reserve,,si,,,Q3364637,158.288,020003 020016 020021 020026 020030 020033 020036 020044 020045 020051 020052 020055 020064 020070 020071 023059 023089
@@ -2176,7 +2167,6 @@ r15689677,Area naturale protetta di interesse locale Serpentine di Pieve Santo S
 w1160184962,Area naturale protetta di interesse locale Nuclei Taxus Baccata di Pratieghi,protected_area,5,si,,,Q3622055,0.771,051003
 w1161174903,Area Naturalistica del Monte Nieddu,nature_reserve,,si,Comune Di San Teodoro;Sardegna Foreste,,,5.601,113019 113021
 r2367196,Biotopo La Rocchetta,nature_reserve,,si,,,Q3640212,0.859,022037 022074 022180 022181 022200
-r15824763,Ostia Antica,protected_area,22,no,,https://ostiaantica.cultura.gov.it/,Q1012797,0.653,058091 058120
 w1174402346,,nature_reserve,,si,,,,0.009,022049
 r6417656,Riserva naturale di Monterufoli-Caselli,protected_area,,si,,,Q3936788,49.696,049001 049006 050019 050021 050027
 r2133163,Parco naturale costiero di Rimigliano,protected_area,,si,Parchi della Val di Cornia,,Q3895630,1.853,049018
@@ -2299,7 +2289,6 @@ w1276211911,Oasi Zegna,Area protetta,,si,,,Q3880397,23.58,096005 096008 096009 0
 w1276213965,Riserva Naturale Coturelle - Piccione,Riserva Naturale Biogenetica,,si,Reparto Carabinieri Biodiversità Catanzaro,,Q3936552,5.777,079002 079146 079157
 w1276225669,Riserva Naturale Gallopane,Riserva Naturale Biogenetica,,si,Reparto Carabinieri Biodiversità Cosenza,,Q3936587,2.039,078068
 r17233072,Valle Campo,,,no,,,,14.466,038006
-r17540484,Falerii Novi,protected_area,22,si,,,Q1436362,0.266,056021 056024
 w1278405563,,,,no,,,,0.05,056024
 w1278839139,Riserva Naturale Poverella - Villaggio Mancuso,Riserva Naturale Biogenetica,,si,Reparto Carabinieri Biodiversità Catanzaro,,Q3936704,11.247,079002 079146
 r17546164,Riserva Naturale Golia - Corvo,Riserva Naturale Biogenetica,,si,Reparto Carabinieri Biodiversità Cosenza,,Q3936591,3.665,078068 078143
@@ -2315,7 +2304,6 @@ r2690712,Montemarcello - Magra,Area Protetta Regionale,2,si,,,Q1970547,19.113,01
 r17737604,Biotop Langmoos,Biotop,4,si,,,,0.014,021059
 w1293759919,,nature_reserve,,si,,,,0.122,109006
 w1295397372,Riserva orientata Monte Mottac,nature_reserve,4,si,,,Q3936640,24.865,103011 103023 103029 103041 103057 103062 103068
-r17759647,Parco archeologico del Colosseo,protected_area,22,no,,,Q108436146,0.784,058091
 w1295740690,,protected_area,,no,,,,0.784,058091
 r7166507,Macchia di Gattaceca e Macchia del Barco,protected_area,,si,Città Metropolitana di Roma Capitale - Servizio Aree protette e parchi regionali,,Q3936626,9.32,058059 058065 058098
 r6247108,Parco Naturale Regionale di Bracciano - Martignano,protected_area,2,si,Parco Naturale Regionale di Bracciano - Martignano,https://www.parcobracciano.it/,Q3895674,168.815,056005 056038 056039 056041 056049 058005 058013 058015 058054 058091 058107
@@ -2443,7 +2431,6 @@ r10906803,Riserva Naturale Basso Merse,protected_area,4,si,,,Q3936517,16.413,052
 w1360760906,,protected_area,,no,,,,0.002,082053
 w1360977084,Monumento Naturale Valle Sant'Angelo,nature_monument,3,si,Comune di Morolo,,,1.408,060045 060076
 r12869559,Monti del Gennargentu,Direttiva 92/43/CEE (Habitat),97,si,,,,447.675,114001 114010 114013 114014 114035 114042 114045 114051 116001 116006 116013 116021 116022 116023 118040
-r18755228,Padua’s fourteenth-century fresco cycles,protected_area,22,no,,https://www.padovaurbspicta.org,,0.21,028060
 w1363117592,Molina di Ledro,protected_area,,no,,https://whc.unesco.org/en/list/1363/maps/,,0.009,022229
 w1363117804,Peschiera del Garda,protected_area,,no,,https://whc.unesco.org/en/list/1533/maps/,,0.388,023059
 w1363118502,Bergamo,protected_area,,no,,https://whc.unesco.org/en/list/1533/maps/,,1.27,016024
@@ -2642,7 +2629,6 @@ w1552027649,Riserva Naturale Regionale “Foce Volturno-Costa di Licola”,natur
 w1552027650,Riserva Naturale Regionale “Foce Volturno-Costa di Licola”,nature_reserve,,si,,,,2.286,061027
 w1552032253,Riserva Naturale Regionale “Foce Volturno-Costa di Licola”,nature_reserve,,si,,,,0.535,061027 063034
 r957103,Riserva Naturale Selva del Circeo,nature_reserve,,si,,,,29.714,059024
-w1552489506,Parco territoriale attrezzato di Vicoli,protected_area,24,no,Comune di Vicoli,,,0.1,068045
 w1552942109,Parco Interregionale Sasso Simone e Simoncello,protected_area,2,si,Ente Parco Sasso Simone e Simoncello,https://parcosimone.it/,,47.834,041005 041009 041017 041047 041048 051035 099024 099030
 r5172172,Parco naturale dell'Adamello-Brenta,parco regionale,,si,,,Q769604,620.712,017148 017175 022005 022018 022029 022037 022042 022052 022062 022064 022074 022093 022112 022114 022120 022131 022137 022138 022143 022179 022180 022181 022182 022184 022199 022213 022228 022231 022232 022233 022242 022244 022246 022247 022249
 r3527653,"IT4040005 - SIC-ZPS - Alpesigola, Sasso Tignoso e Monte Cantiere",geomorphological,5,si,Provincia di Modena,https://ambiente.regione.emilia-romagna.it/parchi-natura2000/rete-natura-2000/siti/it4040005,Q55443037,38.479,036016 036018 036029 036031 036035
