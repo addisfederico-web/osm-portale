@@ -1,4 +1,4 @@
-# osm-portale-immobiliare
+# osm-portale
 
 Punti di interesse e località da OpenStreetMap, assegnati al comune Istat, aggiornati ogni mese.
 
