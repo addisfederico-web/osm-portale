@@ -18,3 +18,12 @@ Gruppi: istruzione, salute, spesa, ristorazione, servizi, tempo libero, trasport
 Ogni mese il giorno 2 il workflow scarica l'estratto italiano di Geofabrik, filtra gli oggetti con osmium, calcola un punto per ogni oggetto (il centro per aree ed edifici) e assegna il comune con i confini Istat.
 
 Dati © OpenStreetMap contributors, licenza ODbL: chi li usa deve citare "© OpenStreetMap contributors".
+
+## Aree protette
+
+| File | Contenuto |
+|---|---|
+| `dati/aree_protette/aree.csv` | Parchi nazionali e regionali, riserve naturali, siti Natura 2000 e altre aree protette: nome, tipo, classe di protezione, ente gestore, superficie, comuni interessati |
+| `dati/aree_protette/comuni.csv` | Per ogni comune: superficie totale, superficie in area protetta e percentuale (aree sovrapposte contate una volta), di cui parchi e riserve, nomi delle aree |
+
+Per chi compra terreni o ristruttura: in area protetta valgono vincoli edilizi e paesaggistici più stretti. Fonte: OpenStreetMap (ODbL), confini comunali Istat; superfici calcolate in proiezione equivalente (EPSG:3035). Aggiornamento insieme ai punti di interesse.

@@ -26,7 +26,7 @@ import re
 import subprocess
 import sys
 import zipfile
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
@@ -122,7 +122,8 @@ def main() -> int:
     seq = testo(STATE_URL)
     ts = re.search(r"timestamp=(\S+)", seq).group(1).replace("\\:", ":")
     print(f"estratto Geofabrik: {ts}", flush=True)
-    if stato.get("estratto") == ts and not os.environ.get("FORZA"):
+    aree_ok = (DATI / "aree_protette" / "comuni.csv").exists()
+    if stato.get("estratto") == ts and aree_ok and not os.environ.get("FORZA"):
         print("estratto già elaborato")
         return 0
     cat = list(csv.DictReader(open("categorie.csv", encoding="utf-8")))
@@ -199,11 +200,83 @@ def main() -> int:
         w.writerow(["codice_istat", "comune", "categoria", "numero"])
         w.writerows(sorted([*k, v] for k, v in conteggi.items()))
     tot = sum(len(v) for v in per_regione.values())
+    aree_protette(pbf, geoms, info)
     stato.update({"estratto": ts, "punti": tot, "localita": len(localita), "elaborato": str(date.today())})
     STATO_PATH.write_text(json.dumps(stato, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"punti di interesse: {tot} | località: {len(localita)}")
     return 0
 
+
+
+# ------------------------------------------------------------ aree protette
+def aree_protette(pbf: Path, geoms: list, info: list) -> None:
+    """Parchi nazionali e regionali, riserve, aree Natura 2000 e altre aree protette mappate in
+    OpenStreetMap; per ogni comune la superficie protetta (aree sovrapposte contate una volta)."""
+    import shapely
+    from pyproj import Transformer
+    from shapely.geometry import shape
+    from shapely.strtree import STRtree
+    out = DATI / "aree_protette"
+    out.mkdir(exist_ok=True)
+    f_pbf, f_seq = CACHE / "aree.osm.pbf", CACHE / "aree.geojsonseq"
+    subprocess.run(["osmium", "tags-filter", "--overwrite", "-o", str(f_pbf), str(pbf),
+                    "wr/boundary=protected_area,national_park", "wr/leisure=nature_reserve"], check=True)
+    subprocess.run(["osmium", "export", "--overwrite", "-f", "geojsonseq", "--geometry-types=polygon",
+                    "-a", "type,id", "-o", str(f_seq), str(f_pbf)], check=True)
+    tr = Transformer.from_crs("EPSG:4326", "EPSG:3035", always_xy=True)  # proiezione equivalente (aree in m²)
+
+    def proietta(g):
+        return shapely.transform(g, lambda c: np.column_stack(tr.transform(c[:, 0], c[:, 1])))
+
+    import numpy as np
+    aree, poligoni = [], []
+    with f_seq.open(encoding="utf-8") as fh:
+        for riga in fh:
+            riga = riga.strip().lstrip("\x1e")
+            if not riga:
+                continue
+            f = json.loads(riga)
+            pr = f.get("properties", {})
+            try:
+                g = proietta(shape(f["geometry"])).buffer(0)
+            except Exception:
+                continue
+            if g.is_empty or g.area < 1000:
+                continue
+            classe = pr.get("protect_class", "")
+            parco = pr.get("boundary") == "national_park" or pr.get("leisure") == "nature_reserve" or \
+                classe in ("1", "1a", "1b", "2", "3", "4", "5", "6")
+            aree.append({"osm_id": f"{pr.get('@type', '')[:1]}{pr.get('@id', '')}", "nome": pr.get("name", ""),
+                         "tipo": pr.get("protection_title") or pr.get("designation") or pr.get("boundary") or pr.get("leisure"),
+                         "protect_class": classe, "parco_o_riserva": "si" if parco else "no",
+                         "ente": pr.get("operator", ""), "sito_web": pr.get("website", ""), "wikidata": pr.get("wikidata", ""),
+                         "area_km2": round(g.area / 1e6, 3)})
+            poligoni.append(g)
+    print(f"aree protette: {len(aree)}", flush=True)
+    albero = STRtree(poligoni)
+    comuni_aree = defaultdict(list)
+    with (out / "comuni.csv").open("w", newline="", encoding="utf-8") as fc:
+        w = csv.writer(fc)
+        w.writerow(["codice_istat", "comune", "area_comune_km2", "area_protetta_km2", "pct_protetta",
+                    "area_parchi_riserve_km2", "pct_parchi_riserve", "aree", "nomi"])
+        for gc, (cod, nome, _) in zip(geoms, info):
+            gp = proietta(gc)
+            idx = [i for i in albero.query(gp) if poligoni[i].intersects(gp)]
+            tutte = [poligoni[i].intersection(gp) for i in idx]
+            parchi = [poligoni[i].intersection(gp) for i in idx if aree[i]["parco_o_riserva"] == "si"]
+            a_tot = shapely.union_all(tutte).area if tutte else 0.0
+            a_par = shapely.union_all(parchi).area if parchi else 0.0
+            for i in idx:
+                comuni_aree[i].append(cod)
+            nomi = sorted({aree[i]["nome"] for i in idx if aree[i]["nome"]})
+            w.writerow([cod, nome, round(gp.area / 1e6, 3), round(a_tot / 1e6, 3),
+                        round(100 * a_tot / gp.area, 2) if gp.area else 0, round(a_par / 1e6, 3),
+                        round(100 * a_par / gp.area, 2) if gp.area else 0, len(idx), " | ".join(nomi)[:500]])
+    with (out / "aree.csv").open("w", newline="", encoding="utf-8") as fa:
+        w = csv.DictWriter(fa, fieldnames=list(aree[0].keys()) + ["comuni"])
+        w.writeheader()
+        for i, a in enumerate(aree):
+            w.writerow({**a, "comuni": " ".join(sorted(comuni_aree.get(i, [])))})
 
 if __name__ == "__main__":
     sys.exit(main())
