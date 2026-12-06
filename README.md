@@ -23,7 +23,7 @@ Dati © OpenStreetMap contributors, licenza ODbL: chi li usa deve citare "© Ope
 
 | File | Contenuto |
 |---|---|
-| `dati/aree_protette/aree.csv` | Parchi nazionali e regionali, riserve naturali, siti Natura 2000 e altre aree protette: nome, tipo, classe di protezione, ente gestore, superficie, comuni interessati |
+| `dati/aree_protette/aree.csv` | Parchi nazionali e regionali, riserve naturali, siti Natura 2000 e altre aree protette naturali (escluse le aree protette sociali e culturali, classi OSM 21-29): nome, tipo, classe di protezione, ente gestore, superficie, comuni interessati |
 | `dati/aree_protette/comuni.csv` | Per ogni comune: superficie totale, superficie in area protetta e percentuale (aree sovrapposte contate una volta), di cui parchi e riserve, nomi delle aree |
 
 Per chi compra terreni o ristruttura: in area protetta valgono vincoli edilizi e paesaggistici più stretti. Fonte: OpenStreetMap (ODbL), confini comunali Istat; superfici calcolate in proiezione equivalente (EPSG:3035). Aggiornamento insieme ai punti di interesse.

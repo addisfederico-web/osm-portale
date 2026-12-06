@@ -32,6 +32,7 @@ from pathlib import Path
 
 import requests
 
+AREE_VERSIONE = 2
 PBF_URL = "https://download.geofabrik.de/europe/italy-latest.osm.pbf"
 STATE_URL = "https://download.geofabrik.de/europe/italy-updates/state.txt"
 CONFINI = "https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/{a}/Limiti0101{a}_g.zip"
@@ -122,7 +123,7 @@ def main() -> int:
     seq = testo(STATE_URL)
     ts = re.search(r"timestamp=(\S+)", seq).group(1).replace("\\:", ":")
     print(f"estratto Geofabrik: {ts}", flush=True)
-    aree_ok = (DATI / "aree_protette" / "comuni.csv").exists()
+    aree_ok = (DATI / "aree_protette" / "comuni.csv").exists() and stato.get("aree_versione") == AREE_VERSIONE
     if stato.get("estratto") == ts and aree_ok and not os.environ.get("FORZA"):
         print("estratto già elaborato")
         return 0
@@ -201,6 +202,7 @@ def main() -> int:
         w.writerows(sorted([*k, v] for k, v in conteggi.items()))
     tot = sum(len(v) for v in per_regione.values())
     aree_protette(pbf, geoms, info)
+    stato["aree_versione"] = AREE_VERSIONE
     stato.update({"estratto": ts, "punti": tot, "localita": len(localita), "elaborato": str(date.today())})
     STATO_PATH.write_text(json.dumps(stato, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"punti di interesse: {tot} | località: {len(localita)}")
@@ -243,7 +245,9 @@ def aree_protette(pbf: Path, geoms: list, info: list) -> None:
                 continue
             if g.is_empty or g.area < 1000:
                 continue
-            classe = pr.get("protect_class", "")
+            classe = str(pr.get("protect_class", "")).strip()
+            if classe.isdigit() and 21 <= int(classe) <= 29:
+                continue  # aree protette "sociali/culturali" (cimiteri, siti storici, aree residenziali): non naturali
             parco = pr.get("boundary") == "national_park" or pr.get("leisure") == "nature_reserve" or \
                 classe in ("1", "1a", "1b", "2", "3", "4", "5", "6")
             aree.append({"osm_id": f"{pr.get('@type', '')[:1]}{pr.get('@id', '')}", "nome": pr.get("name", ""),
