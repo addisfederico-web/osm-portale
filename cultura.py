@@ -163,7 +163,7 @@ def main() -> int:
         if com_nome:
             com = com_nome
             metodo["indirizzo"] += 1
-            if com_punto and com_punto[0] != com_nome[0]:
+            if com_punto and norm(com_punto[1]) != norm(com_nome[1]):  # i codici dei confini possono differire (es. nuove province sarde)
                 nota = f"coordinate nel comune di {com_punto[1]}"
         elif com_punto:
             com = com_punto
