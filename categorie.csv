@@ -54,3 +54,8 @@ amenity,bus_station,autostazione,trasporti
 amenity,ferry_terminal,porto passeggeri,trasporti
 aeroway,aerodrome,aeroporto,trasporti
 amenity,bicycle_rental,bike sharing,trasporti
+tourism,museum,museo,cultura
+tourism,gallery,galleria d'arte,cultura
+historic,archaeological_site,area archeologica,cultura
+historic,castle,castello,cultura
+historic,monument,monumento,cultura
