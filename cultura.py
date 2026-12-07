@@ -134,10 +134,14 @@ def main() -> int:
     per_nome = comuni_per_nome()
 
     def comune_da_punto(lon, lat):
+        """Comune che contiene il punto, con il codice dell'elenco Istat dei comuni (i confini possono
+        usare codici diversi, es. le nuove province sarde)."""
         p = Point(lon, lat)
         for i in albero.query(p):
             if geoms[i].covers(p):
-                return info[i][:2]
+                cod, nome = info[i][:2]
+                cand = {c[0] for c in per_nome.get(norm(nome), [])}
+                return (cand.pop(), nome) if len(cand) == 1 else (cod, nome)
         return None
 
     def comune_da_nome(citta, prov):
