@@ -67,7 +67,7 @@ GROUP BY ?s ORDER BY ?s LIMIT %d OFFSET %d
 
 
 def interroga(q: str) -> list[dict]:
-    for i in range(4):
+    for i in range(6):  # l'endpoint risponde a volte 502 per qualche minuto
         try:
             r = S.get(SPARQL, params={"query": q}, headers={"Accept": "text/csv"}, timeout=600)
             if r.status_code == 200:
@@ -76,7 +76,7 @@ def interroga(q: str) -> list[dict]:
             print(f"  HTTP {r.status_code}: {r.text[:200]}")
         except Exception as e:  # rete instabile: riprova
             print(f"  errore {str(e)[:150]}")
-        time.sleep(30 * (i + 1))
+        time.sleep(60 * (i + 1))
     raise RuntimeError("endpoint SPARQL non raggiungibile")
 
 
