@@ -1,0 +1,3729 @@
+codice_istat,comune,tipo,numero
+001001,Agliè,Monumento,1
+001006,Almese,Area Archeologica,1
+001008,Alpignano,"Museo, Galleria e/o raccolta",1
+001009,Andezeno,"Museo, Galleria e/o raccolta",1
+001010,Andrate,"Museo, Galleria e/o raccolta",1
+001011,Angrogna,Architettura Civile,1
+001011,Angrogna,"Museo, Galleria e/o raccolta",4
+001013,Avigliana,"Museo, Galleria e/o raccolta",2
+001019,Balme,"Museo, Galleria e/o raccolta",2
+001022,Bardonecchia,"Museo, Galleria e/o raccolta",4
+001035,Bricherasio,"Museo, Galleria e/o raccolta",1
+001036,Brosso,Parco Archeologico,1
+001044,Bussoleno,"Museo, Galleria e/o raccolta",1
+001048,Cambiano,"Museo, Galleria e/o raccolta",1
+001054,Cantoira,"Museo, Galleria e/o raccolta",1
+001056,Caravino,"Museo, Galleria e/o raccolta",1
+001058,Carignano,"Museo, Galleria e/o raccolta",1
+001059,Carmagnola,"Museo, Galleria e/o raccolta",6
+001062,Caselette,Area Archeologica,1
+001066,Castellamonte,Chiesa o edificio di culto,1
+001066,Castellamonte,"Museo, Galleria e/o raccolta",1
+001070,Cavour,"Museo, Galleria e/o raccolta",1
+001072,Ceres,"Museo, Galleria e/o raccolta",1
+001073,Ceresole Reale,"Museo, Galleria e/o raccolta",1
+001077,Chiaverano,"Museo, Galleria e/o raccolta",1
+001078,Chieri,"Museo, Galleria e/o raccolta",6
+001080,Chiomonte,"Museo, Galleria e/o raccolta",2
+001082,Chivasso,"Museo, Galleria e/o raccolta",1
+001089,Coazze,"Museo, Galleria e/o raccolta",1
+001093,Condove,"Museo, Galleria e/o raccolta",1
+001098,Cuorgnè,"Museo, Galleria e/o raccolta",1
+001103,Fenestrelle,Architettura Fortificata,1
+001103,Fenestrelle,"Museo, Galleria e/o raccolta",2
+001110,Frossasco,"Museo, Galleria e/o raccolta",1
+001113,Germagnano,"Museo, Galleria e/o raccolta",1
+001114,Giaglione,"Museo, Galleria e/o raccolta",1
+001120,Grugliasco,"Museo, Galleria e/o raccolta",2
+001125,Ivrea,Area Archeologica,1
+001125,Ivrea,"Museo, Galleria e/o raccolta",5
+001128,Lanzo Torinese,"Museo, Galleria e/o raccolta",2
+001130,Leini,Altro,2
+001130,Leini,"Museo, Galleria e/o raccolta",1
+001134,Locana,"Museo, Galleria e/o raccolta",2
+001136,Lombriasco,"Museo, Galleria e/o raccolta",1
+001139,Luserna San Giovanni,"Museo, Galleria e/o raccolta",1
+001143,Maglione,"Museo, Galleria e/o raccolta",1
+001145,Massello,"Museo, Galleria e/o raccolta",2
+001148,Mazzè,Architettura Fortificata,1
+001154,Mompantero,"Museo, Galleria e/o raccolta",1
+001156,Moncalieri,Villa o Palazzo di interesse storico o artistico,1
+001157,Moncenisio,"Museo, Galleria e/o raccolta",1
+001161,Montanaro,Architettura Fortificata,1
+001162,Monteu da Po,Area Archeologica,1
+001164,Nichelino,"Museo, Galleria e/o raccolta",1
+001165,Noasca,"Museo, Galleria e/o raccolta",1
+001167,Nomaglio,"Museo, Galleria e/o raccolta",1
+001169,Novalesa,"Museo, Galleria e/o raccolta",2
+001170,Oglianico,"Museo, Galleria e/o raccolta",1
+001181,Pavone Canavese,"Museo, Galleria e/o raccolta",1
+001184,Perosa Argentina,"Museo, Galleria e/o raccolta",1
+001189,Pianezza,"Museo, Galleria e/o raccolta",1
+001190,Pinasca,"Museo, Galleria e/o raccolta",1
+001191,Pinerolo,Chiesa o edificio di culto,1
+001191,Pinerolo,"Museo, Galleria e/o raccolta",10
+001192,Pino Torinese,"Museo, Galleria e/o raccolta",2
+001195,Piscina,"Museo, Galleria e/o raccolta",3
+001196,Piverone,Architettura Fortificata,1
+001196,Piverone,"Museo, Galleria e/o raccolta",1
+001198,Pomaretto,"Museo, Galleria e/o raccolta",1
+001199,Pont Canavese,"Museo, Galleria e/o raccolta",2
+001201,Pragelato,"Museo, Galleria e/o raccolta",3
+001202,Prali,"Museo, Galleria e/o raccolta",3
+001203,Pralormo,Architettura Fortificata,1
+001204,Pramollo,"Museo, Galleria e/o raccolta",1
+001205,Prarostino,"Museo, Galleria e/o raccolta",1
+001215,Riva presso Chieri,"Museo, Galleria e/o raccolta",1
+001219,Rivoli,"Museo, Galleria e/o raccolta",2
+001224,Ronco Canavese,"Museo, Galleria e/o raccolta",2
+001226,Rorà,Altro,1
+001226,Rorà,"Museo, Galleria e/o raccolta",2
+001228,Rosta,"Museo, Galleria e/o raccolta",1
+001229,Rubiana,"Museo, Galleria e/o raccolta",1
+001232,Salbertrand,Altro,2
+001232,Salbertrand,Chiesa o edificio di culto,2
+001232,Salbertrand,"Museo, Galleria e/o raccolta",1
+001236,San Benigno Canavese,Chiesa o edificio di culto,1
+001242,San Germano Chisone,"Museo, Galleria e/o raccolta",2
+001244,San Giorgio Canavese,"Museo, Galleria e/o raccolta",1
+001254,San Secondo di Pinerolo,Architettura Fortificata,1
+001255,Sant'Ambrogio di Torino,"Museo, Galleria e/o raccolta",2
+001257,Santena,"Museo, Galleria e/o raccolta",1
+001259,Sauze d'Oulx,"Museo, Galleria e/o raccolta",1
+001265,Settimo Torinese,Architettura Civile,1
+001265,Settimo Torinese,Biblioteca,1
+001265,Settimo Torinese,"Museo, Galleria e/o raccolta",3
+001270,Susa,Area Archeologica,1
+001270,Susa,"Museo, Galleria e/o raccolta",2
+001272,Torino,Architettura Civile,1
+001272,Torino,Archivio di Stato,1
+001272,Torino,Biblioteca,1
+001272,Torino,Biblioteca Statale,2
+001272,Torino,Chiesa o edificio di culto,2
+001272,Torino,I tesori della Cultura,1
+001272,Torino,"Museo, Galleria e/o raccolta",54
+001272,Torino,Villa o Palazzo di interesse storico o artistico,4
+001275,Torre Pellice,"Museo, Galleria e/o raccolta",3
+001278,Traversella,"Museo, Galleria e/o raccolta",1
+001282,Usseglio,"Museo, Galleria e/o raccolta",1
+001283,Vaie,Area Archeologica,2
+001283,Vaie,"Museo, Galleria e/o raccolta",1
+001285,Valgioie,"Museo, Galleria e/o raccolta",1
+001287,Valperga,Architettura Fortificata,1
+001287,Valperga,"Museo, Galleria e/o raccolta",1
+001292,Venaria Reale,"Museo, Galleria e/o raccolta",4
+001299,Vigone,"Museo, Galleria e/o raccolta",2
+001300,Villafranca Piemonte,"Museo, Galleria e/o raccolta",1
+001306,Villar Pellice,"Museo, Galleria e/o raccolta",1
+001307,Villar Perosa,"Museo, Galleria e/o raccolta",1
+001313,Viù,"Museo, Galleria e/o raccolta",1
+001316,Mappano,"Museo, Galleria e/o raccolta",1
+002002,Alagna Valsesia,"Museo, Galleria e/o raccolta",2
+002003,Albano Vercellese,"Museo, Galleria e/o raccolta",2
+002016,Borgosesia,"Museo, Galleria e/o raccolta",2
+002025,Campertogno,"Museo, Galleria e/o raccolta",1
+002043,Civiasco,"Museo, Galleria e/o raccolta",1
+002057,Fobello,"Museo, Galleria e/o raccolta",2
+002066,Guardabosone,"Museo, Galleria e/o raccolta",2
+002071,Livorno Ferraris,"Museo, Galleria e/o raccolta",1
+002079,Moncrivello,"Museo, Galleria e/o raccolta",1
+002113,Rimella,"Museo, Galleria e/o raccolta",1
+002116,Roasio,"Museo, Galleria e/o raccolta",1
+002133,Santhià,Monumento di Archeologia Industriale,1
+002133,Santhià,"Museo, Galleria e/o raccolta",1
+002137,Serravalle Sesia,"Museo, Galleria e/o raccolta",1
+002148,Trino,"Museo, Galleria e/o raccolta",1
+002156,Varallo,Archivio di Stato,1
+002156,Varallo,"Museo, Galleria e/o raccolta",5
+002158,Vercelli,Archivio di Stato,2
+002158,Vercelli,"Museo, Galleria e/o raccolta",4
+002170,Alto Sermenza,"Museo, Galleria e/o raccolta",1
+003001,Agrate Conturbia,Parco o Giardino di interesse storico o artistico,1
+003002,Ameno,"Museo, Galleria e/o raccolta",1
+003008,Arona,Monumento,1
+003008,Arona,"Museo, Galleria e/o raccolta",1
+003016,Bellinzago Novarese,"Museo, Galleria e/o raccolta",1
+003024,Borgomanero,"Museo, Galleria e/o raccolta",1
+003032,Cameri,Monumento di Archeologia Industriale,1
+003037,Casalbeltrame,"Museo, Galleria e/o raccolta",1
+003068,Galliate,"Museo, Galleria e/o raccolta",1
+003084,Lesa,"Museo, Galleria e/o raccolta",1
+003106,Novara,Archivio di Stato,1
+003106,Novara,"Museo, Galleria e/o raccolta",7
+003108,Oleggio,"Museo, Galleria e/o raccolta",2
+003112,Orta San Giulio,"Museo, Galleria e/o raccolta",2
+003116,Pettenasco,"Museo, Galleria e/o raccolta",2
+003130,Romagnano Sesia,"Museo, Galleria e/o raccolta",1
+003133,San Maurizio d'Opaglio,"Museo, Galleria e/o raccolta",1
+003134,San Nazzaro Sesia,"Museo, Galleria e/o raccolta",1
+003143,Suno,"Museo, Galleria e/o raccolta",1
+003154,Varallo Pombia,"Museo, Galleria e/o raccolta",1
+004001,Acceglio,"Museo, Galleria e/o raccolta",2
+004003,Alba,Architettura Civile,1
+004003,Alba,"Museo, Galleria e/o raccolta",1
+004005,Alto,"Museo, Galleria e/o raccolta",1
+004006,Argentera,"Museo, Galleria e/o raccolta",1
+004009,Bagnolo Piemonte,"Museo, Galleria e/o raccolta",1
+004011,Barbaresco,"Museo, Galleria e/o raccolta",1
+004012,Barge,"Museo, Galleria e/o raccolta",1
+004013,Barolo,"Museo, Galleria e/o raccolta",2
+004017,Bellino,"Museo, Galleria e/o raccolta",1
+004019,Bene Vagienna,"Museo, Galleria e/o raccolta",2
+004020,Benevello,"Museo, Galleria e/o raccolta",1
+004025,Borgo San Dalmazzo,Chiesa o edificio di culto,1
+004028,Boves,"Museo, Galleria e/o raccolta",4
+004029,Bra,"Museo, Galleria e/o raccolta",3
+004034,Busca,"Museo, Galleria e/o raccolta",2
+004040,Caraglio,"Museo, Galleria e/o raccolta",2
+004047,Casteldelfino,"Museo, Galleria e/o raccolta",2
+004053,Castelmagno,"Museo, Galleria e/o raccolta",2
+004055,Castiglione Falletto,"Museo, Galleria e/o raccolta",1
+004060,Celle di Macra,"Museo, Galleria e/o raccolta",1
+004061,Centallo,"Museo, Galleria e/o raccolta",1
+004067,Cherasco,"Museo, Galleria e/o raccolta",1
+004068,Chiusa di Pesio,"Museo, Galleria e/o raccolta",4
+004071,Clavesana,"Museo, Galleria e/o raccolta",1
+004073,Cortemilia,"Museo, Galleria e/o raccolta",1
+004075,Costigliole Saluzzo,"Museo, Galleria e/o raccolta",5
+004078,Cuneo,Archivio di Stato,1
+004078,Cuneo,Chiesa o edificio di culto,1
+004078,Cuneo,"Museo, Galleria e/o raccolta",7
+004079,Demonte,"Museo, Galleria e/o raccolta",1
+004081,Dogliani,"Museo, Galleria e/o raccolta",1
+004082,Dronero,"Museo, Galleria e/o raccolta",1
+004083,Elva,"Museo, Galleria e/o raccolta",1
+004084,Entracque,"Museo, Galleria e/o raccolta",1
+004089,Fossano,"Museo, Galleria e/o raccolta",2
+004090,Frabosa Soprana,"Museo, Galleria e/o raccolta",1
+004091,Frabosa Sottana,"Museo, Galleria e/o raccolta",1
+004095,Garessio,"Museo, Galleria e/o raccolta",1
+004100,Grinzane Cavour,"Museo, Galleria e/o raccolta",1
+004105,La Morra,"Museo, Galleria e/o raccolta",1
+004106,Lequio Berria,"Museo, Galleria e/o raccolta",1
+004113,Magliano Alfieri,"Museo, Galleria e/o raccolta",1
+004115,Mango,"Museo, Galleria e/o raccolta",2
+004119,Marmora,"Museo, Galleria e/o raccolta",1
+004121,Martiniana Po,"Museo, Galleria e/o raccolta",1
+004124,Mombarcaro,"Museo, Galleria e/o raccolta",1
+004125,Mombasiglio,"Museo, Galleria e/o raccolta",1
+004130,Mondovì,Altro,1
+004130,Mondovì,"Museo, Galleria e/o raccolta",4
+004131,Monesiglio,Chiesa o edificio di culto,1
+004133,Montà,"Museo, Galleria e/o raccolta",1
+004139,Monterosso Grana,"Museo, Galleria e/o raccolta",1
+004141,Montezemolo,"Museo, Galleria e/o raccolta",1
+004150,Niella Belbo,"Museo, Galleria e/o raccolta",1
+004155,Ormea,"Museo, Galleria e/o raccolta",1
+004156,Ostana,"Museo, Galleria e/o raccolta",1
+004159,Pamparato,"Museo, Galleria e/o raccolta",1
+004166,Piasco,"Museo, Galleria e/o raccolta",1
+004167,Pietraporzio,"Museo, Galleria e/o raccolta",1
+004169,Piozzo,"Museo, Galleria e/o raccolta",1
+004172,Pontechianale,"Museo, Galleria e/o raccolta",1
+004174,Prazzo,"Museo, Galleria e/o raccolta",1
+004179,Racconigi,I tesori della Cultura,1
+004179,Racconigi,Monumento,1
+004179,Racconigi,"Museo, Galleria e/o raccolta",1
+004179,Racconigi,Villa o Palazzo di interesse storico o artistico,1
+004180,Revello,"Museo, Galleria e/o raccolta",1
+004187,Roccabruna,"Museo, Galleria e/o raccolta",1
+004189,Rocca de' Baldi,"Museo, Galleria e/o raccolta",1
+004192,Roccavione,"Museo, Galleria e/o raccolta",1
+004196,Rodello,Chiesa o edificio di culto,1
+004198,Ruffia,"Museo, Galleria e/o raccolta",1
+004201,Saliceto,"Museo, Galleria e/o raccolta",1
+004203,Saluzzo,"Museo, Galleria e/o raccolta",5
+004205,Sampeyre,"Museo, Galleria e/o raccolta",1
+004209,Sanfront,"Museo, Galleria e/o raccolta",1
+004213,Santo Stefano Belbo,"Museo, Galleria e/o raccolta",2
+004215,Savigliano,"Museo, Galleria e/o raccolta",3
+004218,Serralunga d'Alba,Altro,1
+004218,Serralunga d'Alba,Architettura Fortificata,1
+004224,Stroppo,"Museo, Galleria e/o raccolta",1
+004228,Torre San Giorgio,"Museo, Galleria e/o raccolta",1
+004233,Valdieri,"Museo, Galleria e/o raccolta",4
+004235,Valloriate,"Museo, Galleria e/o raccolta",1
+004239,Vernante,"Museo, Galleria e/o raccolta",2
+004240,Verzuolo,"Museo, Galleria e/o raccolta",1
+004242,Vicoforte,"Museo, Galleria e/o raccolta",2
+004248,Vinadio,"Museo, Galleria e/o raccolta",1
+005001,Agliano Terme,"Museo, Galleria e/o raccolta",1
+005002,Albugnano,Chiesa o edificio di culto,1
+005005,Asti,Altro,1
+005005,Asti,Archivio di Stato,1
+005005,Asti,"Museo, Galleria e/o raccolta",9
+005005,Asti,Parco Archeologico,1
+005017,Canelli,"Museo, Galleria e/o raccolta",4
+005025,Castell'Alfero,"Museo, Galleria e/o raccolta",1
+005031,Castelnuovo Don Bosco,"Museo, Galleria e/o raccolta",4
+005039,Cinaglio,"Museo, Galleria e/o raccolta",1
+005040,Cisterna d'Asti,"Museo, Galleria e/o raccolta",1
+005050,Costigliole d'Asti,"Museo, Galleria e/o raccolta",2
+005057,Grazzano Badoglio,"Museo, Galleria e/o raccolta",1
+005066,Mombercelli,"Museo, Galleria e/o raccolta",1
+005068,Monastero Bormida,"Museo, Galleria e/o raccolta",1
+005069,Moncalvo,"Museo, Galleria e/o raccolta",1
+005070,Moncucco Torinese,"Museo, Galleria e/o raccolta",1
+005070,Moncucco Torinese,Villa o Palazzo di interesse storico o artistico,1
+005080,Nizza Monferrato,"Museo, Galleria e/o raccolta",2
+005084,Piea,"Museo, Galleria e/o raccolta",1
+005085,Pino d'Asti,"Museo, Galleria e/o raccolta",1
+005086,Piovà Massaia,"Museo, Galleria e/o raccolta",1
+005097,San Damiano d'Asti,"Museo, Galleria e/o raccolta",1
+005107,Soglio,"Museo, Galleria e/o raccolta",1
+005108,Tigliole,"Museo, Galleria e/o raccolta",1
+005120,Vinchio,"Museo, Galleria e/o raccolta",1
+005121,Montiglio Monferrato,"Museo, Galleria e/o raccolta",2
+006001,Acqui Terme,Area Archeologica,1
+006001,Acqui Terme,"Museo, Galleria e/o raccolta",5
+006003,Alessandria,Archivio di Stato,1
+006003,Alessandria,I tesori della Cultura,1
+006003,Alessandria,"Museo, Galleria e/o raccolta",9
+006007,Altavilla Monferrato,"Museo, Galleria e/o raccolta",2
+006012,Basaluzzo,"Museo, Galleria e/o raccolta",1
+006017,Bistagno,"Museo, Galleria e/o raccolta",1
+006018,Borghetto di Borbera,"Museo, Galleria e/o raccolta",2
+006021,Bosco Marengo,Architettura Civile,1
+006021,Bosco Marengo,"Museo, Galleria e/o raccolta",2
+006022,Bosio,"Museo, Galleria e/o raccolta",1
+006025,Cabella Ligure,"Museo, Galleria e/o raccolta",1
+006039,Casale Monferrato,"Museo, Galleria e/o raccolta",4
+006045,Castellania Coppi,"Museo, Galleria e/o raccolta",1
+006053,Castelnuovo Scrivia,"Museo, Galleria e/o raccolta",1
+006056,Cella Monte,"Museo, Galleria e/o raccolta",1
+006061,Conzano,"Museo, Galleria e/o raccolta",1
+006067,Fabbrica Curone,"Museo, Galleria e/o raccolta",1
+006072,Frassinello Monferrato,"Museo, Galleria e/o raccolta",1
+006081,Gavi,Architettura Fortificata,1
+006088,Lerma,"Museo, Galleria e/o raccolta",1
+006103,Montaldeo,"Museo, Galleria e/o raccolta",1
+006106,Montechiaro d'Acqui,"Museo, Galleria e/o raccolta",1
+006114,Novi Ligure,"Museo, Galleria e/o raccolta",1
+006119,Orsara Bormida,Chiesa o edificio di culto,2
+006119,Orsara Bormida,"Museo, Galleria e/o raccolta",3
+006121,Ovada,"Museo, Galleria e/o raccolta",1
+006128,Pecetto di Valenza,"Museo, Galleria e/o raccolta",1
+006135,Ponzano Monferrato,Chiesa o edificio di culto,1
+006136,Ponzone,"Museo, Galleria e/o raccolta",1
+006138,Pozzolo Formigaro,"Museo, Galleria e/o raccolta",1
+006139,Prasco,"Museo, Galleria e/o raccolta",1
+006140,Predosa,"Museo, Galleria e/o raccolta",1
+006147,Rocca Grimalda,Architettura Fortificata,1
+006147,Rocca Grimalda,"Museo, Galleria e/o raccolta",1
+006148,Rocchetta Ligure,"Museo, Galleria e/o raccolta",1
+006159,Serralunga di Crea,"Museo, Galleria e/o raccolta",1
+006160,Serravalle Scrivia,"Museo, Galleria e/o raccolta",2
+006167,Stazzano,"Museo, Galleria e/o raccolta",1
+006169,Tagliolo Monferrato,"Museo, Galleria e/o raccolta",1
+006174,Tortona,"Museo, Galleria e/o raccolta",3
+006177,Valenza,Villa o Palazzo di interesse storico o artistico,1
+006179,Vignale Monferrato,"Museo, Galleria e/o raccolta",1
+006180,Vignole Borbera,Area Archeologica,1
+006188,Volpedo,"Museo, Galleria e/o raccolta",1
+006190,Voltaggio,"Museo, Galleria e/o raccolta",2
+006191,Cassano Spinola,"Museo, Galleria e/o raccolta",1
+006192,Alluvioni Piovera,"Museo, Galleria e/o raccolta",1
+006193,Lu e Cuccaro Monferrato,"Museo, Galleria e/o raccolta",1
+007001,Allein,"Museo, Galleria e/o raccolta",1
+007003,Aosta,Altro,1
+007003,Aosta,Area Archeologica,3
+007003,Aosta,Chiesa o edificio di culto,1
+007003,Aosta,"Museo, Galleria e/o raccolta",23
+007003,Aosta,Parco o Giardino di interesse storico o artistico,1
+007008,Aymavilles,Area Archeologica,1
+007009,Bard,Architettura Fortificata,1
+007020,Châtillon,Villa o Palazzo di interesse storico o artistico,1
+007033,Gressoney-Saint-Jean,Villa o Palazzo di interesse storico o artistico,1
+007054,Quart,Architettura Civile,2
+007054,Quart,Architettura Fortificata,3
+007054,Quart,Area Archeologica,3
+007054,Quart,Chiesa o edificio di culto,5
+007054,Quart,Monumento,1
+007054,Quart,"Museo, Galleria e/o raccolta",13
+007063,Saint-Pierre,Architettura Fortificata,1
+007066,Sarre,Villa o Palazzo di interesse storico o artistico,1
+007067,Torgnon,"Museo, Galleria e/o raccolta",2
+007071,Valtournenche,"Museo, Galleria e/o raccolta",1
+007073,Verrès,Architettura Fortificata,1
+008002,Apricale,"Museo, Galleria e/o raccolta",1
+008003,Aquila d'Arroscia,"Museo, Galleria e/o raccolta",1
+008008,Bordighera,"Museo, Galleria e/o raccolta",4
+008008,Bordighera,Villa o Palazzo di interesse storico o artistico,1
+008017,Cervo,"Museo, Galleria e/o raccolta",2
+008023,Cosio d'Arroscia,"Museo, Galleria e/o raccolta",1
+008027,Diano Marina,"Museo, Galleria e/o raccolta",1
+008029,Dolceacqua,Architettura Fortificata,1
+008029,Dolceacqua,"Museo, Galleria e/o raccolta",1
+008031,Imperia,Altro,1
+008031,Imperia,Archivio di Stato,1
+008031,Imperia,Chiesa o edificio di culto,1
+008031,Imperia,"Museo, Galleria e/o raccolta",5
+008031,Imperia,Villa o Palazzo di interesse storico o artistico,1
+008032,Isolabona,Architettura Fortificata,1
+008033,Lucinasco,"Museo, Galleria e/o raccolta",1
+008034,Mendatica,"Museo, Galleria e/o raccolta",1
+008037,Montegrosso Pian Latte,"Museo, Galleria e/o raccolta",1
+008039,Ospedaletti,"Museo, Galleria e/o raccolta",1
+008040,Perinaldo,"Museo, Galleria e/o raccolta",1
+008041,Pietrabruna,"Museo, Galleria e/o raccolta",1
+008042,Pieve di Teco,Altro,1
+008042,Pieve di Teco,Monumento,1
+008042,Pieve di Teco,"Museo, Galleria e/o raccolta",3
+008044,Pompeiana,Altro,1
+008044,Pompeiana,"Museo, Galleria e/o raccolta",1
+008045,Pontedassio,"Museo, Galleria e/o raccolta",1
+008047,Prelà,"Museo, Galleria e/o raccolta",1
+008048,Ranzo,Chiesa o edificio di culto,1
+008048,Ranzo,"Museo, Galleria e/o raccolta",1
+008049,Rezzo,"Museo, Galleria e/o raccolta",1
+008050,Riva Ligure,Area Archeologica,1
+008055,Sanremo,Architettura Fortificata,1
+008055,Sanremo,Archivio di Stato,1
+008055,Sanremo,Area Archeologica,2
+008055,Sanremo,"Museo, Galleria e/o raccolta",4
+008055,Sanremo,Villa o Palazzo di interesse storico o artistico,1
+008057,Seborga,"Museo, Galleria e/o raccolta",2
+008059,Taggia,Altro,1
+008059,Taggia,"Museo, Galleria e/o raccolta",1
+008061,Triora,"Museo, Galleria e/o raccolta",1
+008063,Vallecrosia,"Museo, Galleria e/o raccolta",1
+008065,Ventimiglia,Altro,1
+008065,Ventimiglia,Archivio di Stato,1
+008065,Ventimiglia,Area Archeologica,1
+008065,Ventimiglia,Chiesa o edificio di culto,1
+008065,Ventimiglia,"Museo, Galleria e/o raccolta",3
+008065,Ventimiglia,Parco o Giardino di interesse storico o artistico,1
+008065,Ventimiglia,Villa o Palazzo di interesse storico o artistico,1
+008068,Montalto Carpasio,"Museo, Galleria e/o raccolta",1
+009001,Alassio,"Museo, Galleria e/o raccolta",3
+009002,Albenga,Altro,1
+009002,Albenga,Area Archeologica,3
+009002,Albenga,"Museo, Galleria e/o raccolta",4
+009003,Albissola Marina,"Museo, Galleria e/o raccolta",2
+009003,Albissola Marina,Villa o Palazzo di interesse storico o artistico,1
+009004,Albisola Superiore,Area Archeologica,1
+009004,Albisola Superiore,"Museo, Galleria e/o raccolta",1
+009005,Altare,"Museo, Galleria e/o raccolta",1
+009016,Calice Ligure,Architettura Civile,1
+009016,Calice Ligure,"Museo, Galleria e/o raccolta",1
+009018,Carcare,"Museo, Galleria e/o raccolta",2
+009024,Ceriale,"Museo, Galleria e/o raccolta",1
+009029,Finale Ligure,Altro,1
+009029,Finale Ligure,Architettura Fortificata,1
+009029,Finale Ligure,Area Archeologica,2
+009029,Finale Ligure,"Museo, Galleria e/o raccolta",1
+009030,Garlenda,"Museo, Galleria e/o raccolta",1
+009034,Loano,Architettura Civile,1
+009038,Millesimo,"Museo, Galleria e/o raccolta",1
+009040,Murialdo,"Museo, Galleria e/o raccolta",1
+009042,Noli,Architettura Civile,1
+009042,Noli,Area Archeologica,1
+009049,Pietra Ligure,Area Archeologica,1
+009052,Quiliano,"Museo, Galleria e/o raccolta",1
+009055,Sassello,"Museo, Galleria e/o raccolta",1
+009056,Savona,Architettura Fortificata,1
+009056,Savona,Chiesa o edificio di culto,1
+009056,Savona,"Museo, Galleria e/o raccolta",8
+009061,Toirano,Area Archeologica,1
+009061,Toirano,"Museo, Galleria e/o raccolta",1
+009062,Tovo San Giacomo,"Museo, Galleria e/o raccolta",1
+009064,Vado Ligure,"Museo, Galleria e/o raccolta",1
+009065,Varazze,"Museo, Galleria e/o raccolta",1
+010001,Arenzano,"Museo, Galleria e/o raccolta",1
+010007,Camogli,Altro,1
+010007,Camogli,Chiesa o edificio di culto,1
+010007,Camogli,"Museo, Galleria e/o raccolta",3
+010008,Campo Ligure,"Museo, Galleria e/o raccolta",1
+010009,Campomorone,"Museo, Galleria e/o raccolta",4
+010011,Casarza Ligure,"Museo, Galleria e/o raccolta",1
+010013,Castiglione Chiavarese,"Museo, Galleria e/o raccolta",1
+010015,Chiavari,Chiesa o edificio di culto,1
+010015,Chiavari,"Museo, Galleria e/o raccolta",7
+010017,Cogoleto,Chiesa o edificio di culto,1
+010017,Cogoleto,Villa o Palazzo di interesse storico o artistico,1
+010018,Cogorno,"Museo, Galleria e/o raccolta",1
+010018,Cogorno,Villa o Palazzo di interesse storico o artistico,1
+010023,Favale di Malvaro,"Museo, Galleria e/o raccolta",1
+010025,Genova,Altro,7
+010025,Genova,Architettura Civile,2
+010025,Genova,Architettura Fortificata,2
+010025,Genova,Archivio,1
+010025,Genova,Archivio di Stato,1
+010025,Genova,Biblioteca,1
+010025,Genova,Biblioteca Statale,1
+010025,Genova,Chiesa o edificio di culto,5
+010025,Genova,I tesori della Cultura,2
+010025,Genova,Monumento,1
+010025,Genova,Monumento di Archeologia Industriale,1
+010025,Genova,"Museo, Galleria e/o raccolta",43
+010025,Genova,Parco o Giardino di interesse storico o artistico,2
+010025,Genova,"Soprintendenza Archeologia, Belle Arti e Paesaggio",1
+010025,Genova,Villa o Palazzo di interesse storico o artistico,7
+010028,Lavagna,Architettura Civile,1
+010028,Lavagna,"Museo, Galleria e/o raccolta",1
+010030,Lorsica,"Museo, Galleria e/o raccolta",1
+010032,Masone,Altro,1
+010032,Masone,"Museo, Galleria e/o raccolta",1
+010033,Mele,"Museo, Galleria e/o raccolta",1
+010036,Moconesi,"Museo, Galleria e/o raccolta",2
+010038,Montebruno,Chiesa o edificio di culto,1
+010040,Ne,Monumento di Archeologia Industriale,1
+010040,Ne,"Museo, Galleria e/o raccolta",1
+010046,Rapallo,"Museo, Galleria e/o raccolta",3
+010049,Ronco Scrivia,"Museo, Galleria e/o raccolta",2
+010050,Rondanina,"Museo, Galleria e/o raccolta",1
+010051,Rossiglione,"Museo, Galleria e/o raccolta",1
+010053,San Colombano Certenoli,"Museo, Galleria e/o raccolta",2
+010054,Santa Margherita Ligure,Villa o Palazzo di interesse storico o artistico,1
+010057,Savignone,"Museo, Galleria e/o raccolta",2
+010059,Sestri Levante,"Museo, Galleria e/o raccolta",1
+010064,Uscio,"Museo, Galleria e/o raccolta",1
+011001,Ameglia,Area Archeologica,2
+011006,Borghetto di Vara,Chiesa o edificio di culto,1
+011006,Borghetto di Vara,"Museo, Galleria e/o raccolta",1
+011007,Brugnato,Area Archeologica,1
+011008,Calice al Cornoviglio,"Museo, Galleria e/o raccolta",3
+011009,Carro,"Museo, Galleria e/o raccolta",1
+011015,La Spezia,Altro,1
+011015,La Spezia,Archivio,1
+011015,La Spezia,Archivio di Stato,1
+011015,La Spezia,"Museo, Galleria e/o raccolta",8
+011015,La Spezia,Villa o Palazzo di interesse storico o artistico,1
+011016,Lerici,Architettura Fortificata,1
+011018,Maissana,Area Archeologica,2
+011020,Luni,Area Archeologica,1
+011020,Luni,"Museo, Galleria e/o raccolta",1
+011022,Portovenere,Area Archeologica,2
+011022,Portovenere,Monumento,1
+011022,Portovenere,"Museo, Galleria e/o raccolta",1
+011027,Sarzana,Architettura Fortificata,2
+011032,Zignago,"Museo, Galleria e/o raccolta",2
+012003,Angera,"Museo, Galleria e/o raccolta",2
+012005,Arsago Seprio,"Museo, Galleria e/o raccolta",1
+012011,Besano,"Museo, Galleria e/o raccolta",1
+012014,Biandronno,Parco Archeologico,1
+012015,Bisuschio,Villa o Palazzo di interesse storico o artistico,1
+012021,Brinzio,"Museo, Galleria e/o raccolta",1
+012026,Busto Arsizio,Chiesa o edificio di culto,1
+012026,Busto Arsizio,"Museo, Galleria e/o raccolta",3
+012037,Casalzuigno,Altro,1
+012037,Casalzuigno,Architettura Civile,1
+012037,Casalzuigno,"Museo, Galleria e/o raccolta",1
+012042,Castellanza,Parco o Giardino di interesse storico o artistico,1
+012044,Castelseprio,Parco Archeologico,1
+012046,Castiglione Olona,"Museo, Galleria e/o raccolta",2
+012047,Castronno,Altro,1
+012051,Cittiglio,"Museo, Galleria e/o raccolta",1
+012053,Cocquio-Trevisago,"Museo, Galleria e/o raccolta",1
+012062,Cuveglio,"Museo, Galleria e/o raccolta",1
+012070,Gallarate,"Museo, Galleria e/o raccolta",3
+012072,Gavirate,"Museo, Galleria e/o raccolta",1
+012073,Gazzada Schianno,"Museo, Galleria e/o raccolta",1
+012074,Gemonio,"Museo, Galleria e/o raccolta",1
+012077,Golasecca,Area Archeologica,1
+012077,Golasecca,"Museo, Galleria e/o raccolta",1
+012083,Induno Olona,"Museo, Galleria e/o raccolta",1
+012085,Jerago con Orago,"Museo, Galleria e/o raccolta",1
+012087,Laveno-Mombello,"Museo, Galleria e/o raccolta",1
+012088,Leggiuno,Chiesa o edificio di culto,1
+012091,Lozza,Villa o Palazzo di interesse storico o artistico,1
+012092,Luino,"Museo, Galleria e/o raccolta",2
+012096,Malnate,"Museo, Galleria e/o raccolta",1
+012097,Marchirolo,"Museo, Galleria e/o raccolta",1
+012113,Porto Ceresio,"Museo, Galleria e/o raccolta",1
+012116,Ranco,"Museo, Galleria e/o raccolta",1
+012118,Samarate,"Museo, Galleria e/o raccolta",1
+012119,Saronno,Chiesa o edificio di culto,1
+012119,Saronno,"Museo, Galleria e/o raccolta",4
+012120,Sesto Calende,"Museo, Galleria e/o raccolta",1
+012123,Somma Lombardo,Villa o Palazzo di interesse storico o artistico,1
+012124,Sumirago,"Museo, Galleria e/o raccolta",1
+012127,Tradate,"Museo, Galleria e/o raccolta",2
+012133,Varese,Archivio,1
+012133,Varese,"Museo, Galleria e/o raccolta",5
+012133,Varese,Villa o Palazzo di interesse storico o artistico,1
+012136,Venegono Inferiore,"Museo, Galleria e/o raccolta",1
+012139,Viggiù,"Museo, Galleria e/o raccolta",2
+012142,Maccagno con Pino e Veddasca,"Museo, Galleria e/o raccolta",1
+013004,Albese con Cassano,"Museo, Galleria e/o raccolta",1
+013062,Cavargna,"Museo, Galleria e/o raccolta",1
+013075,Como,Archivio di Stato,1
+013075,Como,"Museo, Galleria e/o raccolta",8
+013090,Dongo,"Museo, Galleria e/o raccolta",1
+013097,Eupilio,"Museo, Galleria e/o raccolta",1
+013110,Grandate,"Museo, Galleria e/o raccolta",1
+013111,Grandola ed Uniti,"Museo, Galleria e/o raccolta",1
+013121,Lambrugo,"Museo, Galleria e/o raccolta",1
+013139,Magreglio,"Museo, Galleria e/o raccolta",1
+013145,Menaggio,Villa o Palazzo di interesse storico o artistico,1
+013183,Pianello del Lario,"Museo, Galleria e/o raccolta",1
+013187,Ponna,"Museo, Galleria e/o raccolta",1
+013227,Turate,"Museo, Galleria e/o raccolta",1
+013250,Bellagio,"Museo, Galleria e/o raccolta",1
+013252,Tremezzina,Villa o Palazzo di interesse storico o artistico,2
+013253,Alta Valle Intelvi,"Museo, Galleria e/o raccolta",3
+014009,Bormio,Altro,1
+014009,Bormio,"Museo, Galleria e/o raccolta",2
+014012,Campodolcino,Villa o Palazzo di interesse storico o artistico,1
+014017,Cercino,"Museo, Galleria e/o raccolta",1
+014018,Chiavenna,"Museo, Galleria e/o raccolta",2
+014018,Chiavenna,Parco o Giardino di interesse storico o artistico,1
+014024,Cosio Valtellino,"Museo, Galleria e/o raccolta",1
+014033,Grosio,"Museo, Galleria e/o raccolta",2
+014033,Grosio,Parco Archeologico,1
+014045,Morbegno,Altro,1
+014045,Morbegno,"Museo, Galleria e/o raccolta",1
+014046,Novate Mezzola,Altro,2
+014046,Novate Mezzola,"Museo, Galleria e/o raccolta",1
+014050,Piuro,"Museo, Galleria e/o raccolta",2
+014052,Ponte in Valtellina,"Museo, Galleria e/o raccolta",1
+014061,Sondrio,Archivio di Stato,1
+014061,Sondrio,"Museo, Galleria e/o raccolta",2
+014065,Teglio,I tesori della Cultura,1
+014065,Teglio,Villa o Palazzo di interesse storico o artistico,1
+014066,Tirano,"Museo, Galleria e/o raccolta",1
+014073,Valfurva,"Museo, Galleria e/o raccolta",1
+014074,Val Masino,"Museo, Galleria e/o raccolta",1
+015009,Arese,"Museo, Galleria e/o raccolta",1
+015036,Buccinasco,"Museo, Galleria e/o raccolta",1
+015070,Cernusco sul Naviglio,"Museo, Galleria e/o raccolta",1
+015077,Cinisello Balsamo,"Museo, Galleria e/o raccolta",1
+015085,Corbetta,"Museo, Galleria e/o raccolta",1
+015096,Cuggiono,"Museo, Galleria e/o raccolta",1
+015105,Garbagnate Milanese,"Museo, Galleria e/o raccolta",1
+015115,Lacchiarella,"Museo, Galleria e/o raccolta",1
+015116,Lainate,Parco o Giardino di interesse storico o artistico,1
+015118,Legnano,Architettura Civile,1
+015118,Legnano,"Museo, Galleria e/o raccolta",1
+015139,Mediglia,"Museo, Galleria e/o raccolta",1
+015140,Melegnano,Villa o Palazzo di interesse storico o artistico,1
+015146,Milano,Altro,2
+015146,Milano,Architettura Fortificata,1
+015146,Milano,Archivio di Stato,1
+015146,Milano,Biblioteca,1
+015146,Milano,Biblioteca Statale,1
+015146,Milano,Chiesa o edificio di culto,1
+015146,Milano,I tesori della Cultura,2
+015146,Milano,"Museo, Galleria e/o raccolta",58
+015146,Milano,Parco Archeologico,1
+015146,Milano,"Soprintendenza Archeologia, Belle Arti e Paesaggio",1
+015146,Milano,Villa o Palazzo di interesse storico o artistico,3
+015150,Morimondo,Chiesa o edificio di culto,1
+015150,Morimondo,"Museo, Galleria e/o raccolta",1
+015158,Noviglio,"Museo, Galleria e/o raccolta",1
+015168,Parabiago,"Museo, Galleria e/o raccolta",1
+015181,Rescaldina,"Museo, Galleria e/o raccolta",1
+015189,Rozzano,"Museo, Galleria e/o raccolta",1
+015191,San Colombano al Lambro,"Museo, Galleria e/o raccolta",1
+015206,Senago,"Museo, Galleria e/o raccolta",1
+016004,Albino,"Museo, Galleria e/o raccolta",3
+016006,Almenno San Bartolomeo,"Museo, Galleria e/o raccolta",1
+016008,Alzano Lombardo,"Museo, Galleria e/o raccolta",1
+016012,Ardesio,"Museo, Galleria e/o raccolta",1
+016024,Bergamo,Architettura Civile,1
+016024,Bergamo,Archivio di Stato,1
+016024,Bergamo,Area Archeologica,1
+016024,Bergamo,Biblioteca,1
+016024,Bergamo,Monumento,1
+016024,Bergamo,"Museo, Galleria e/o raccolta",11
+016037,Brembate,"Museo, Galleria e/o raccolta",1
+016048,Camerata Cornello,"Museo, Galleria e/o raccolta",1
+016053,Caravaggio,"Museo, Galleria e/o raccolta",1
+016058,Casazza,"Museo, Galleria e/o raccolta",1
+016070,Cene,"Museo, Galleria e/o raccolta",1
+016077,Clusone,"Museo, Galleria e/o raccolta",1
+016086,Costa Volpino,Archivio di Stato,1
+016091,Dalmine,"Museo, Galleria e/o raccolta",1
+016108,Gandino,"Museo, Galleria e/o raccolta",1
+016124,Leffe,"Museo, Galleria e/o raccolta",1
+016128,Lovere,"Museo, Galleria e/o raccolta",2
+016130,Luzzana,"Museo, Galleria e/o raccolta",1
+016146,Oltre il Colle,"Museo, Galleria e/o raccolta",1
+016148,Oneta,"Museo, Galleria e/o raccolta",1
+016158,Parre,Parco Archeologico,1
+016168,Ponte Nossa,Monumento di Archeologia Industriale,1
+016171,Pontida,Chiesa o edificio di culto,1
+016171,Pontida,"Museo, Galleria e/o raccolta",1
+016183,Romano di Lombardia,"Museo, Galleria e/o raccolta",3
+016188,San Giovanni Bianco,Architettura Civile,1
+016188,San Giovanni Bianco,"Museo, Galleria e/o raccolta",1
+016190,San Pellegrino Terme,"Museo, Galleria e/o raccolta",1
+016193,Sarnico,"Museo, Galleria e/o raccolta",1
+016195,Schilpario,"Museo, Galleria e/o raccolta",6
+016203,Sotto il Monte Giovanni XXIII,"Museo, Galleria e/o raccolta",1
+016217,Torre Pallavicina,"Museo, Galleria e/o raccolta",1
+016219,Treviglio,"Museo, Galleria e/o raccolta",1
+016222,Urgnano,"Museo, Galleria e/o raccolta",1
+016229,Valtorta,Monumento,1
+016229,Valtorta,"Museo, Galleria e/o raccolta",3
+016233,Verdello,"Museo, Galleria e/o raccolta",1
+016239,Villa d'Almè,"Museo, Galleria e/o raccolta",1
+016243,Vilminore di Scalve,"Museo, Galleria e/o raccolta",1
+016245,Zanica,Chiesa o edificio di culto,1
+016246,Zogno,"Museo, Galleria e/o raccolta",2
+017002,Adro,"Museo, Galleria e/o raccolta",1
+017007,Artogne,"Museo, Galleria e/o raccolta",1
+017010,Bagolino,"Museo, Galleria e/o raccolta",1
+017018,Bienno,"Museo, Galleria e/o raccolta",5
+017023,Botticino,"Museo, Galleria e/o raccolta",1
+017024,Bovegno,Monumento di Archeologia Industriale,1
+017028,Breno,Chiesa o edificio di culto,1
+017028,Breno,"Museo, Galleria e/o raccolta",2
+017029,Brescia,Architettura Civile,1
+017029,Brescia,Archivio di Stato,1
+017029,Brescia,Area Archeologica,2
+017029,Brescia,"Museo, Galleria e/o raccolta",15
+017034,Calvisano,"Museo, Galleria e/o raccolta",1
+017035,Capo di Ponte,Area Archeologica,1
+017035,Capo di Ponte,"Museo, Galleria e/o raccolta",2
+017035,Capo di Ponte,Parco Archeologico,1
+017036,Capovalle,"Museo, Galleria e/o raccolta",1
+017038,Capriolo,"Museo, Galleria e/o raccolta",1
+017039,Carpenedolo,"Museo, Galleria e/o raccolta",1
+017046,Cazzago San Martino,"Museo, Galleria e/o raccolta",1
+017047,Cedegolo,"Museo, Galleria e/o raccolta",1
+017049,Cerveno,"Museo, Galleria e/o raccolta",1
+017050,Ceto,Area Archeologica,1
+017052,Chiari,"Museo, Galleria e/o raccolta",1
+017055,Cividate Camuno,Area Archeologica,1
+017055,Cividate Camuno,"Museo, Galleria e/o raccolta",1
+017056,Coccaglio,"Museo, Galleria e/o raccolta",1
+017061,Concesio,"Museo, Galleria e/o raccolta",1
+017062,Corte Franca,"Museo, Galleria e/o raccolta",1
+017063,Corteno Golgi,"Museo, Galleria e/o raccolta",1
+017065,Darfo Boario Terme,"Museo, Galleria e/o raccolta",1
+017067,Desenzano del Garda,Area Archeologica,1
+017067,Desenzano del Garda,"Museo, Galleria e/o raccolta",2
+017074,Gardone Riviera,Parco o Giardino di interesse storico o artistico,1
+017074,Gardone Riviera,Villa o Palazzo di interesse storico o artistico,1
+017075,Gardone Val Trompia,Altro,1
+017075,Gardone Val Trompia,"Museo, Galleria e/o raccolta",1
+017076,Gargnano,"Museo, Galleria e/o raccolta",1
+017077,Gavardo,"Museo, Galleria e/o raccolta",1
+017080,Gottolengo,Altro,2
+017080,Gottolengo,Architettura Civile,1
+017080,Gottolengo,Architettura Fortificata,1
+017080,Gottolengo,Chiesa o edificio di culto,7
+017080,Gottolengo,"Museo, Galleria e/o raccolta",1
+017086,Isorella,Chiesa o edificio di culto,1
+017090,Lodrino,"Museo, Galleria e/o raccolta",1
+017092,Lonato del Garda,Area Archeologica,1
+017092,Lonato del Garda,"Museo, Galleria e/o raccolta",1
+017092,Lonato del Garda,Villa o Palazzo di interesse storico o artistico,1
+017097,Maclodio,"Museo, Galleria e/o raccolta",1
+017098,Magasa,"Museo, Galleria e/o raccolta",1
+017100,Malegno,Monumento di Archeologia Industriale,1
+017102,Manerba del Garda,"Museo, Galleria e/o raccolta",1
+017103,Manerbio,"Museo, Galleria e/o raccolta",1
+017107,Mazzano,"Museo, Galleria e/o raccolta",5
+017113,Montichiari,"Museo, Galleria e/o raccolta",4
+017123,Ome,"Museo, Galleria e/o raccolta",1
+017128,Ossimo,"Museo, Galleria e/o raccolta",1
+017133,Palazzolo sull'Oglio,Architettura Civile,1
+017133,Palazzolo sull'Oglio,"Museo, Galleria e/o raccolta",1
+017140,Pertica Bassa,"Museo, Galleria e/o raccolta",1
+017141,Pezzaze,"Museo, Galleria e/o raccolta",1
+017148,Ponte di Legno,"Museo, Galleria e/o raccolta",1
+017160,Remedello,"Museo, Galleria e/o raccolta",2
+017161,Rezzato,"Museo, Galleria e/o raccolta",1
+017163,Rodengo Saiano,"Museo, Galleria e/o raccolta",1
+017168,Sabbio Chiese,"Museo, Galleria e/o raccolta",1
+017170,Salò,"Museo, Galleria e/o raccolta",3
+017174,Sarezzo,"Museo, Galleria e/o raccolta",1
+017179,Sirmione,Architettura Fortificata,1
+017179,Sirmione,Area Archeologica,1
+017183,Tavernole sul Mella,"Museo, Galleria e/o raccolta",1
+017184,Temù,"Museo, Galleria e/o raccolta",1
+017185,Tignale,"Museo, Galleria e/o raccolta",1
+017187,Toscolano-Maderno,Area Archeologica,2
+017187,Toscolano-Maderno,"Museo, Galleria e/o raccolta",2
+017188,Travagliato,"Museo, Galleria e/o raccolta",1
+017194,Valvestino,"Museo, Galleria e/o raccolta",2
+018037,Casteggio,"Museo, Galleria e/o raccolta",1
+018046,Certosa di Pavia,"Museo, Galleria e/o raccolta",1
+018065,Frascarolo,"Museo, Galleria e/o raccolta",1
+018068,Gambolò,"Museo, Galleria e/o raccolta",1
+018071,Gerenzago,"Museo, Galleria e/o raccolta",1
+018083,Lomello,"Museo, Galleria e/o raccolta",1
+018088,Mede,"Museo, Galleria e/o raccolta",2
+018092,Mezzanino,"Museo, Galleria e/o raccolta",1
+018094,Montalto Pavese,"Museo, Galleria e/o raccolta",2
+018102,Mortara,"Museo, Galleria e/o raccolta",1
+018104,Olevano di Lomellina,"Museo, Galleria e/o raccolta",1
+018110,Pavia,Archivio di Stato,1
+018110,Pavia,Biblioteca Statale,1
+018110,Pavia,"Museo, Galleria e/o raccolta",12
+018110,Pavia,Parco o Giardino di interesse storico o artistico,1
+018118,Portalbera,"Museo, Galleria e/o raccolta",1
+018128,Romagnese,"Museo, Galleria e/o raccolta",1
+018138,Sannazzaro de' Burgondi,"Museo, Galleria e/o raccolta",1
+018141,Sant'Alessio con Vialone,Parco o Giardino di interesse storico o artistico,1
+018142,Santa Margherita di Staffora,Area Archeologica,1
+018146,Sartirana Lomellina,"Museo, Galleria e/o raccolta",1
+018147,Scaldasole,Architettura Fortificata,1
+018153,Stradella,"Museo, Galleria e/o raccolta",3
+018177,Vigevano,"Museo, Galleria e/o raccolta",6
+018182,Voghera,"Museo, Galleria e/o raccolta",2
+018184,Zavattarello,Architettura Fortificata,1
+018184,Zavattarello,"Museo, Galleria e/o raccolta",1
+019021,Casalmaggiore,"Museo, Galleria e/o raccolta",3
+019025,Castelleone,"Museo, Galleria e/o raccolta",1
+019035,Crema,"Museo, Galleria e/o raccolta",1
+019036,Cremona,Archivio di Stato,2
+019036,Cremona,Biblioteca Statale,1
+019036,Cremona,"Museo, Galleria e/o raccolta",6
+019062,Offanengo,"Museo, Galleria e/o raccolta",1
+019064,Ostiano,"Museo, Galleria e/o raccolta",1
+019065,Paderno Ponchielli,"Museo, Galleria e/o raccolta",1
+019066,Palazzo Pignano,Area Archeologica,1
+019069,Pescarolo ed Uniti,Architettura Civile,1
+019076,Pizzighettone,"Museo, Galleria e/o raccolta",1
+019089,San Daniele Po,"Museo, Galleria e/o raccolta",1
+019097,Soncino,"Museo, Galleria e/o raccolta",3
+019098,Soresina,"Museo, Galleria e/o raccolta",1
+019116,Piadena Drizzona,"Museo, Galleria e/o raccolta",1
+020002,Asola,"Museo, Galleria e/o raccolta",2
+020008,Canneto sull'Oglio,"Museo, Galleria e/o raccolta",1
+020015,Castel Goffredo,Altro,1
+020016,Castellucchio,Altro,1
+020017,Castiglione delle Stiviere,Altro,1
+020017,Castiglione delle Stiviere,"Museo, Galleria e/o raccolta",2
+020018,Cavriana,"Museo, Galleria e/o raccolta",1
+020024,Gazoldo degli Ippoliti,"Museo, Galleria e/o raccolta",1
+020025,Gazzuolo,"Museo, Galleria e/o raccolta",1
+020030,Mantova,Altro,4
+020030,Mantova,Archivio di Stato,1
+020030,Mantova,Monumento,2
+020030,Mantova,"Museo, Galleria e/o raccolta",7
+020030,Mantova,Villa o Palazzo di interesse storico o artistico,1
+020034,Medole,"Museo, Galleria e/o raccolta",1
+020038,Ostiglia,Altro,1
+020038,Ostiglia,"Museo, Galleria e/o raccolta",1
+020039,Pegognaga,"Museo, Galleria e/o raccolta",1
+020044,Ponti sul Mincio,"Museo, Galleria e/o raccolta",1
+020047,Quistello,Altro,1
+020047,Quistello,"Museo, Galleria e/o raccolta",2
+020048,Redondesco,"Museo, Galleria e/o raccolta",1
+020051,Rodigo,Altro,1
+020052,Roncoferraro,Chiesa o edificio di culto,1
+020052,Roncoferraro,"Museo, Galleria e/o raccolta",1
+020054,Sabbioneta,Architettura Civile,1
+020054,Sabbioneta,"Museo, Galleria e/o raccolta",1
+020055,San Benedetto Po,"Museo, Galleria e/o raccolta",1
+020061,Sermide e Felonica,Altro,1
+020063,Solferino,Altro,1
+020065,Suzzara,Altro,1
+020065,Suzzara,"Museo, Galleria e/o raccolta",1
+020066,Viadana,"Museo, Galleria e/o raccolta",1
+020068,Villimpenta,Altro,1
+020071,Borgo Virgilio,"Museo, Galleria e/o raccolta",1
+020072,Borgo Mantovano,"Museo, Galleria e/o raccolta",1
+020073,Borgocarbonara,"Museo, Galleria e/o raccolta",1
+021001,Aldino/Aldein,"Museo, Galleria e/o raccolta",2
+021003,Anterivo/Altrei,"Museo, Galleria e/o raccolta",1
+021004,Appiano sulla strada del vino/Eppan an der Weinstraße,"Museo, Galleria e/o raccolta",1
+021006,Badia/Abtei,"Museo, Galleria e/o raccolta",1
+021008,Bolzano/Bozen,Architettura Fortificata,1
+021008,Bolzano/Bozen,Archivio di Stato,1
+021008,Bolzano/Bozen,Monumento,1
+021008,Bolzano/Bozen,"Museo, Galleria e/o raccolta",10
+021011,Bressanone/Brixen,"Museo, Galleria e/o raccolta",3
+021013,Brunico/Bruneck,"Museo, Galleria e/o raccolta",2
+021015,Caldaro sulla strada del vino/Kaltern an der Weinstraße,"Museo, Galleria e/o raccolta",1
+021017,Campo Tures/Sand in Taufers,"Museo, Galleria e/o raccolta",1
+021018,Castelbello-Ciardes/Kastelbell-Tschars,"Museo, Galleria e/o raccolta",1
+021022,Chiusa/Klausen,"Museo, Galleria e/o raccolta",2
+021023,Cornedo all'Isarco/Karneid,"Museo, Galleria e/o raccolta",1
+021024,Cortaccia sulla strada del vino/Kurtatsch an der Weinstraße,"Museo, Galleria e/o raccolta",1
+021027,Curon Venosta/Graun im Vinschgau,"Museo, Galleria e/o raccolta",1
+021029,Egna/Neumarkt,"Museo, Galleria e/o raccolta",1
+021032,Fortezza/Franzensfeste,"Museo, Galleria e/o raccolta",1
+021033,Funes/Villnöß,"Museo, Galleria e/o raccolta",1
+021034,Gais/Gais,"Museo, Galleria e/o raccolta",1
+021041,Lana/Lana,"Museo, Galleria e/o raccolta",3
+021046,Malles Venosta/Mals,"Museo, Galleria e/o raccolta",2
+021048,Marlengo/Marling,"Museo, Galleria e/o raccolta",1
+021050,Meltina/Mölten,"Museo, Galleria e/o raccolta",1
+021051,Merano/Meran,"Museo, Galleria e/o raccolta",6
+021054,Moso in Passiria/Moos in Passeier,"Museo, Galleria e/o raccolta",2
+021056,Naturno/Naturns,"Museo, Galleria e/o raccolta",1
+021059,Nova Ponente/Deutschnofen,"Museo, Galleria e/o raccolta",1
+021061,Ortisei/St. Ulrich,"Museo, Galleria e/o raccolta",1
+021062,Parcines/Partschins,"Museo, Galleria e/o raccolta",3
+021068,Predoi/Prettau,"Museo, Galleria e/o raccolta",1
+021070,Racines/Ratschings,"Museo, Galleria e/o raccolta",2
+021081,San Lorenzo di Sebato/St. Lorenzen,"Museo, Galleria e/o raccolta",1
+021087,Scena/Schenna,"Museo, Galleria e/o raccolta",1
+021094,Sluderno/Schluderns,Architettura Fortificata,1
+021095,Stelvio/Stilfs,"Museo, Galleria e/o raccolta",1
+021101,Tirolo/Tirol,"Museo, Galleria e/o raccolta",1
+021107,Val di Vizze/Pfitsch,"Museo, Galleria e/o raccolta",1
+021108,Valle Aurina/Ahrntal,"Museo, Galleria e/o raccolta",1
+021111,Varna/Vahrn,"Museo, Galleria e/o raccolta",1
+021114,Villandro/Villanders,Altro,1
+021114,Villandro/Villanders,Parco Archeologico,1
+021116,Velturno/Feldthurns,Area Archeologica,1
+021116,Velturno/Feldthurns,"Museo, Galleria e/o raccolta",1
+022001,Ala,"Museo, Galleria e/o raccolta",1
+022002,Albiano,"Museo, Galleria e/o raccolta",1
+022006,Arco,"Museo, Galleria e/o raccolta",2
+022007,Avio,Architettura Fortificata,1
+022013,Besenello,"Museo, Galleria e/o raccolta",2
+022022,Borgo Valsugana,"Museo, Galleria e/o raccolta",2
+022025,Brentonico,"Museo, Galleria e/o raccolta",1
+022029,Caderzone Terme,"Museo, Galleria e/o raccolta",1
+022032,Calceranica al Lago,Altro,1
+022033,Caldes,Architettura Fortificata,1
+022034,Caldonazzo,"Museo, Galleria e/o raccolta",1
+022038,Canal San Bovo,"Museo, Galleria e/o raccolta",1
+022039,Canazei,Architettura Civile,1
+022039,Canazei,"Museo, Galleria e/o raccolta",1
+022042,Carisolo,"Museo, Galleria e/o raccolta",1
+022050,Cavalese,"Museo, Galleria e/o raccolta",1
+022050,Cavalese,Villa o Palazzo di interesse storico o artistico,1
+022078,Drena,Architettura Fortificata,1
+022083,Fiavè,Area Archeologica,1
+022085,Fierozzo,Architettura Civile,1
+022087,Folgaria,Altro,1
+022087,Folgaria,Architettura Civile,1
+022087,Folgaria,"Museo, Galleria e/o raccolta",1
+022089,Fornace,"Museo, Galleria e/o raccolta",1
+022098,Isera,"Museo, Galleria e/o raccolta",1
+022102,Lavarone,Architettura Fortificata,1
+022102,Lavarone,"Museo, Galleria e/o raccolta",1
+022109,Luserna,Architettura Civile,1
+022109,Luserna,Architettura Fortificata,1
+022109,Luserna,"Museo, Galleria e/o raccolta",2
+022110,Malé,Altro,1
+022110,Malé,"Museo, Galleria e/o raccolta",1
+022117,Mezzolombardo,"Museo, Galleria e/o raccolta",1
+022118,Moena,Architettura Civile,1
+022118,Moena,"Museo, Galleria e/o raccolta",2
+022133,Palù del Fersina,"Museo, Galleria e/o raccolta",1
+022136,Peio,Altro,1
+022136,Peio,"Museo, Galleria e/o raccolta",1
+022136,Peio,Parco o Giardino di interesse storico o artistico,1
+022139,Pergine Valsugana,Monumento di Archeologia Industriale,1
+022139,Pergine Valsugana,"Museo, Galleria e/o raccolta",3
+022142,Pieve Tesino,"Museo, Galleria e/o raccolta",1
+022144,Pomarolo,"Museo, Galleria e/o raccolta",1
+022147,Predazzo,Altro,2
+022147,Predazzo,"Museo, Galleria e/o raccolta",2
+022150,Rabbi,Altro,1
+022153,Riva del Garda,"Museo, Galleria e/o raccolta",2
+022156,Roncegno Terme,Architettura Civile,1
+022161,Rovereto,Altro,1
+022161,Rovereto,Monumento,1
+022161,Rovereto,Monumento Funerario,1
+022161,Rovereto,"Museo, Galleria e/o raccolta",4
+022161,Rovereto,Villa o Palazzo di interesse storico o artistico,1
+022167,San Michele all'Adige,"Museo, Galleria e/o raccolta",1
+022168,Sant'Orsola Terme,"Museo, Galleria e/o raccolta",1
+022182,Stenico,Architettura Fortificata,1
+022191,Tenno,"Museo, Galleria e/o raccolta",1
+022196,Tesero,"Museo, Galleria e/o raccolta",1
+022205,Trento,Altro,1
+022205,Trento,Architettura Fortificata,1
+022205,Trento,Archivio di Stato,1
+022205,Trento,Area Archeologica,2
+022205,Trento,Monumento,1
+022205,Trento,"Museo, Galleria e/o raccolta",3
+022205,Trento,Regione,1
+022213,Vermiglio,"Museo, Galleria e/o raccolta",1
+022226,Ziano di Fiemme,"Museo, Galleria e/o raccolta",1
+022231,San Lorenzo Dorsino,Parco o Giardino di interesse storico o artistico,1
+022250,San Giovanni di Fassa-Sèn Jan,Architettura Civile,1
+023006,Bardolino,"Museo, Galleria e/o raccolta",1
+023011,Bosco Chiesanuova,Altro,2
+023011,Bosco Chiesanuova,"Museo, Galleria e/o raccolta",1
+023018,Caprino Veronese,"Museo, Galleria e/o raccolta",1
+023023,Cavaion Veronese,"Museo, Galleria e/o raccolta",1
+023027,Cologna Veneta,"Museo, Galleria e/o raccolta",1
+023031,Dolcè,Villa o Palazzo di interesse storico o artistico,1
+023040,Isola della Scala,"Museo, Galleria e/o raccolta",1
+023044,Legnago,"Museo, Galleria e/o raccolta",2
+023049,Montecchia di Crosara,"Museo, Galleria e/o raccolta",1
+023059,Peschiera del Garda,Area Archeologica,1
+023062,Rivoli Veronese,"Museo, Galleria e/o raccolta",1
+023069,San Bonifacio,"Museo, Galleria e/o raccolta",1
+023078,Sant'Anna d'Alfaedo,"Museo, Galleria e/o raccolta",1
+023080,Selva di Progno,"Museo, Galleria e/o raccolta",1
+023083,Sona,"Museo, Galleria e/o raccolta",1
+023090,Velo Veronese,"Museo, Galleria e/o raccolta",1
+023091,Verona,Architettura Civile,1
+023091,Verona,Archivio di Stato,1
+023091,Verona,Area Archeologica,11
+023091,Verona,Biblioteca,1
+023091,Verona,Monumento,1
+023091,Verona,"Museo, Galleria e/o raccolta",11
+023093,Vestenanova,"Museo, Galleria e/o raccolta",1
+023096,Villafranca di Verona,"Museo, Galleria e/o raccolta",1
+024009,Asiago,"Museo, Galleria e/o raccolta",1
+024012,Bassano del Grappa,Archivio di Stato,1
+024012,Bassano del Grappa,"Museo, Galleria e/o raccolta",6
+024015,Brendola,"Museo, Galleria e/o raccolta",1
+024017,Brogliano,"Museo, Galleria e/o raccolta",1
+024030,Chiuppano,"Museo, Galleria e/o raccolta",1
+024037,Crespadoro,"Museo, Galleria e/o raccolta",1
+024040,Fara Vicentino,"Museo, Galleria e/o raccolta",1
+024055,Malo,"Museo, Galleria e/o raccolta",3
+024057,Marostica,"Museo, Galleria e/o raccolta",1
+024061,Montecchio Maggiore,"Museo, Galleria e/o raccolta",1
+024064,Montegalda,"Museo, Galleria e/o raccolta",1
+024073,Nove,"Museo, Galleria e/o raccolta",1
+024086,Romano d'Ezzelino,"Museo, Galleria e/o raccolta",1
+024095,Santorso,"Museo, Galleria e/o raccolta",1
+024096,San Vito di Leguzzano,"Museo, Galleria e/o raccolta",1
+024100,Schio,"Museo, Galleria e/o raccolta",4
+024100,Schio,Villa o Palazzo di interesse storico o artistico,1
+024106,Tonezza del Cimone,"Museo, Galleria e/o raccolta",1
+024110,Trissino,Area Archeologica,1
+024111,Valdagno,"Museo, Galleria e/o raccolta",1
+024116,Vicenza,Archivio di Stato,1
+024116,Vicenza,Area Archeologica,3
+024116,Vicenza,Chiesa o edificio di culto,1
+024116,Vicenza,"Museo, Galleria e/o raccolta",8
+024116,Vicenza,Villa o Palazzo di interesse storico o artistico,1
+024124,Barbarano Mossano,Area Archeologica,1
+024125,Valbrenta,"Museo, Galleria e/o raccolta",2
+024127,Lusiana Conco,"Museo, Galleria e/o raccolta",1
+024128,Sovizzo,Area Archeologica,1
+025006,Belluno,Archivio di Stato,1
+025006,Belluno,I tesori della Cultura,1
+025006,Belluno,"Museo, Galleria e/o raccolta",2
+025011,Cesiomaggiore,"Museo, Galleria e/o raccolta",2
+025012,Chies d'Alpago,"Museo, Galleria e/o raccolta",1
+025016,Cortina d'Ampezzo,"Museo, Galleria e/o raccolta",1
+025021,Feltre,Area Archeologica,1
+025036,Pedavena,"Museo, Galleria e/o raccolta",1
+025039,Pieve di Cadore,"Museo, Galleria e/o raccolta",3
+025053,Sedico,"Museo, Galleria e/o raccolta",1
+025054,Selva di Cadore,"Museo, Galleria e/o raccolta",1
+025060,Tambre,"Museo, Galleria e/o raccolta",1
+025071,Longarone,"Museo, Galleria e/o raccolta",1
+025074,Borgo Valbelluna,Area Archeologica,1
+025074,Borgo Valbelluna,"Museo, Galleria e/o raccolta",1
+025075,Setteville,"Museo, Galleria e/o raccolta",1
+026003,Asolo,"Museo, Galleria e/o raccolta",1
+026012,Castelfranco Veneto,"Museo, Galleria e/o raccolta",1
+026012,Castelfranco Veneto,Villa o Palazzo di interesse storico o artistico,1
+026013,Castello di Godego,"Museo, Galleria e/o raccolta",1
+026021,Conegliano,"Museo, Galleria e/o raccolta",3
+026023,Cornuda,"Museo, Galleria e/o raccolta",1
+026039,Maser,Villa o Palazzo di interesse storico o artistico,1
+026043,Mogliano Veneto,"Museo, Galleria e/o raccolta",1
+026046,Montebelluna,"Museo, Galleria e/o raccolta",1
+026051,Oderzo,Area Archeologica,2
+026051,Oderzo,"Museo, Galleria e/o raccolta",3
+026068,Riese Pio X,"Museo, Galleria e/o raccolta",1
+026069,Roncade,Architettura Fortificata,1
+026086,Treviso,Archivio di Stato,1
+026086,Treviso,"Museo, Galleria e/o raccolta",4
+026092,Vittorio Veneto,Chiesa o edificio di culto,1
+026092,Vittorio Veneto,"Museo, Galleria e/o raccolta",4
+026093,Volpago del Montello,Altro,1
+027002,Campagna Lupia,"Museo, Galleria e/o raccolta",1
+027003,Campolongo Maggiore,"Museo, Galleria e/o raccolta",1
+027005,Caorle,"Museo, Galleria e/o raccolta",1
+027008,Chioggia,"Museo, Galleria e/o raccolta",1
+027011,Concordia Sagittaria,Area Archeologica,4
+027012,Dolo,"Museo, Galleria e/o raccolta",1
+027012,Dolo,Villa o Palazzo di interesse storico o artistico,1
+027023,Mira,Amministrazione dello Stato,1
+027029,Portogruaro,Area Archeologica,1
+027029,Portogruaro,"Museo, Galleria e/o raccolta",2
+027031,Quarto d'Altino,Area Archeologica,1
+027031,Quarto d'Altino,"Museo, Galleria e/o raccolta",1
+027032,Salzano,"Museo, Galleria e/o raccolta",1
+027033,San Donà di Piave,"Museo, Galleria e/o raccolta",1
+027039,Stra,Villa o Palazzo di interesse storico o artistico,1
+027041,Torre di Mosto,"Museo, Galleria e/o raccolta",2
+027042,Venezia,Archivio di Stato,3
+027042,Venezia,Area Archeologica,1
+027042,Venezia,Biblioteca Statale,2
+027042,Venezia,Chiesa o edificio di culto,1
+027042,Venezia,I tesori della Cultura,1
+027042,Venezia,Monumento,4
+027042,Venezia,"Museo, Galleria e/o raccolta",23
+028001,Abano Terme,"Museo, Galleria e/o raccolta",1
+028005,Arquà Petrarca,"Museo, Galleria e/o raccolta",2
+028009,Baone,"Museo, Galleria e/o raccolta",1
+028011,Battaglia Terme,"Museo, Galleria e/o raccolta",1
+028013,Borgoricco,"Museo, Galleria e/o raccolta",1
+028031,Cinto Euganeo,"Museo, Galleria e/o raccolta",1
+028032,Cittadella,"Museo, Galleria e/o raccolta",1
+028037,Este,"Museo, Galleria e/o raccolta",1
+028055,Monselice,"Museo, Galleria e/o raccolta",1
+028056,Montagnana,"Museo, Galleria e/o raccolta",1
+028057,Montegrotto Terme,Area Archeologica,1
+028057,Montegrotto Terme,"Museo, Galleria e/o raccolta",1
+028060,Padova,Altro,1
+028060,Padova,Archivio di Stato,1
+028060,Padova,Biblioteca Statale,2
+028060,Padova,"Museo, Galleria e/o raccolta",11
+028060,Padova,Parco o Giardino di interesse storico o artistico,1
+028060,Padova,Villa o Palazzo di interesse storico o artistico,1
+028077,San Martino di Lupari,"Museo, Galleria e/o raccolta",1
+028089,Teolo,Biblioteca Statale,1
+028089,Teolo,"Museo, Galleria e/o raccolta",1
+028091,Tombolo,"Museo, Galleria e/o raccolta",1
+028102,Villa Estense,"Museo, Galleria e/o raccolta",1
+028102,Villa Estense,Villa o Palazzo di interesse storico o artistico,1
+028106,Due Carrare,"Museo, Galleria e/o raccolta",1
+029001,Adria,I tesori della Cultura,1
+029001,Adria,"Museo, Galleria e/o raccolta",1
+029006,Bergantino,"Museo, Galleria e/o raccolta",1
+029013,Castelnovo Bariano,"Museo, Galleria e/o raccolta",1
+029024,Fratta Polesine,"Museo, Galleria e/o raccolta",2
+029034,Papozze,"Museo, Galleria e/o raccolta",1
+029041,Rovigo,Archivio di Stato,1
+029041,Rovigo,"Museo, Galleria e/o raccolta",2
+029046,Taglio di Po,"Museo, Galleria e/o raccolta",1
+029052,Porto Viro,"Museo, Galleria e/o raccolta",1
+030001,Aiello del Friuli,"Museo, Galleria e/o raccolta",1
+030003,Ampezzo,"Museo, Galleria e/o raccolta",2
+030004,Aquileia,Area Archeologica,4
+030004,Aquileia,Chiesa o edificio di culto,1
+030004,Aquileia,I tesori della Cultura,1
+030004,Aquileia,"Museo, Galleria e/o raccolta",1
+030004,Aquileia,Villa o Palazzo di interesse storico o artistico,1
+030007,Attimis,"Museo, Galleria e/o raccolta",1
+030013,Buja,Architettura Civile,1
+030014,Buttrio,"Museo, Galleria e/o raccolta",1
+030019,Cassacco,"Museo, Galleria e/o raccolta",1
+030022,Cercivento,Monumento di Archeologia Industriale,1
+030026,Cividale del Friuli,Chiesa o edificio di culto,2
+030026,Cividale del Friuli,I tesori della Cultura,2
+030026,Cividale del Friuli,Monumento,1
+030026,Cividale del Friuli,Monumento Funerario,1
+030026,Cividale del Friuli,"Museo, Galleria e/o raccolta",4
+030027,Codroipo,"Museo, Galleria e/o raccolta",3
+030027,Codroipo,Villa o Palazzo di interesse storico o artistico,1
+030028,Colloredo di Monte Albano,Architettura Fortificata,1
+030031,Coseano,"Museo, Galleria e/o raccolta",1
+030034,Drenchia,"Museo, Galleria e/o raccolta",1
+030037,Fagagna,"Museo, Galleria e/o raccolta",1
+030040,Forni Avoltri,"Museo, Galleria e/o raccolta",1
+030043,Gemona del Friuli,"Museo, Galleria e/o raccolta",3
+030045,Grimacco,"Museo, Galleria e/o raccolta",1
+030051,Lusevera,"Museo, Galleria e/o raccolta",1
+030054,Malborghetto Valbruna,"Museo, Galleria e/o raccolta",2
+030058,Mereto di Tomba,"Museo, Galleria e/o raccolta",1
+030060,Moimacco,"Museo, Galleria e/o raccolta",2
+030067,Ovaro,Chiesa o edificio di culto,1
+030068,Pagnacco,"Museo, Galleria e/o raccolta",1
+030070,Palmanova,Architettura Fortificata,1
+030070,Palmanova,"Museo, Galleria e/o raccolta",3
+030071,Paluzza,Architettura Fortificata,1
+030071,Paluzza,"Museo, Galleria e/o raccolta",1
+030073,Paularo,Architettura Fortificata,1
+030073,Paularo,"Museo, Galleria e/o raccolta",1
+030079,Pozzuolo del Friuli,"Museo, Galleria e/o raccolta",1
+030081,Prato Carnico,"Museo, Galleria e/o raccolta",3
+030084,Preone,"Museo, Galleria e/o raccolta",1
+030087,Ragogna,"Museo, Galleria e/o raccolta",1
+030090,Reana del Rojale,"Museo, Galleria e/o raccolta",1
+030091,Remanzacco,"Museo, Galleria e/o raccolta",1
+030092,Resia,"Museo, Galleria e/o raccolta",2
+030093,Resiutta,"Museo, Galleria e/o raccolta",1
+030099,San Daniele del Friuli,"Museo, Galleria e/o raccolta",2
+030099,San Daniele del Friuli,Villa o Palazzo di interesse storico o artistico,1
+030101,San Giovanni al Natisone,Villa o Palazzo di interesse storico o artistico,1
+030103,San Pietro al Natisone,Altro,1
+030107,Sauris,"Museo, Galleria e/o raccolta",2
+030109,Sedegliano,"Museo, Galleria e/o raccolta",1
+030116,Tarcento,Villa o Palazzo di interesse storico o artistico,1
+030117,Tarvisio,"Museo, Galleria e/o raccolta",2
+030121,Tolmezzo,"Museo, Galleria e/o raccolta",1
+030123,Torviscosa,"Museo, Galleria e/o raccolta",1
+030129,Udine,Archivio di Stato,1
+030129,Udine,Chiesa o edificio di culto,2
+030129,Udine,"Museo, Galleria e/o raccolta",3
+030131,Venzone,Monumento Funerario,1
+030131,Venzone,"Museo, Galleria e/o raccolta",1
+030132,Verzegnis,"Museo, Galleria e/o raccolta",1
+030133,Villa Santina,Area Archeologica,1
+030136,Zuglio,Area Archeologica,1
+030136,Zuglio,"Museo, Galleria e/o raccolta",1
+030137,Forgaria nel Friuli,"Museo, Galleria e/o raccolta",2
+030188,Rivignano Teor,"Museo, Galleria e/o raccolta",1
+030189,Sappada,"Museo, Galleria e/o raccolta",1
+030191,Treppo Ligosullo,"Museo, Galleria e/o raccolta",1
+031002,Cormons,"Museo, Galleria e/o raccolta",2
+031005,Farra d'Isonzo,"Museo, Galleria e/o raccolta",1
+031006,Fogliano Redipuglia,"Museo, Galleria e/o raccolta",1
+031007,Gorizia,Architettura Fortificata,1
+031007,Gorizia,Archivio di Stato,1
+031007,Gorizia,Biblioteca Statale,1
+031007,Gorizia,"Museo, Galleria e/o raccolta",5
+031007,Gorizia,Parco o Giardino di interesse storico o artistico,1
+031008,Gradisca d'Isonzo,"Museo, Galleria e/o raccolta",2
+031009,Grado,Area Archeologica,1
+031009,Grado,"Museo, Galleria e/o raccolta",1
+031012,Monfalcone,"Museo, Galleria e/o raccolta",3
+031016,Ronchi dei Legionari,"Museo, Galleria e/o raccolta",1
+032001,Duino Aurisina-Devin Nabrežina,Area Archeologica,1
+032001,Duino Aurisina-Devin Nabrežina,Chiesa o edificio di culto,1
+032001,Duino Aurisina-Devin Nabrežina,Villa o Palazzo di interesse storico o artistico,1
+032002,Monrupino-Repentabor,Architettura Civile,1
+032003,Muggia,"Museo, Galleria e/o raccolta",5
+032004,San Dorligo della Valle-Dolina,Area Archeologica,1
+032005,Sgonico-Zgonik,Area Archeologica,1
+032005,Sgonico-Zgonik,"Museo, Galleria e/o raccolta",1
+032006,Trieste,Altro,1
+032006,Trieste,Archivio di Stato,1
+032006,Trieste,Area Archeologica,1
+032006,Trieste,Biblioteca Statale,1
+032006,Trieste,Chiesa o edificio di culto,1
+032006,Trieste,Monumento,1
+032006,Trieste,Monumento di Archeologia Industriale,1
+032006,Trieste,"Museo, Galleria e/o raccolta",34
+032006,Trieste,Parco o Giardino di interesse storico o artistico,1
+032006,Trieste,Villa o Palazzo di interesse storico o artistico,2
+033002,Alseno,"Museo, Galleria e/o raccolta",1
+033004,Bettola,"Museo, Galleria e/o raccolta",1
+033005,Bobbio,Architettura Fortificata,1
+033005,Bobbio,"Museo, Galleria e/o raccolta",3
+033012,Castell'Arquato,Monumento,1
+033012,Castell'Arquato,"Museo, Galleria e/o raccolta",4
+033013,Castel San Giovanni,Architettura Civile,1
+033013,Castel San Giovanni,"Museo, Galleria e/o raccolta",1
+033013,Castel San Giovanni,Villa o Palazzo di interesse storico o artistico,1
+033018,Cortemaggiore,Architettura Civile,1
+033021,Fiorenzuola d'Arda,Architettura Civile,1
+033022,Gazzola,Architettura Fortificata,1
+033026,Lugagnano Val d'Arda,Architettura Civile,1
+033026,Lugagnano Val d'Arda,Area Archeologica,1
+033027,Monticelli d'Ongina,"Museo, Galleria e/o raccolta",2
+033030,Ottone,"Museo, Galleria e/o raccolta",1
+033032,Piacenza,Architettura Civile,2
+033032,Piacenza,Archivio di Stato,1
+033032,Piacenza,"Museo, Galleria e/o raccolta",13
+033033,Pianello Val Tidone,"Museo, Galleria e/o raccolta",1
+033037,Pontenure,Architettura Civile,1
+033041,San Pietro in Cerro,"Museo, Galleria e/o raccolta",1
+033043,Travo,"Museo, Galleria e/o raccolta",1
+033045,Vigolzone,"Museo, Galleria e/o raccolta",1
+033049,Alta Val Tidone,"Museo, Galleria e/o raccolta",1
+034002,Bardi,"Museo, Galleria e/o raccolta",2
+034003,Bedonia,"Museo, Galleria e/o raccolta",1
+034004,Berceto,"Museo, Galleria e/o raccolta",3
+034007,Busseto,Architettura Civile,1
+034007,Busseto,"Museo, Galleria e/o raccolta",4
+034009,Collecchio,"Museo, Galleria e/o raccolta",2
+034010,Colorno,"Museo, Galleria e/o raccolta",1
+034011,Compiano,"Museo, Galleria e/o raccolta",1
+034013,Felino,"Museo, Galleria e/o raccolta",1
+034014,Fidenza,Architettura Civile,1
+034014,Fidenza,"Museo, Galleria e/o raccolta",3
+034015,Fontanellato,Architettura Civile,1
+034018,Langhirano,Monumento,1
+034018,Langhirano,"Museo, Galleria e/o raccolta",2
+034020,Medesano,"Museo, Galleria e/o raccolta",1
+034023,Montechiarugolo,"Museo, Galleria e/o raccolta",1
+034024,Neviano degli Arduini,"Museo, Galleria e/o raccolta",3
+034025,Noceto,"Museo, Galleria e/o raccolta",2
+034027,Parma,Architettura Civile,3
+034027,Parma,Archivio di Stato,1
+034027,Parma,Biblioteca Statale,1
+034027,Parma,Chiesa o edificio di culto,1
+034027,Parma,Monumento,1
+034027,Parma,"Museo, Galleria e/o raccolta",23
+034027,Parma,Parco o Giardino di interesse storico o artistico,1
+034030,Roccabianca,"Museo, Galleria e/o raccolta",1
+034032,Salsomaggiore Terme,Architettura Civile,1
+034032,Salsomaggiore Terme,"Museo, Galleria e/o raccolta",2
+034033,San Secondo Parmense,Architettura Civile,1
+034036,Soragna,"Museo, Galleria e/o raccolta",4
+034042,Traversetolo,"Museo, Galleria e/o raccolta",2
+034044,Valmozzola,"Museo, Galleria e/o raccolta",1
+034050,Polesine Zibello,Architettura Civile,1
+034050,Polesine Zibello,"Museo, Galleria e/o raccolta",1
+035002,Bagnolo in Piano,Altro,1
+035002,Bagnolo in Piano,Architettura Civile,1
+035005,Boretto,"Museo, Galleria e/o raccolta",3
+035006,Brescello,"Museo, Galleria e/o raccolta",2
+035009,Campagnola Emilia,"Museo, Galleria e/o raccolta",1
+035015,Castelnovo di Sotto,"Museo, Galleria e/o raccolta",2
+035018,Canossa,Monumento,1
+035018,Canossa,"Museo, Galleria e/o raccolta",1
+035020,Correggio,Architettura Civile,2
+035020,Correggio,"Museo, Galleria e/o raccolta",2
+035022,Gattatico,"Museo, Galleria e/o raccolta",1
+035023,Gualtieri,Altro,1
+035023,Gualtieri,"Museo, Galleria e/o raccolta",1
+035024,Guastalla,Architettura Civile,1
+035024,Guastalla,"Museo, Galleria e/o raccolta",2
+035026,Luzzara,Architettura Civile,1
+035026,Luzzara,"Museo, Galleria e/o raccolta",1
+035027,Montecchio Emilia,"Museo, Galleria e/o raccolta",2
+035028,Novellara,Architettura Civile,1
+035028,Novellara,"Museo, Galleria e/o raccolta",2
+035029,Poviglio,"Museo, Galleria e/o raccolta",1
+035032,Reggiolo,Architettura Civile,1
+035032,Reggiolo,"Museo, Galleria e/o raccolta",1
+035033,Reggio nell'Emilia,Architettura Civile,1
+035033,Reggio nell'Emilia,Archivio di Stato,1
+035033,Reggio nell'Emilia,"Museo, Galleria e/o raccolta",9
+035033,Reggio nell'Emilia,Parco o Giardino di interesse storico o artistico,1
+035034,Rio Saliceto,Architettura Civile,1
+035035,Rolo,"Museo, Galleria e/o raccolta",1
+035036,Rubiera,Architettura Civile,1
+035036,Rubiera,"Museo, Galleria e/o raccolta",1
+035037,San Martino in Rio,"Museo, Galleria e/o raccolta",3
+035038,San Polo d'Enza,"Museo, Galleria e/o raccolta",1
+035040,Scandiano,Architettura Civile,1
+035040,Scandiano,"Museo, Galleria e/o raccolta",1
+035042,Vetto,"Museo, Galleria e/o raccolta",1
+035045,Villa Minozzo,"Museo, Galleria e/o raccolta",2
+035046,Ventasso,"Museo, Galleria e/o raccolta",1
+036001,Bastiglia,"Museo, Galleria e/o raccolta",1
+036003,Campogalliano,"Museo, Galleria e/o raccolta",1
+036005,Carpi,Architettura Civile,1
+036005,Carpi,"Museo, Galleria e/o raccolta",3
+036006,Castelfranco Emilia,"Museo, Galleria e/o raccolta",2
+036007,Castelnuovo Rangone,Parco Archeologico,1
+036008,Castelvetro di Modena,"Museo, Galleria e/o raccolta",1
+036012,Finale Emilia,Altro,1
+036012,Finale Emilia,"Museo, Galleria e/o raccolta",2
+036013,Fiorano Modenese,Architettura Fortificata,1
+036013,Fiorano Modenese,"Museo, Galleria e/o raccolta",2
+036014,Fiumalbo,"Museo, Galleria e/o raccolta",1
+036015,Formigine,"Museo, Galleria e/o raccolta",1
+036019,Maranello,"Museo, Galleria e/o raccolta",1
+036020,Marano sul Panaro,"Museo, Galleria e/o raccolta",1
+036021,Medolla,Architettura Civile,1
+036022,Mirandola,Architettura Civile,1
+036022,Mirandola,"Museo, Galleria e/o raccolta",1
+036023,Modena,Altro,1
+036023,Modena,Architettura Civile,2
+036023,Modena,Archivio di Stato,1
+036023,Modena,Biblioteca Statale,1
+036023,Modena,I tesori della Cultura,1
+036023,Modena,"Museo, Galleria e/o raccolta",24
+036023,Modena,Parco o Giardino di interesse storico o artistico,1
+036024,Montecreto,"Museo, Galleria e/o raccolta",1
+036025,Montefiorino,"Museo, Galleria e/o raccolta",1
+036026,Montese,"Museo, Galleria e/o raccolta",3
+036027,Nonantola,"Museo, Galleria e/o raccolta",1
+036028,Novi di Modena,Architettura Civile,1
+036030,Pavullo nel Frignano,"Museo, Galleria e/o raccolta",2
+036031,Pievepelago,"Museo, Galleria e/o raccolta",1
+036034,Ravarino,"Museo, Galleria e/o raccolta",1
+036037,San Felice sul Panaro,Architettura Civile,1
+036037,San Felice sul Panaro,"Museo, Galleria e/o raccolta",1
+036040,Sassuolo,Architettura Civile,2
+036040,Sassuolo,"Museo, Galleria e/o raccolta",3
+036040,Sassuolo,Villa o Palazzo di interesse storico o artistico,1
+036041,Savignano sul Panaro,"Museo, Galleria e/o raccolta",1
+036042,Serramazzoni,"Museo, Galleria e/o raccolta",1
+036043,Sestola,Parco o Giardino di interesse storico o artistico,1
+036045,Spilamberto,"Museo, Galleria e/o raccolta",3
+036046,Vignola,"Museo, Galleria e/o raccolta",1
+036047,Zocca,"Museo, Galleria e/o raccolta",1
+037005,Bentivoglio,"Museo, Galleria e/o raccolta",2
+037006,Bologna,Altro,1
+037006,Bologna,Architettura Civile,7
+037006,Bologna,Archivio,1
+037006,Bologna,Biblioteca,2
+037006,Bologna,Chiesa o edificio di culto,4
+037006,Bologna,Monumento Funerario,1
+037006,Bologna,"Museo, Galleria e/o raccolta",57
+037006,Bologna,Parco o Giardino di interesse storico o artistico,1
+037006,Bologna,Villa o Palazzo di interesse storico o artistico,2
+037007,Borgo Tossignano,"Museo, Galleria e/o raccolta",2
+037008,Budrio,Architettura Civile,1
+037008,Budrio,"Museo, Galleria e/o raccolta",6
+037011,Casalecchio di Reno,Architettura Civile,1
+037013,Castel d'Aiano,Monumento,1
+037014,Castel del Rio,"Museo, Galleria e/o raccolta",2
+037017,Castello d'Argile,Architettura Civile,1
+037021,Castenaso,"Museo, Galleria e/o raccolta",1
+037024,Crevalcore,Architettura Civile,1
+037024,Crevalcore,"Museo, Galleria e/o raccolta",2
+037025,Dozza,Altro,1
+037025,Dozza,"Museo, Galleria e/o raccolta",2
+037026,Fontanelice,"Museo, Galleria e/o raccolta",1
+037031,Grizzana Morandi,Architettura Fortificata,1
+037031,Grizzana Morandi,Villa o Palazzo di interesse storico o artistico,1
+037032,Imola,Architettura Civile,1
+037032,Imola,Archivio di Stato,1
+037032,Imola,"Museo, Galleria e/o raccolta",8
+037033,Lizzano in Belvedere,"Museo, Galleria e/o raccolta",1
+037036,Marzabotto,I tesori della Cultura,1
+037036,Marzabotto,"Museo, Galleria e/o raccolta",1
+037037,Medicina,"Museo, Galleria e/o raccolta",1
+037040,Monghidoro,"Museo, Galleria e/o raccolta",1
+037041,Monterenzio,"Museo, Galleria e/o raccolta",1
+037045,Mordano,Architettura Civile,1
+037046,Ozzano dell'Emilia,"Museo, Galleria e/o raccolta",5
+037047,Pianoro,"Museo, Galleria e/o raccolta",2
+037048,Pieve di Cento,Architettura Civile,1
+037048,Pieve di Cento,"Museo, Galleria e/o raccolta",3
+037050,Sala Bolognese,"Museo, Galleria e/o raccolta",1
+037053,San Giovanni in Persiceto,Architettura Civile,1
+037053,San Giovanni in Persiceto,"Museo, Galleria e/o raccolta",3
+037054,San Lazzaro di Savena,"Museo, Galleria e/o raccolta",1
+037055,San Pietro in Casale,"Museo, Galleria e/o raccolta",1
+037056,Sant'Agata Bolognese,Architettura Civile,1
+037056,Sant'Agata Bolognese,"Museo, Galleria e/o raccolta",1
+037060,Zola Predosa,"Museo, Galleria e/o raccolta",1
+037061,Valsamoggia,"Museo, Galleria e/o raccolta",2
+037062,Alto Reno Terme,"Museo, Galleria e/o raccolta",2
+038001,Argenta,"Museo, Galleria e/o raccolta",3
+038003,Bondeno,"Museo, Galleria e/o raccolta",2
+038004,Cento,Architettura Civile,1
+038004,Cento,"Museo, Galleria e/o raccolta",3
+038005,Codigoro,Monumento,1
+038006,Comacchio,Area Archeologica,1
+038006,Comacchio,"Museo, Galleria e/o raccolta",5
+038006,Comacchio,Villa o Palazzo di interesse storico o artistico,1
+038007,Copparo,Architettura Civile,1
+038007,Copparo,"Museo, Galleria e/o raccolta",4
+038008,Ferrara,Architettura Civile,4
+038008,Ferrara,Architettura Fortificata,1
+038008,Ferrara,Archivio di Stato,1
+038008,Ferrara,Monumento Funerario,1
+038008,Ferrara,"Museo, Galleria e/o raccolta",18
+038008,Ferrara,Parco o Giardino di interesse storico o artistico,1
+038008,Ferrara,Villa o Palazzo di interesse storico o artistico,1
+038014,Mesola,"Museo, Galleria e/o raccolta",1
+038017,Ostellato,"Museo, Galleria e/o raccolta",2
+038019,Portomaggiore,Architettura Civile,1
+038019,Portomaggiore,Villa o Palazzo di interesse storico o artistico,1
+038022,Vigarano Mainarda,"Museo, Galleria e/o raccolta",1
+038023,Voghiera,Architettura Civile,1
+038023,Voghiera,Area Archeologica,1
+038023,Voghiera,"Museo, Galleria e/o raccolta",2
+038027,Fiscaglia,"Museo, Galleria e/o raccolta",2
+038028,Terre del Reno,"Museo, Galleria e/o raccolta",1
+039001,Alfonsine,"Museo, Galleria e/o raccolta",2
+039002,Bagnacavallo,Architettura Civile,1
+039002,Bagnacavallo,Chiesa o edificio di culto,1
+039002,Bagnacavallo,"Museo, Galleria e/o raccolta",2
+039003,Bagnara di Romagna,Chiesa o edificio di culto,1
+039003,Bagnara di Romagna,"Museo, Galleria e/o raccolta",3
+039004,Brisighella,Architettura Civile,1
+039004,Brisighella,"Museo, Galleria e/o raccolta",4
+039005,Casola Valsenio,"Museo, Galleria e/o raccolta",1
+039005,Casola Valsenio,Parco o Giardino di interesse storico o artistico,1
+039006,Castel Bolognese,"Museo, Galleria e/o raccolta",1
+039007,Cervia,Architettura Civile,1
+039007,Cervia,"Museo, Galleria e/o raccolta",2
+039008,Conselice,Architettura Civile,1
+039009,Cotignola,"Museo, Galleria e/o raccolta",1
+039010,Faenza,Architettura Civile,1
+039010,Faenza,Archivio di Stato,1
+039010,Faenza,I tesori della Cultura,1
+039010,Faenza,"Museo, Galleria e/o raccolta",10
+039011,Fusignano,"Museo, Galleria e/o raccolta",1
+039012,Lugo,Architettura Civile,1
+039012,Lugo,"Museo, Galleria e/o raccolta",1
+039013,Massa Lombarda,"Museo, Galleria e/o raccolta",2
+039014,Ravenna,Altro,1
+039014,Ravenna,Architettura Civile,2
+039014,Ravenna,Archivio di Stato,1
+039014,Ravenna,Area Archeologica,3
+039014,Ravenna,Biblioteca,2
+039014,Ravenna,Monumento,3
+039014,Ravenna,"Museo, Galleria e/o raccolta",11
+039015,Riolo Terme,"Museo, Galleria e/o raccolta",1
+039016,Russi,Architettura Civile,1
+039016,Russi,Area Archeologica,1
+039016,Russi,"Museo, Galleria e/o raccolta",4
+039018,Solarolo,"Museo, Galleria e/o raccolta",2
+040001,Bagno di Romagna,Architettura Civile,1
+040001,Bagno di Romagna,"Museo, Galleria e/o raccolta",1
+040003,Bertinoro,"Museo, Galleria e/o raccolta",2
+040004,Borghi,"Museo, Galleria e/o raccolta",1
+040005,Castrocaro Terme e Terra del Sole,Architettura Civile,1
+040005,Castrocaro Terme e Terra del Sole,"Museo, Galleria e/o raccolta",2
+040007,Cesena,Architettura Civile,2
+040007,Cesena,Archivio di Stato,1
+040007,Cesena,"Museo, Galleria e/o raccolta",9
+040007,Cesena,Villa o Palazzo di interesse storico o artistico,1
+040008,Cesenatico,Architettura Civile,1
+040008,Cesenatico,Area Archeologica,1
+040008,Cesenatico,"Museo, Galleria e/o raccolta",3
+040009,Civitella di Romagna,Architettura Civile,1
+040011,Dovadola,"Museo, Galleria e/o raccolta",1
+040012,Forlì,Architettura Civile,1
+040012,Forlì,Archivio di Stato,1
+040012,Forlì,I tesori della Cultura,2
+040012,Forlì,"Museo, Galleria e/o raccolta",10
+040012,Forlì,Villa o Palazzo di interesse storico o artistico,2
+040013,Forlimpopoli,"Museo, Galleria e/o raccolta",1
+040014,Galeata,Architettura Civile,1
+040014,Galeata,Area Archeologica,1
+040014,Galeata,"Museo, Galleria e/o raccolta",1
+040015,Gambettola,Architettura Civile,1
+040016,Gatteo,"Museo, Galleria e/o raccolta",1
+040018,Longiano,Architettura Civile,1
+040018,Longiano,"Museo, Galleria e/o raccolta",3
+040019,Meldola,Architettura Civile,1
+040019,Meldola,"Museo, Galleria e/o raccolta",1
+040020,Mercato Saraceno,Architettura Civile,1
+040022,Modigliana,"Museo, Galleria e/o raccolta",2
+040032,Predappio,Altro,1
+040032,Predappio,Architettura Civile,1
+040033,Premilcuore,"Museo, Galleria e/o raccolta",1
+040037,Roncofreddo,"Museo, Galleria e/o raccolta",2
+040041,San Mauro Pascoli,Monumento,1
+040041,San Mauro Pascoli,"Museo, Galleria e/o raccolta",1
+040043,Santa Sofia,"Museo, Galleria e/o raccolta",1
+040044,Sarsina,"Museo, Galleria e/o raccolta",2
+040045,Savignano sul Rubicone,"Museo, Galleria e/o raccolta",1
+040046,Sogliano al Rubicone,Altro,1
+040046,Sogliano al Rubicone,"Museo, Galleria e/o raccolta",3
+041001,Acqualagna,"Museo, Galleria e/o raccolta",1
+041002,Apecchio,"Museo, Galleria e/o raccolta",1
+041006,Borgo Pace,"Museo, Galleria e/o raccolta",3
+041007,Cagli,"Museo, Galleria e/o raccolta",2
+041008,Cantiano,"Museo, Galleria e/o raccolta",3
+041013,Fano,Altro,1
+041013,Fano,Archivio di Stato,1
+041013,Fano,"Museo, Galleria e/o raccolta",2
+041014,Fermignano,Altro,1
+041015,Fossombrone,"Museo, Galleria e/o raccolta",2
+041016,Fratte Rosa,"Museo, Galleria e/o raccolta",1
+041017,Frontino,"Museo, Galleria e/o raccolta",2
+041018,Frontone,Architettura Fortificata,1
+041018,Frontone,Chiesa o edificio di culto,1
+041020,Gradara,Architettura Fortificata,1
+041023,Macerata Feltria,"Museo, Galleria e/o raccolta",3
+041025,Mercatello sul Metauro,Chiesa o edificio di culto,1
+041025,Mercatello sul Metauro,"Museo, Galleria e/o raccolta",1
+041027,Mombaroccio,Chiesa o edificio di culto,1
+041027,Mombaroccio,"Museo, Galleria e/o raccolta",3
+041028,Mondavio,Architettura Fortificata,1
+041028,Mondavio,Chiesa o edificio di culto,1
+041029,Mondolfo,Chiesa o edificio di culto,1
+041030,Montecalvo in Foglia,Villa o Palazzo di interesse storico o artistico,1
+041031,Monte Cerignone,"Museo, Galleria e/o raccolta",1
+041034,Montefelcino,"Museo, Galleria e/o raccolta",1
+041043,Pergola,"Museo, Galleria e/o raccolta",1
+041044,Pesaro,Archivio di Stato,1
+041044,Pesaro,Chiesa o edificio di culto,1
+041044,Pesaro,"Museo, Galleria e/o raccolta",10
+041047,Piandimeleto,"Museo, Galleria e/o raccolta",2
+041049,Piobbico,"Museo, Galleria e/o raccolta",1
+041054,San Lorenzo in Campo,"Museo, Galleria e/o raccolta",2
+041057,Sant'Angelo in Vado,Area Archeologica,2
+041057,Sant'Angelo in Vado,"Museo, Galleria e/o raccolta",1
+041058,Sant'Ippolito,"Museo, Galleria e/o raccolta",1
+041066,Urbania,Archivio di Stato,1
+041066,Urbania,"Museo, Galleria e/o raccolta",2
+041067,Urbino,Altro,1
+041067,Urbino,Chiesa o edificio di culto,1
+041067,Urbino,I tesori della Cultura,1
+041067,Urbino,"Museo, Galleria e/o raccolta",7
+041068,Vallefoglia,"Museo, Galleria e/o raccolta",1
+041069,Colli al Metauro,"Museo, Galleria e/o raccolta",2
+041070,Terre Roveresche,"Museo, Galleria e/o raccolta",2
+041071,Sassocorvaro Auditore,"Museo, Galleria e/o raccolta",1
+042002,Ancona,Archivio di Stato,4
+042002,Ancona,"Museo, Galleria e/o raccolta",7
+042003,Arcevia,"Museo, Galleria e/o raccolta",1
+042005,Belvedere Ostrense,"Museo, Galleria e/o raccolta",1
+042006,Camerano,Chiesa o edificio di culto,1
+042008,Castelbellino,"Museo, Galleria e/o raccolta",1
+042010,Castelfidardo,"Museo, Galleria e/o raccolta",2
+042011,Castelleone di Suasa,"Museo, Galleria e/o raccolta",1
+042012,Castelplanio,"Museo, Galleria e/o raccolta",1
+042013,Cerreto d'Esi,"Museo, Galleria e/o raccolta",1
+042015,Corinaldo,"Museo, Galleria e/o raccolta",2
+042016,Cupramontana,"Museo, Galleria e/o raccolta",1
+042017,Fabriano,Archivio di Stato,1
+042017,Fabriano,"Museo, Galleria e/o raccolta",6
+042018,Falconara Marittima,"Museo, Galleria e/o raccolta",1
+042019,Filottrano,"Museo, Galleria e/o raccolta",3
+042020,Genga,"Museo, Galleria e/o raccolta",2
+042021,Jesi,"Museo, Galleria e/o raccolta",3
+042022,Loreto,"Museo, Galleria e/o raccolta",2
+042023,Maiolati Spontini,Biblioteca,1
+042023,Maiolati Spontini,"Museo, Galleria e/o raccolta",1
+042026,Montecarotto,"Museo, Galleria e/o raccolta",1
+042027,Montemarciano,"Museo, Galleria e/o raccolta",2
+042031,Morro d'Alba,"Museo, Galleria e/o raccolta",1
+042032,Numana,"Museo, Galleria e/o raccolta",1
+042033,Offagna,Architettura Fortificata,1
+042033,Offagna,"Museo, Galleria e/o raccolta",2
+042034,Osimo,"Museo, Galleria e/o raccolta",4
+042041,San Marcello,"Museo, Galleria e/o raccolta",1
+042044,Sassoferrato,"Museo, Galleria e/o raccolta",3
+042045,Senigallia,Architettura Fortificata,1
+042045,Senigallia,Biblioteca,1
+042045,Senigallia,Fondazione,1
+042045,Senigallia,I tesori della Cultura,2
+042045,Senigallia,"Museo, Galleria e/o raccolta",5
+042046,Serra de' Conti,"Museo, Galleria e/o raccolta",1
+042047,Serra San Quirico,Area Archeologica,1
+042047,Serra San Quirico,"Museo, Galleria e/o raccolta",1
+042048,Sirolo,"Museo, Galleria e/o raccolta",1
+042049,Staffolo,"Museo, Galleria e/o raccolta",1
+043002,Apiro,Altro,1
+043002,Apiro,Architettura Civile,1
+043002,Apiro,Chiesa o edificio di culto,2
+043005,Bolognola,"Museo, Galleria e/o raccolta",1
+043006,Caldarola,"Museo, Galleria e/o raccolta",1
+043006,Caldarola,Villa o Palazzo di interesse storico o artistico,1
+043007,Camerino,Archivio di Stato,1
+043007,Camerino,Chiesa o edificio di culto,1
+043007,Camerino,"Museo, Galleria e/o raccolta",6
+043007,Camerino,Parco o Giardino di interesse storico o artistico,1
+043009,Castelraimondo,Villa o Palazzo di interesse storico o artistico,1
+043010,Castelsantangelo sul Nera,"Museo, Galleria e/o raccolta",1
+043011,Cessapalombo,"Museo, Galleria e/o raccolta",1
+043012,Cingoli,Chiesa o edificio di culto,2
+043012,Cingoli,"Museo, Galleria e/o raccolta",2
+043012,Cingoli,Villa o Palazzo di interesse storico o artistico,1
+043013,Civitanova Marche,Altro,2
+043013,Civitanova Marche,"Museo, Galleria e/o raccolta",4
+043014,Colmurano,"Museo, Galleria e/o raccolta",1
+043015,Corridonia,"Museo, Galleria e/o raccolta",3
+043017,Fiastra,"Museo, Galleria e/o raccolta",1
+043020,Gagliole,"Museo, Galleria e/o raccolta",1
+043022,Loro Piceno,"Museo, Galleria e/o raccolta",3
+043023,Macerata,Biblioteca Statale,1
+043023,Macerata,"Museo, Galleria e/o raccolta",3
+043024,Matelica,"Museo, Galleria e/o raccolta",4
+043025,Mogliano,"Museo, Galleria e/o raccolta",2
+043026,Montecassiano,"Museo, Galleria e/o raccolta",4
+043028,Montecosaro,Archivio di Stato,1
+043028,Montecosaro,"Museo, Galleria e/o raccolta",1
+043030,Montelupone,"Museo, Galleria e/o raccolta",2
+043031,Monte San Giusto,"Museo, Galleria e/o raccolta",1
+043032,Monte San Martino,Chiesa o edificio di culto,3
+043032,Monte San Martino,"Museo, Galleria e/o raccolta",2
+043033,Morrovalle,"Museo, Galleria e/o raccolta",2
+043034,Muccia,"Museo, Galleria e/o raccolta",1
+043036,Petriolo,"Museo, Galleria e/o raccolta",1
+043038,Pieve Torina,"Museo, Galleria e/o raccolta",1
+043039,Pioraco,Architettura Civile,1
+043039,Pioraco,"Museo, Galleria e/o raccolta",2
+043041,Pollenza,"Museo, Galleria e/o raccolta",2
+043042,Porto Recanati,"Museo, Galleria e/o raccolta",2
+043043,Potenza Picena,Chiesa o edificio di culto,1
+043043,Potenza Picena,"Museo, Galleria e/o raccolta",1
+043044,Recanati,"Museo, Galleria e/o raccolta",5
+043045,Ripe San Ginesio,Architettura Civile,2
+043045,Ripe San Ginesio,Architettura Fortificata,1
+043045,Ripe San Ginesio,"Museo, Galleria e/o raccolta",1
+043046,San Ginesio,"Museo, Galleria e/o raccolta",1
+043047,San Severino Marche,Biblioteca,1
+043047,San Severino Marche,"Museo, Galleria e/o raccolta",4
+043049,Sarnano,"Museo, Galleria e/o raccolta",1
+043050,Sefro,"Museo, Galleria e/o raccolta",1
+043051,Serrapetrona,"Museo, Galleria e/o raccolta",5
+043052,Serravalle di Chienti,Chiesa o edificio di culto,11
+043052,Serravalle di Chienti,"Museo, Galleria e/o raccolta",2
+043053,Tolentino,Architettura Fortificata,1
+043053,Tolentino,Chiesa o edificio di culto,3
+043053,Tolentino,"Museo, Galleria e/o raccolta",4
+043054,Treia,Monumento,1
+043054,Treia,"Museo, Galleria e/o raccolta",2
+043055,Urbisaglia,"Museo, Galleria e/o raccolta",2
+043056,Ussita,"Museo, Galleria e/o raccolta",1
+043057,Visso,"Museo, Galleria e/o raccolta",1
+043058,Valfornace,"Museo, Galleria e/o raccolta",1
+044002,Acquaviva Picena,"Museo, Galleria e/o raccolta",1
+044006,Arquata del Tronto,"Museo, Galleria e/o raccolta",1
+044007,Ascoli Piceno,Archivio di Stato,1
+044007,Ascoli Piceno,Monumento,1
+044007,Ascoli Piceno,"Museo, Galleria e/o raccolta",7
+044010,Carassai,"Museo, Galleria e/o raccolta",1
+044011,Castel di Lama,"Museo, Galleria e/o raccolta",2
+044012,Castignano,Chiesa o edificio di culto,1
+044013,Castorano,"Museo, Galleria e/o raccolta",1
+044015,Comunanza,"Museo, Galleria e/o raccolta",1
+044016,Cossignano,"Museo, Galleria e/o raccolta",1
+044017,Cupra Marittima,Altro,1
+044017,Cupra Marittima,"Museo, Galleria e/o raccolta",2
+044021,Force,"Museo, Galleria e/o raccolta",1
+044023,Grottammare,"Museo, Galleria e/o raccolta",3
+044031,Monsampolo del Tronto,"Museo, Galleria e/o raccolta",3
+044032,Montalto delle Marche,"Museo, Galleria e/o raccolta",3
+044036,Montefiore dell'Aso,"Museo, Galleria e/o raccolta",1
+044038,Montegallo,"Museo, Galleria e/o raccolta",1
+044044,Montemonaco,"Museo, Galleria e/o raccolta",2
+044045,Monteprandone,"Museo, Galleria e/o raccolta",2
+044063,Ripatransone,Architettura Civile,1
+044063,Ripatransone,"Museo, Galleria e/o raccolta",3
+044065,Rotella,Chiesa o edificio di culto,1
+044066,San Benedetto del Tronto,Archivio,1
+044066,San Benedetto del Tronto,"Museo, Galleria e/o raccolta",7
+044071,Spinetoli,"Museo, Galleria e/o raccolta",2
+045001,Aulla,Chiesa o edificio di culto,1
+045001,Aulla,"Museo, Galleria e/o raccolta",2
+045002,Bagnone,"Museo, Galleria e/o raccolta",1
+045003,Carrara,"Museo, Galleria e/o raccolta",1
+045004,Casola in Lunigiana,"Museo, Galleria e/o raccolta",1
+045006,Filattiera,Area Archeologica,1
+045007,Fivizzano,Area Archeologica,1
+045007,Fivizzano,"Museo, Galleria e/o raccolta",3
+045008,Fosdinovo,"Museo, Galleria e/o raccolta",2
+045010,Massa,Architettura Fortificata,1
+045010,Massa,Archivio di Stato,1
+045010,Massa,"Museo, Galleria e/o raccolta",2
+045010,Massa,Parco o Giardino di interesse storico o artistico,1
+045011,Montignoso,Architettura Fortificata,1
+045011,Montignoso,"Museo, Galleria e/o raccolta",1
+045012,Mulazzo,"Museo, Galleria e/o raccolta",3
+045014,Pontremoli,"Museo, Galleria e/o raccolta",2
+045016,Villafranca in Lunigiana,"Museo, Galleria e/o raccolta",1
+046001,Altopascio,"Museo, Galleria e/o raccolta",1
+046002,Bagni di Lucca,Chiesa o edificio di culto,1
+046002,Bagni di Lucca,"Museo, Galleria e/o raccolta",1
+046003,Barga,"Museo, Galleria e/o raccolta",3
+046004,Borgo a Mozzano,"Museo, Galleria e/o raccolta",2
+046005,Camaiore,"Museo, Galleria e/o raccolta",5
+046006,Camporgiano,"Museo, Galleria e/o raccolta",1
+046007,Capannori,"Museo, Galleria e/o raccolta",3
+046007,Capannori,Parco o Giardino di interesse storico o artistico,1
+046007,Capannori,Villa o Palazzo di interesse storico o artistico,2
+046009,Castelnuovo di Garfagnana,"Museo, Galleria e/o raccolta",1
+046011,Coreglia Antelminelli,"Museo, Galleria e/o raccolta",1
+046013,Forte dei Marmi,"Museo, Galleria e/o raccolta",2
+046015,Gallicano,"Museo, Galleria e/o raccolta",1
+046017,Lucca,Archivio di Stato,2
+046017,Lucca,Area Archeologica,1
+046017,Lucca,Biblioteca Statale,1
+046017,Lucca,Chiesa o edificio di culto,1
+046017,Lucca,I tesori della Cultura,1
+046017,Lucca,"Museo, Galleria e/o raccolta",9
+046018,Massarosa,Area Archeologica,1
+046019,Minucciano,"Museo, Galleria e/o raccolta",1
+046021,Montecarlo,"Museo, Galleria e/o raccolta",1
+046022,Pescaglia,Chiesa o edificio di culto,1
+046022,Pescaglia,"Museo, Galleria e/o raccolta",3
+046024,Pietrasanta,"Museo, Galleria e/o raccolta",4
+046025,Pieve Fosciana,"Museo, Galleria e/o raccolta",1
+046026,Porcari,"Museo, Galleria e/o raccolta",1
+046027,San Romano in Garfagnana,"Museo, Galleria e/o raccolta",1
+046028,Seravezza,"Museo, Galleria e/o raccolta",1
+046033,Viareggio,Altro,1
+046033,Viareggio,"Museo, Galleria e/o raccolta",5
+046035,Villa Collemandina,Parco o Giardino di interesse storico o artistico,1
+047006,Larciano,"Museo, Galleria e/o raccolta",2
+047007,Marliana,"Museo, Galleria e/o raccolta",1
+047008,Massa e Cozzile,"Museo, Galleria e/o raccolta",1
+047009,Monsummano Terme,"Museo, Galleria e/o raccolta",4
+047010,Montale,Villa o Palazzo di interesse storico o artistico,1
+047011,Montecatini-Terme,"Museo, Galleria e/o raccolta",1
+047012,Pescia,Archivio di Stato,1
+047012,Pescia,"Museo, Galleria e/o raccolta",7
+047012,Pescia,Parco o Giardino di interesse storico o artistico,2
+047014,Pistoia,Architettura Fortificata,1
+047014,Pistoia,Archivio di Stato,1
+047014,Pistoia,Area Archeologica,1
+047014,Pistoia,I tesori della Cultura,1
+047014,Pistoia,Monumento,2
+047014,Pistoia,"Museo, Galleria e/o raccolta",16
+047014,Pistoia,Villa o Palazzo di interesse storico o artistico,1
+047016,Ponte Buggianese,Chiesa o edificio di culto,1
+047017,Quarrata,"Museo, Galleria e/o raccolta",1
+047018,Sambuca Pistoiese,"Museo, Galleria e/o raccolta",1
+047023,Abetone Cutigliano,"Museo, Galleria e/o raccolta",2
+047024,San Marcello Piteglio,"Museo, Galleria e/o raccolta",6
+048001,Bagno a Ripoli,Chiesa o edificio di culto,1
+048001,Bagno a Ripoli,"Museo, Galleria e/o raccolta",2
+048001,Bagno a Ripoli,Villa o Palazzo di interesse storico o artistico,1
+048004,Borgo San Lorenzo,Altro,1
+048004,Borgo San Lorenzo,"Museo, Galleria e/o raccolta",3
+048005,Calenzano,"Museo, Galleria e/o raccolta",1
+048005,Calenzano,Villa o Palazzo di interesse storico o artistico,1
+048006,Campi Bisenzio,"Museo, Galleria e/o raccolta",2
+048010,Castelfiorentino,"Museo, Galleria e/o raccolta",2
+048011,Cerreto Guidi,"Museo, Galleria e/o raccolta",2
+048012,Certaldo,"Museo, Galleria e/o raccolta",3
+048013,Dicomano,Area Archeologica,1
+048013,Dicomano,"Museo, Galleria e/o raccolta",1
+048014,Empoli,"Museo, Galleria e/o raccolta",5
+048015,Fiesole,Chiesa o edificio di culto,1
+048015,Fiesole,"Museo, Galleria e/o raccolta",3
+048017,Firenze,Architettura Civile,1
+048017,Firenze,Archivio,1
+048017,Firenze,Archivio di Stato,1
+048017,Firenze,Biblioteca,2
+048017,Firenze,Biblioteca Statale,4
+048017,Firenze,Chiesa o edificio di culto,15
+048017,Firenze,I tesori della Cultura,3
+048017,Firenze,"Museo, Galleria e/o raccolta",73
+048017,Firenze,Parco o Giardino di interesse storico o artistico,7
+048017,Firenze,Villa o Palazzo di interesse storico o artistico,10
+048018,Firenzuola,"Museo, Galleria e/o raccolta",3
+048019,Fucecchio,"Museo, Galleria e/o raccolta",2
+048020,Gambassi Terme,"Museo, Galleria e/o raccolta",1
+048021,Greve in Chianti,"Museo, Galleria e/o raccolta",2
+048022,Impruneta,"Museo, Galleria e/o raccolta",1
+048024,Lastra a Signa,"Museo, Galleria e/o raccolta",1
+048024,Lastra a Signa,Villa o Palazzo di interesse storico o artistico,1
+048026,Marradi,"Museo, Galleria e/o raccolta",1
+048027,Montaione,Chiesa o edificio di culto,1
+048027,Montaione,"Museo, Galleria e/o raccolta",1
+048028,Montelupo Fiorentino,Comune,1
+048028,Montelupo Fiorentino,"Museo, Galleria e/o raccolta",2
+048030,Montespertoli,"Museo, Galleria e/o raccolta",2
+048031,Palazzuolo sul Senio,"Museo, Galleria e/o raccolta",2
+048032,Pelago,Chiesa o edificio di culto,1
+048035,Reggello,"Museo, Galleria e/o raccolta",3
+048036,Rignano sull'Arno,Area Archeologica,1
+048036,Rignano sull'Arno,Chiesa o edificio di culto,1
+048037,Rufina,"Museo, Galleria e/o raccolta",1
+048038,San Casciano in Val di Pesa,"Museo, Galleria e/o raccolta",2
+048038,San Casciano in Val di Pesa,Villa o Palazzo di interesse storico o artistico,1
+048041,Scandicci,"Museo, Galleria e/o raccolta",2
+048041,Scandicci,Parco o Giardino di interesse storico o artistico,1
+048043,Sesto Fiorentino,Area Archeologica,1
+048043,Sesto Fiorentino,"Museo, Galleria e/o raccolta",2
+048044,Signa,"Museo, Galleria e/o raccolta",3
+048046,Vaglia,Parco o Giardino di interesse storico o artistico,1
+048049,Vicchio,"Museo, Galleria e/o raccolta",2
+048050,Vinci,"Museo, Galleria e/o raccolta",3
+048050,Vinci,Parco o Giardino di interesse storico o artistico,1
+048052,Figline e Incisa Valdarno,"Museo, Galleria e/o raccolta",5
+048053,Scarperia e San Piero,"Museo, Galleria e/o raccolta",4
+048054,Barberino Tavarnelle,"Museo, Galleria e/o raccolta",3
+049001,Bibbona,Area Archeologica,2
+049002,Campiglia Marittima,"Museo, Galleria e/o raccolta",4
+049002,Campiglia Marittima,Parco Archeologico,1
+049004,Capoliveri,"Museo, Galleria e/o raccolta",1
+049006,Castagneto Carducci,"Museo, Galleria e/o raccolta",2
+049007,Cecina,"Museo, Galleria e/o raccolta",2
+049007,Cecina,Parco Archeologico,1
+049008,Collesalvetti,Altro,1
+049008,Collesalvetti,"Museo, Galleria e/o raccolta",1
+049009,Livorno,Archivio di Stato,1
+049009,Livorno,Chiesa o edificio di culto,1
+049009,Livorno,"Museo, Galleria e/o raccolta",8
+049010,Marciana,Architettura Fortificata,1
+049010,Marciana,"Museo, Galleria e/o raccolta",2
+049012,Piombino,Area Archeologica,1
+049012,Piombino,"Museo, Galleria e/o raccolta",6
+049012,Piombino,Parco Archeologico,1
+049014,Portoferraio,Architettura Fortificata,1
+049014,Portoferraio,"Museo, Galleria e/o raccolta",6
+049017,Rosignano Marittimo,Architettura Fortificata,1
+049017,Rosignano Marittimo,"Museo, Galleria e/o raccolta",3
+049020,Suvereto,"Museo, Galleria e/o raccolta",2
+049021,Rio,"Museo, Galleria e/o raccolta",2
+050001,Bientina,"Museo, Galleria e/o raccolta",2
+050003,Calci,Monumento,1
+050003,Calci,"Museo, Galleria e/o raccolta",1
+050005,Capannoli,"Museo, Galleria e/o raccolta",1
+050008,Cascina,"Museo, Galleria e/o raccolta",1
+050009,Castelfranco di Sotto,"Museo, Galleria e/o raccolta",2
+050010,Castellina Marittima,"Museo, Galleria e/o raccolta",1
+050011,Castelnuovo di Val di Cecina,Area Archeologica,1
+050011,Castelnuovo di Val di Cecina,"Museo, Galleria e/o raccolta",2
+050012,Chianni,"Museo, Galleria e/o raccolta",1
+050014,Fauglia,"Museo, Galleria e/o raccolta",1
+050019,Montecatini Val di Cecina,"Museo, Galleria e/o raccolta",1
+050022,Montopoli in Val d'Arno,"Museo, Galleria e/o raccolta",1
+050024,Palaia,"Museo, Galleria e/o raccolta",2
+050025,Peccioli,"Museo, Galleria e/o raccolta",4
+050026,Pisa,Architettura Civile,1
+050026,Pisa,Archivio,1
+050026,Pisa,Archivio di Stato,1
+050026,Pisa,Area Archeologica,1
+050026,Pisa,Biblioteca Statale,2
+050026,Pisa,Chiesa o edificio di culto,4
+050026,Pisa,Monumento,1
+050026,Pisa,"Museo, Galleria e/o raccolta",12
+050027,Pomarance,"Museo, Galleria e/o raccolta",3
+050032,San Miniato,Architettura Fortificata,1
+050032,San Miniato,Chiesa o edificio di culto,2
+050032,San Miniato,"Museo, Galleria e/o raccolta",5
+050033,Santa Croce sull'Arno,"Museo, Galleria e/o raccolta",1
+050035,Santa Maria a Monte,"Museo, Galleria e/o raccolta",1
+050038,Vicopisano,Architettura Civile,2
+050038,Vicopisano,Architettura Fortificata,1
+050038,Vicopisano,Archivio di Stato,1
+050039,Volterra,Area Archeologica,2
+050039,Volterra,"Museo, Galleria e/o raccolta",4
+050039,Volterra,Villa o Palazzo di interesse storico o artistico,2
+050040,Casciana Terme Lari,Architettura Fortificata,1
+050040,Casciana Terme Lari,"Museo, Galleria e/o raccolta",1
+050041,Crespina Lorenzana,"Museo, Galleria e/o raccolta",1
+051001,Anghiari,"Museo, Galleria e/o raccolta",3
+051002,Arezzo,Architettura Civile,1
+051002,Arezzo,Archivio di Stato,1
+051002,Arezzo,Chiesa o edificio di culto,1
+051002,Arezzo,Monumento,1
+051002,Arezzo,"Museo, Galleria e/o raccolta",9
+051004,Bibbiena,"Museo, Galleria e/o raccolta",2
+051005,Bucine,"Museo, Galleria e/o raccolta",2
+051006,Capolona,Biblioteca,1
+051006,Capolona,"Museo, Galleria e/o raccolta",1
+051008,Castel Focognano,Biblioteca,1
+051010,Castel San Niccolò,Biblioteca,1
+051010,Castel San Niccolò,"Museo, Galleria e/o raccolta",1
+051012,Castiglion Fiorentino,Chiesa o edificio di culto,1
+051012,Castiglion Fiorentino,"Museo, Galleria e/o raccolta",3
+051013,Cavriglia,Chiesa o edificio di culto,1
+051013,Cavriglia,"Museo, Galleria e/o raccolta",1
+051014,Chitignano,Biblioteca,1
+051015,Chiusi della Verna,Biblioteca,2
+051015,Chiusi della Verna,"Museo, Galleria e/o raccolta",1
+051016,Civitella in Val di Chiana,"Museo, Galleria e/o raccolta",2
+051017,Cortona,Architettura Fortificata,1
+051017,Cortona,Area Archeologica,1
+051017,Cortona,"Museo, Galleria e/o raccolta",3
+051020,Loro Ciuffenna,Chiesa o edificio di culto,1
+051020,Loro Ciuffenna,"Museo, Galleria e/o raccolta",1
+051021,Lucignano,"Museo, Galleria e/o raccolta",2
+051024,Monterchi,"Museo, Galleria e/o raccolta",2
+051025,Monte San Savino,"Museo, Galleria e/o raccolta",1
+051026,Montevarchi,"Museo, Galleria e/o raccolta",3
+051027,Ortignano Raggiolo,Biblioteca,1
+051030,Pieve Santo Stefano,"Museo, Galleria e/o raccolta",2
+051031,Poppi,Architettura Civile,1
+051031,Poppi,Biblioteca,1
+051033,San Giovanni Valdarno,"Museo, Galleria e/o raccolta",2
+051034,Sansepolcro,Monumento,1
+051034,Sansepolcro,"Museo, Galleria e/o raccolta",5
+051037,Subbiano,Biblioteca,1
+051038,Talla,Biblioteca,1
+051039,Terranuova Bracciolini,Chiesa o edificio di culto,1
+051041,Pratovecchio Stia,"Museo, Galleria e/o raccolta",5
+052001,Abbadia San Salvatore,"Museo, Galleria e/o raccolta",2
+052002,Asciano,Area Archeologica,2
+052002,Asciano,"Museo, Galleria e/o raccolta",3
+052003,Buonconvento,"Museo, Galleria e/o raccolta",3
+052004,Casole d'Elsa,"Museo, Galleria e/o raccolta",3
+052005,Castellina in Chianti,Area Archeologica,2
+052005,Castellina in Chianti,"Museo, Galleria e/o raccolta",1
+052006,Castelnuovo Berardenga,"Museo, Galleria e/o raccolta",1
+052006,Castelnuovo Berardenga,Parco o Giardino di interesse storico o artistico,1
+052007,Castiglione d'Orcia,Architettura Fortificata,1
+052007,Castiglione d'Orcia,"Museo, Galleria e/o raccolta",1
+052008,Cetona,"Museo, Galleria e/o raccolta",1
+052008,Cetona,Parco Archeologico,1
+052009,Chianciano Terme,"Museo, Galleria e/o raccolta",2
+052010,Chiusdino,"Museo, Galleria e/o raccolta",1
+052011,Chiusi,"Museo, Galleria e/o raccolta",3
+052012,Colle di Val d'Elsa,"Museo, Galleria e/o raccolta",3
+052012,Colle di Val d'Elsa,Parco Archeologico,1
+052013,Gaiole in Chianti,"Museo, Galleria e/o raccolta",1
+052013,Gaiole in Chianti,Villa o Palazzo di interesse storico o artistico,1
+052015,Montepulciano,"Museo, Galleria e/o raccolta",1
+052016,Monteriggioni,Chiesa o edificio di culto,1
+052016,Monteriggioni,"Museo, Galleria e/o raccolta",1
+052019,Murlo,"Museo, Galleria e/o raccolta",1
+052021,Pienza,"Museo, Galleria e/o raccolta",4
+052022,Poggibonsi,Chiesa o edificio di culto,1
+052022,Poggibonsi,"Museo, Galleria e/o raccolta",2
+052022,Poggibonsi,Parco Archeologico,1
+052023,Radda in Chianti,Parco Archeologico,1
+052024,Radicofani,Architettura Fortificata,1
+052025,Radicondoli,"Museo, Galleria e/o raccolta",1
+052026,Rapolano Terme,Area Archeologica,1
+052026,Rapolano Terme,"Museo, Galleria e/o raccolta",1
+052028,San Gimignano,"Museo, Galleria e/o raccolta",5
+052031,Sarteano,Area Archeologica,1
+052031,Sarteano,"Museo, Galleria e/o raccolta",1
+052032,Siena,Architettura Civile,1
+052032,Siena,Archivio di Stato,1
+052032,Siena,Chiesa o edificio di culto,9
+052032,Siena,"Museo, Galleria e/o raccolta",33
+052032,Siena,Parco o Giardino di interesse storico o artistico,1
+052032,Siena,Villa o Palazzo di interesse storico o artistico,2
+052033,Sinalunga,"Museo, Galleria e/o raccolta",2
+052034,Sovicille,"Museo, Galleria e/o raccolta",2
+052036,Trequanda,"Museo, Galleria e/o raccolta",4
+052037,Montalcino,Architettura Fortificata,1
+052037,Montalcino,Area Archeologica,1
+052037,Montalcino,"Museo, Galleria e/o raccolta",4
+053001,Arcidosso,"Museo, Galleria e/o raccolta",3
+053004,Castel del Piano,"Museo, Galleria e/o raccolta",3
+053005,Castell'Azzara,"Museo, Galleria e/o raccolta",2
+053006,Castiglione della Pescaia,Area Archeologica,1
+053006,Castiglione della Pescaia,"Museo, Galleria e/o raccolta",2
+053007,Cinigiano,"Museo, Galleria e/o raccolta",1
+053009,Follonica,Area Archeologica,1
+053009,Follonica,"Museo, Galleria e/o raccolta",1
+053010,Gavorrano,"Museo, Galleria e/o raccolta",2
+053011,Grosseto,Archivio di Stato,1
+053011,Grosseto,Area Archeologica,2
+053011,Grosseto,"Museo, Galleria e/o raccolta",4
+053013,Magliano in Toscana,"Museo, Galleria e/o raccolta",1
+053014,Manciano,"Museo, Galleria e/o raccolta",2
+053015,Massa Marittima,Architettura Civile,2
+053015,Massa Marittima,Area Archeologica,1
+053015,Massa Marittima,"Museo, Galleria e/o raccolta",6
+053016,Monte Argentario,Architettura Fortificata,1
+053016,Monte Argentario,"Museo, Galleria e/o raccolta",1
+053017,Montieri,Parco o Giardino di interesse storico o artistico,1
+053018,Orbetello,Area Archeologica,1
+053018,Orbetello,"Museo, Galleria e/o raccolta",6
+053019,Pitigliano,Area Archeologica,1
+053019,Pitigliano,"Museo, Galleria e/o raccolta",3
+053020,Roccalbegna,"Museo, Galleria e/o raccolta",2
+053021,Roccastrada,"Museo, Galleria e/o raccolta",1
+053022,Santa Fiora,"Museo, Galleria e/o raccolta",1
+053023,Scansano,Area Archeologica,1
+053024,Scarlino,Area Archeologica,1
+053024,Scarlino,"Museo, Galleria e/o raccolta",3
+053025,Seggiano,"Museo, Galleria e/o raccolta",1
+053025,Seggiano,Parco o Giardino di interesse storico o artistico,1
+053026,Sorano,Altro,2
+053026,Sorano,Area Archeologica,1
+053026,Sorano,"Museo, Galleria e/o raccolta",1
+053026,Sorano,Parco Archeologico,1
+053026,Sorano,Parco o Giardino di interesse storico o artistico,1
+054001,Assisi,Archivio di Stato,1
+054001,Assisi,Chiesa o edificio di culto,2
+054001,Assisi,Monumento,1
+054001,Assisi,"Museo, Galleria e/o raccolta",11
+054001,Assisi,Parco Archeologico,1
+054003,Bettona,"Museo, Galleria e/o raccolta",1
+054003,Bettona,Villa o Palazzo di interesse storico o artistico,1
+054004,Bevagna,Architettura Civile,1
+054004,Bevagna,"Museo, Galleria e/o raccolta",2
+054005,Campello sul Clitunno,Monumento,1
+054006,Cannara,"Museo, Galleria e/o raccolta",2
+054007,Cascia,"Museo, Galleria e/o raccolta",2
+054010,Cerreto di Spoleto,"Museo, Galleria e/o raccolta",1
+054011,Citerna,Architettura Civile,1
+054012,Città della Pieve,Chiesa o edificio di culto,1
+054012,Città della Pieve,"Museo, Galleria e/o raccolta",4
+054013,Città di Castello,Architettura Civile,1
+054013,Città di Castello,"Museo, Galleria e/o raccolta",11
+054013,Città di Castello,Villa o Palazzo di interesse storico o artistico,1
+054015,Corciano,Area Archeologica,1
+054015,Corciano,"Museo, Galleria e/o raccolta",5
+054016,Costacciaro,"Museo, Galleria e/o raccolta",2
+054017,Deruta,"Museo, Galleria e/o raccolta",5
+054018,Foligno,Altro,2
+054018,Foligno,Archivio di Stato,1
+054018,Foligno,Chiesa o edificio di culto,2
+054018,Foligno,"Museo, Galleria e/o raccolta",5
+054018,Foligno,Parco o Giardino di interesse storico o artistico,1
+054019,Fossato di Vico,"Museo, Galleria e/o raccolta",1
+054022,Gualdo Cattaneo,"Museo, Galleria e/o raccolta",1
+054023,Gualdo Tadino,"Museo, Galleria e/o raccolta",2
+054024,Gubbio,Architettura Civile,1
+054024,Gubbio,Archivio di Stato,1
+054024,Gubbio,Monumento,2
+054024,Gubbio,"Museo, Galleria e/o raccolta",5
+054026,Magione,"Museo, Galleria e/o raccolta",2
+054027,Marsciano,"Museo, Galleria e/o raccolta",1
+054028,Massa Martana,"Museo, Galleria e/o raccolta",2
+054029,Monte Castello di Vibio,Architettura Civile,1
+054029,Monte Castello di Vibio,"Museo, Galleria e/o raccolta",1
+054030,Montefalco,"Museo, Galleria e/o raccolta",1
+054031,Monteleone di Spoleto,Architettura Civile,1
+054032,Monte Santa Maria Tiberina,Altro,1
+054033,Montone,"Museo, Galleria e/o raccolta",1
+054034,Nocera Umbra,"Museo, Galleria e/o raccolta",2
+054035,Norcia,Architettura Civile,1
+054035,Norcia,"Museo, Galleria e/o raccolta",4
+054036,Paciano,"Museo, Galleria e/o raccolta",1
+054037,Panicale,Architettura Civile,1
+054037,Panicale,"Museo, Galleria e/o raccolta",5
+054038,Passignano sul Trasimeno,"Museo, Galleria e/o raccolta",1
+054039,Perugia,Altro,1
+054039,Perugia,Architettura Civile,3
+054039,Perugia,Archivio di Stato,1
+054039,Perugia,Area Archeologica,1
+054039,Perugia,Chiesa o edificio di culto,1
+054039,Perugia,"Museo, Galleria e/o raccolta",22
+054039,Perugia,Soprintendenza Archivistica e Bibliografica,1
+054039,Perugia,Villa o Palazzo di interesse storico o artistico,1
+054040,Piegaro,"Museo, Galleria e/o raccolta",2
+054041,Pietralunga,"Museo, Galleria e/o raccolta",1
+054043,Preci,"Museo, Galleria e/o raccolta",1
+054044,San Giustino,"Museo, Galleria e/o raccolta",3
+054044,San Giustino,Villa o Palazzo di interesse storico o artistico,1
+054045,Sant'Anatolia di Narco,"Museo, Galleria e/o raccolta",1
+054046,Scheggia e Pascelupo,Monumento,1
+054048,Sellano,"Museo, Galleria e/o raccolta",1
+054050,Spello,Architettura Civile,1
+054050,Spello,Area Archeologica,1
+054050,Spello,Chiesa o edificio di culto,1
+054050,Spello,"Museo, Galleria e/o raccolta",2
+054050,Spello,Villa o Palazzo di interesse storico o artistico,1
+054051,Spoleto,Altro,1
+054051,Spoleto,Architettura Civile,2
+054051,Spoleto,Archivio di Stato,1
+054051,Spoleto,Chiesa o edificio di culto,1
+054051,Spoleto,"Museo, Galleria e/o raccolta",10
+054051,Spoleto,Villa o Palazzo di interesse storico o artistico,1
+054052,Todi,Altro,1
+054052,Todi,Architettura Civile,1
+054052,Todi,"Museo, Galleria e/o raccolta",6
+054053,Torgiano,"Museo, Galleria e/o raccolta",5
+054054,Trevi,Architettura Civile,1
+054054,Trevi,"Museo, Galleria e/o raccolta",1
+054054,Trevi,Villa o Palazzo di interesse storico o artistico,2
+054055,Tuoro sul Trasimeno,"Museo, Galleria e/o raccolta",4
+054056,Umbertide,Altro,1
+054056,Umbertide,Architettura Civile,1
+054056,Umbertide,"Museo, Galleria e/o raccolta",2
+054058,Vallo di Nera,"Museo, Galleria e/o raccolta",1
+054059,Valtopina,"Museo, Galleria e/o raccolta",1
+055002,Allerona,"Museo, Galleria e/o raccolta",2
+055002,Allerona,Villa o Palazzo di interesse storico o artistico,1
+055003,Alviano,"Museo, Galleria e/o raccolta",2
+055004,Amelia,Architettura Civile,1
+055004,Amelia,"Museo, Galleria e/o raccolta",2
+055004,Amelia,Villa o Palazzo di interesse storico o artistico,1
+055007,Baschi,Area Archeologica,1
+055007,Baschi,"Museo, Galleria e/o raccolta",2
+055008,Calvi dell'Umbria,"Museo, Galleria e/o raccolta",1
+055010,Castel Viscardo,"Museo, Galleria e/o raccolta",2
+055011,Fabro,"Museo, Galleria e/o raccolta",1
+055012,Ferentillo,"Museo, Galleria e/o raccolta",2
+055016,Lugnano in Teverina,"Museo, Galleria e/o raccolta",1
+055017,Montecastrilli,"Museo, Galleria e/o raccolta",1
+055018,Montecchio,"Museo, Galleria e/o raccolta",3
+055020,Montegabbione,"Museo, Galleria e/o raccolta",1
+055021,Monteleone d'Orvieto,Architettura Civile,1
+055021,Monteleone d'Orvieto,"Museo, Galleria e/o raccolta",1
+055022,Narni,Architettura Civile,1
+055022,Narni,Area Archeologica,1
+055022,Narni,"Museo, Galleria e/o raccolta",3
+055023,Orvieto,Architettura Civile,1
+055023,Orvieto,Area Archeologica,2
+055023,Orvieto,Monumento,2
+055023,Orvieto,"Museo, Galleria e/o raccolta",9
+055023,Orvieto,Parco Archeologico,1
+055023,Orvieto,Villa o Palazzo di interesse storico o artistico,2
+055024,Otricoli,"Museo, Galleria e/o raccolta",1
+055025,Parrano,"Museo, Galleria e/o raccolta",1
+055027,Polino,"Museo, Galleria e/o raccolta",1
+055028,Porano,Altro,1
+055029,San Gemini,"Museo, Galleria e/o raccolta",2
+055030,San Venanzo,"Museo, Galleria e/o raccolta",2
+055030,San Venanzo,Villa o Palazzo di interesse storico o artistico,1
+055032,Terni,Archivio di Stato,1
+055032,Terni,Area Archeologica,1
+055032,Terni,"Museo, Galleria e/o raccolta",9
+055032,Terni,Villa o Palazzo di interesse storico o artistico,1
+055033,Avigliano Umbro,"Museo, Galleria e/o raccolta",1
+056001,Acquapendente,"Museo, Galleria e/o raccolta",2
+056003,Bagnoregio,"Museo, Galleria e/o raccolta",2
+056004,Barbarano Romano,Area Archeologica,1
+056004,Barbarano Romano,"Museo, Galleria e/o raccolta",1
+056005,Bassano Romano,Villa o Palazzo di interesse storico o artistico,1
+056007,Blera,Area Archeologica,1
+056007,Blera,"Museo, Galleria e/o raccolta",1
+056008,Bolsena,Area Archeologica,1
+056008,Bolsena,Chiesa o edificio di culto,1
+056008,Bolsena,"Museo, Galleria e/o raccolta",1
+056010,Calcata,"Museo, Galleria e/o raccolta",1
+056011,Canepina,"Museo, Galleria e/o raccolta",1
+056012,Canino,"Museo, Galleria e/o raccolta",1
+056013,Capodimonte,"Museo, Galleria e/o raccolta",1
+056015,Caprarola,Villa o Palazzo di interesse storico o artistico,1
+056016,Carbognano,"Museo, Galleria e/o raccolta",1
+056020,Cellere,"Museo, Galleria e/o raccolta",1
+056021,Civita Castellana,"Museo, Galleria e/o raccolta",2
+056027,Gallese,"Museo, Galleria e/o raccolta",1
+056028,Gradoli,"Museo, Galleria e/o raccolta",2
+056030,Grotte di Castro,"Museo, Galleria e/o raccolta",2
+056031,Ischia di Castro,"Museo, Galleria e/o raccolta",3
+056032,Latera,"Museo, Galleria e/o raccolta",1
+056033,Lubriano,"Museo, Galleria e/o raccolta",1
+056035,Montalto di Castro,Area Archeologica,2
+056036,Montefiascone,"Museo, Galleria e/o raccolta",1
+056039,Nepi,"Museo, Galleria e/o raccolta",2
+056041,Oriolo Romano,Villa o Palazzo di interesse storico o artistico,1
+056042,Orte,"Museo, Galleria e/o raccolta",4
+056044,Proceno,"Museo, Galleria e/o raccolta",1
+056047,San Lorenzo Nuovo,"Museo, Galleria e/o raccolta",1
+056049,Sutri,Area Archeologica,1
+056049,Sutri,Monumento,2
+056049,Sutri,"Museo, Galleria e/o raccolta",1
+056050,Tarquinia,Area Archeologica,3
+056050,Tarquinia,"Museo, Galleria e/o raccolta",2
+056052,Tuscania,Area Archeologica,1
+056052,Tuscania,Chiesa o edificio di culto,2
+056052,Tuscania,I tesori della Cultura,1
+056052,Tuscania,"Museo, Galleria e/o raccolta",2
+056053,Valentano,"Museo, Galleria e/o raccolta",1
+056054,Vallerano,Biblioteca,1
+056055,Vasanello,"Museo, Galleria e/o raccolta",1
+056057,Vetralla,Area Archeologica,3
+056057,Vetralla,Monumento,1
+056059,Viterbo,Archivio di Stato,1
+056059,Viterbo,Area Archeologica,2
+056059,Viterbo,Chiesa o edificio di culto,3
+056059,Viterbo,I tesori della Cultura,1
+056059,Viterbo,"Museo, Galleria e/o raccolta",9
+056059,Viterbo,Villa o Palazzo di interesse storico o artistico,1
+057002,Amatrice,"Museo, Galleria e/o raccolta",1
+057003,Antrodoco,Monumento,1
+057003,Antrodoco,"Museo, Galleria e/o raccolta",2
+057008,Borgo Velino,"Museo, Galleria e/o raccolta",1
+057014,Castelnuovo di Farfa,"Museo, Galleria e/o raccolta",1
+057027,Fara in Sabina,Biblioteca Statale,1
+057027,Fara in Sabina,"Museo, Galleria e/o raccolta",2
+057033,Leonessa,"Museo, Galleria e/o raccolta",2
+057035,Magliano Sabina,"Museo, Galleria e/o raccolta",1
+057037,Micigliano,"Museo, Galleria e/o raccolta",1
+057041,Monteleone Sabino,"Museo, Galleria e/o raccolta",1
+057044,Montopoli di Sabina,"Museo, Galleria e/o raccolta",1
+057050,Petrella Salto,"Museo, Galleria e/o raccolta",1
+057053,Poggio Mirteto,"Museo, Galleria e/o raccolta",1
+057059,Rieti,Archivio di Stato,1
+057059,Rieti,Chiesa o edificio di culto,1
+057059,Rieti,"Museo, Galleria e/o raccolta",1
+057068,Toffia,"Museo, Galleria e/o raccolta",1
+057070,Torri in Sabina,Chiesa o edificio di culto,1
+058003,Albano Laziale,"Museo, Galleria e/o raccolta",1
+058004,Allumiere,"Museo, Galleria e/o raccolta",1
+058005,Anguillara Sabazia,"Museo, Galleria e/o raccolta",2
+058006,Anticoli Corrado,"Museo, Galleria e/o raccolta",1
+058007,Anzio,"Museo, Galleria e/o raccolta",2
+058008,Arcinazzo Romano,"Museo, Galleria e/o raccolta",2
+058010,Arsoli,"Museo, Galleria e/o raccolta",1
+058011,Artena,Area Archeologica,1
+058011,Artena,"Museo, Galleria e/o raccolta",1
+058013,Bracciano,Architettura Fortificata,1
+058013,Bracciano,"Museo, Galleria e/o raccolta",2
+058015,Campagnano di Roma,"Museo, Galleria e/o raccolta",1
+058018,Capena,Area Archeologica,2
+058019,Capranica Prenestina,"Museo, Galleria e/o raccolta",1
+058020,Carpineto Romano,"Museo, Galleria e/o raccolta",2
+058026,Cave,"Museo, Galleria e/o raccolta",1
+058028,Cervara di Roma,"Museo, Galleria e/o raccolta",1
+058029,Cerveteri,Area Archeologica,3
+058029,Cerveteri,"Museo, Galleria e/o raccolta",1
+058032,Civitavecchia,Area Archeologica,1
+058032,Civitavecchia,"Museo, Galleria e/o raccolta",1
+058034,Colleferro,"Museo, Galleria e/o raccolta",1
+058038,Formello,"Museo, Galleria e/o raccolta",2
+058038,Formello,Villa o Palazzo di interesse storico o artistico,1
+058039,Frascati,"Museo, Galleria e/o raccolta",1
+058042,Genazzano,"Museo, Galleria e/o raccolta",2
+058044,Gerano,"Museo, Galleria e/o raccolta",2
+058046,Grottaferrata,Biblioteca Statale,1
+058046,Grottaferrata,Chiesa o edificio di culto,1
+058046,Grottaferrata,"Museo, Galleria e/o raccolta",1
+058047,Guidonia Montecelio,"Museo, Galleria e/o raccolta",1
+058050,Lanuvio,"Museo, Galleria e/o raccolta",2
+058051,Licenza,Area Archeologica,1
+058051,Licenza,"Museo, Galleria e/o raccolta",1
+058057,Marino,"Museo, Galleria e/o raccolta",1
+058059,Mentana,"Museo, Galleria e/o raccolta",3
+058060,Monte Compatri,Area Archeologica,1
+058060,Monte Compatri,"Museo, Galleria e/o raccolta",1
+058064,Monte Porzio Catone,Monumento,1
+058064,Monte Porzio Catone,"Museo, Galleria e/o raccolta",3
+058064,Monte Porzio Catone,Parco Archeologico,1
+058065,Monterotondo,"Museo, Galleria e/o raccolta",1
+058069,Nazzano,"Museo, Galleria e/o raccolta",1
+058070,Nemi,Area Archeologica,1
+058072,Nettuno,Architettura Fortificata,1
+058072,Nettuno,Monumento Funerario,1
+058072,Nettuno,"Museo, Galleria e/o raccolta",1
+058073,Olevano Romano,"Museo, Galleria e/o raccolta",1
+058074,Palestrina,"Museo, Galleria e/o raccolta",2
+058074,Palestrina,Villa o Palazzo di interesse storico o artistico,1
+058075,Palombara Sabina,"Museo, Galleria e/o raccolta",1
+058077,Pisoniano,"Museo, Galleria e/o raccolta",1
+058079,Pomezia,"Museo, Galleria e/o raccolta",1
+058083,Riofreddo,"Museo, Galleria e/o raccolta",1
+058085,Rocca di Cave,"Museo, Galleria e/o raccolta",1
+058086,Rocca di Papa,"Museo, Galleria e/o raccolta",1
+058091,Roma,Altro,17
+058091,Roma,Architettura Fortificata,4
+058091,Roma,Archivio,1
+058091,Roma,Archivio di Stato,9
+058091,Roma,Area Archeologica,42
+058091,Roma,Biblioteca,2
+058091,Roma,Biblioteca Statale,8
+058091,Roma,Chiesa o edificio di culto,14
+058091,Roma,Fondazione,2
+058091,Roma,I tesori della Cultura,6
+058091,Roma,Istituto Centrale,1
+058091,Roma,Istituto dotato di autonomia speciale,3
+058091,Roma,"Istituto dotato di autonomia speciale, di rilevante interesse nazionale",1
+058091,Roma,Monumento,22
+058091,Roma,Monumento Funerario,4
+058091,Roma,"Museo, Galleria e/o raccolta",121
+058091,Roma,Parco Archeologico,5
+058091,Roma,Parco o Giardino di interesse storico o artistico,3
+058091,Roma,Villa o Palazzo di interesse storico o artistico,13
+058092,Roviano,"Museo, Galleria e/o raccolta",1
+058096,San Polo dei Cavalieri,Villa o Palazzo di interesse storico o artistico,1
+058097,Santa Marinella,"Museo, Galleria e/o raccolta",3
+058099,Sant'Oreste,"Museo, Galleria e/o raccolta",1
+058102,Segni,"Museo, Galleria e/o raccolta",1
+058103,Subiaco,Biblioteca Statale,1
+058103,Subiaco,Chiesa o edificio di culto,1
+058103,Subiaco,Monumento,2
+058104,Tivoli,Altro,1
+058104,Tivoli,Area Archeologica,3
+058104,Tivoli,Monumento Funerario,1
+058104,Tivoli,Villa o Palazzo di interesse storico o artistico,1
+058105,Tolfa,"Museo, Galleria e/o raccolta",1
+058107,Trevignano Romano,"Museo, Galleria e/o raccolta",1
+058108,Vallepietra,"Museo, Galleria e/o raccolta",1
+058110,Valmontone,"Museo, Galleria e/o raccolta",1
+058111,Velletri,"Museo, Galleria e/o raccolta",3
+058114,Zagarolo,"Museo, Galleria e/o raccolta",1
+058115,Lariano,"Museo, Galleria e/o raccolta",1
+058117,Ardea,"Museo, Galleria e/o raccolta",1
+058117,Ardea,Parco o Giardino di interesse storico o artistico,1
+058119,San Cesareo,"Museo, Galleria e/o raccolta",1
+058120,Fiumicino,Area Archeologica,5
+058120,Fiumicino,"Museo, Galleria e/o raccolta",3
+059002,Bassiano,"Museo, Galleria e/o raccolta",1
+059005,Cisterna di Latina,"Museo, Galleria e/o raccolta",1
+059006,Cori,Chiesa o edificio di culto,1
+059007,Fondi,"Museo, Galleria e/o raccolta",1
+059008,Formia,Altro,1
+059008,Formia,"Museo, Galleria e/o raccolta",1
+059009,Gaeta,"Museo, Galleria e/o raccolta",2
+059010,Itri,Chiesa o edificio di culto,1
+059010,Itri,"Museo, Galleria e/o raccolta",1
+059011,Latina,Archivio di Stato,1
+059011,Latina,"Museo, Galleria e/o raccolta",8
+059012,Lenola,Chiesa o edificio di culto,1
+059013,Maenza,"Museo, Galleria e/o raccolta",1
+059014,Minturno,Area Archeologica,1
+059014,Minturno,Monumento,1
+059016,Norma,"Museo, Galleria e/o raccolta",2
+059017,Pontinia,"Museo, Galleria e/o raccolta",1
+059018,Ponza,"Museo, Galleria e/o raccolta",1
+059019,Priverno,Chiesa o edificio di culto,1
+059019,Priverno,"Museo, Galleria e/o raccolta",3
+059019,Priverno,Parco Archeologico,1
+059021,Roccagorga,"Museo, Galleria e/o raccolta",1
+059024,Sabaudia,"Museo, Galleria e/o raccolta",2
+059024,Sabaudia,Parco Archeologico,2
+059025,San Felice Circeo,"Museo, Galleria e/o raccolta",1
+059027,Sermoneta,"Museo, Galleria e/o raccolta",3
+059028,Sezze,"Museo, Galleria e/o raccolta",5
+059029,Sonnino,"Museo, Galleria e/o raccolta",1
+059030,Sperlonga,"Museo, Galleria e/o raccolta",1
+059032,Terracina,Area Archeologica,1
+059032,Terracina,"Museo, Galleria e/o raccolta",1
+059033,Ventotene,"Museo, Galleria e/o raccolta",2
+060003,Alatri,"Museo, Galleria e/o raccolta",2
+060006,Anagni,"Museo, Galleria e/o raccolta",4
+060006,Anagni,Villa o Palazzo di interesse storico o artistico,1
+060007,Aquino,"Museo, Galleria e/o raccolta",2
+060010,Arpino,Architettura Fortificata,1
+060010,Arpino,"Museo, Galleria e/o raccolta",4
+060011,Atina,"Museo, Galleria e/o raccolta",1
+060012,Ausonia,"Museo, Galleria e/o raccolta",1
+060014,Boville Ernica,Biblioteca,1
+060018,Casalvieri,Biblioteca,1
+060018,Casalvieri,"Museo, Galleria e/o raccolta",1
+060019,Cassino,Biblioteca Statale,1
+060019,Cassino,Chiesa o edificio di culto,1
+060019,Cassino,"Museo, Galleria e/o raccolta",2
+060023,Castro dei Volsci,"Museo, Galleria e/o raccolta",1
+060025,Ceprano,"Museo, Galleria e/o raccolta",1
+060026,Cervaro,"Museo, Galleria e/o raccolta",1
+060028,Collepardo,Biblioteca Statale,1
+060028,Collepardo,Chiesa o edificio di culto,1
+060029,Colle San Magno,"Museo, Galleria e/o raccolta",1
+060038,Frosinone,Archivio di Stato,1
+060038,Frosinone,"Museo, Galleria e/o raccolta",1
+060039,Fumone,"Museo, Galleria e/o raccolta",1
+060039,Fumone,Villa o Palazzo di interesse storico o artistico,1
+060047,Pastena,"Museo, Galleria e/o raccolta",1
+060055,Pofi,"Museo, Galleria e/o raccolta",1
+060056,Pontecorvo,Chiesa o edificio di culto,1
+060057,Posta Fibreno,"Museo, Galleria e/o raccolta",1
+060058,Ripi,"Museo, Galleria e/o raccolta",1
+060062,San Donato Val di Comino,"Museo, Galleria e/o raccolta",2
+060071,Serrone,"Museo, Galleria e/o raccolta",1
+060074,Sora,"Museo, Galleria e/o raccolta",1
+060081,Trivigliano,"Museo, Galleria e/o raccolta",1
+060085,Veroli,Biblioteca Statale,1
+060085,Veroli,Chiesa o edificio di culto,1
+060085,Veroli,"Museo, Galleria e/o raccolta",3
+061002,Alife,Monumento,2
+061002,Alife,"Museo, Galleria e/o raccolta",1
+061005,Aversa,"Museo, Galleria e/o raccolta",1
+061010,Calvi Risorta,Area Archeologica,1
+061015,Capua,Chiesa o edificio di culto,1
+061015,Capua,"Museo, Galleria e/o raccolta",2
+061017,Carinola,"Museo, Galleria e/o raccolta",1
+061022,Caserta,Archivio di Stato,1
+061022,Caserta,I tesori della Cultura,1
+061022,Caserta,"Museo, Galleria e/o raccolta",4
+061022,Caserta,Parco o Giardino di interesse storico o artistico,3
+061026,Castel Morrone,"Museo, Galleria e/o raccolta",1
+061044,Letino,"Museo, Galleria e/o raccolta",1
+061048,Maddaloni,"Museo, Galleria e/o raccolta",3
+061051,Mignano Monte Lungo,Monumento Funerario,1
+061052,Mondragone,Area Archeologica,1
+061052,Mondragone,"Museo, Galleria e/o raccolta",1
+061057,Piedimonte Matese,"Museo, Galleria e/o raccolta",1
+061060,Pignataro Maggiore,"Museo, Galleria e/o raccolta",1
+061063,Prata Sannita,"Museo, Galleria e/o raccolta",2
+061071,Roccaromana,"Museo, Galleria e/o raccolta",1
+061073,Ruviano,"Museo, Galleria e/o raccolta",1
+061078,San Nicola la Strada,"Museo, Galleria e/o raccolta",1
+061079,San Pietro Infine,"Museo, Galleria e/o raccolta",1
+061083,Santa Maria Capua Vetere,Area Archeologica,2
+061083,Santa Maria Capua Vetere,Monumento,1
+061083,Santa Maria Capua Vetere,"Museo, Galleria e/o raccolta",3
+061085,San Tammaro,Villa o Palazzo di interesse storico o artistico,1
+061087,Sant'Arpino,Villa o Palazzo di interesse storico o artistico,1
+061088,Sessa Aurunca,"Museo, Galleria e/o raccolta",3
+061090,Succivo,"Museo, Galleria e/o raccolta",1
+061091,Teano,Area Archeologica,1
+061091,Teano,Monumento,2
+061091,Teano,"Museo, Galleria e/o raccolta",2
+061102,Cellole,Villa o Palazzo di interesse storico o artistico,1
+062001,Airola,"Museo, Galleria e/o raccolta",1
+062007,Baselice,"Museo, Galleria e/o raccolta",1
+062008,Benevento,Archivio di Stato,1
+062008,Benevento,Area Archeologica,1
+062008,Benevento,Chiesa o edificio di culto,1
+062008,Benevento,Monumento,1
+062008,Benevento,"Museo, Galleria e/o raccolta",4
+062019,Castelvenere,"Museo, Galleria e/o raccolta",1
+062023,Cerreto Sannita,"Museo, Galleria e/o raccolta",2
+062026,Cusano Mutri,"Museo, Galleria e/o raccolta",1
+062034,Fragneto Monforte,"Museo, Galleria e/o raccolta",1
+062043,Montesarchio,"Museo, Galleria e/o raccolta",1
+062044,Morcone,Altro,1
+062044,Morcone,"Museo, Galleria e/o raccolta",1
+062045,Paduli,"Museo, Galleria e/o raccolta",1
+062051,Pietraroja,"Museo, Galleria e/o raccolta",1
+062052,Pietrelcina,"Museo, Galleria e/o raccolta",1
+062054,Pontelandolfo,Chiesa o edificio di culto,1
+062054,Pontelandolfo,"Museo, Galleria e/o raccolta",1
+062057,San Bartolomeo in Galdo,"Museo, Galleria e/o raccolta",1
+062064,San Marco dei Cavoti,"Museo, Galleria e/o raccolta",1
+062068,San Salvatore Telesino,"Museo, Galleria e/o raccolta",1
+062069,Santa Croce del Sannio,"Museo, Galleria e/o raccolta",1
+062073,Solopaca,"Museo, Galleria e/o raccolta",1
+063001,Acerra,"Museo, Galleria e/o raccolta",3
+063004,Anacapri,Area Archeologica,1
+063004,Anacapri,Chiesa o edificio di culto,1
+063004,Anacapri,"Museo, Galleria e/o raccolta",1
+063004,Anacapri,Villa o Palazzo di interesse storico o artistico,1
+063005,Arzano,"Museo, Galleria e/o raccolta",1
+063006,Bacoli,Area Archeologica,1
+063006,Bacoli,Monumento,7
+063006,Bacoli,"Museo, Galleria e/o raccolta",1
+063006,Bacoli,Parco Archeologico,3
+063008,Boscoreale,Area Archeologica,1
+063008,Boscoreale,"Museo, Galleria e/o raccolta",1
+063014,Capri,Area Archeologica,1
+063014,Capri,Monumento,1
+063014,Capri,"Museo, Galleria e/o raccolta",1
+063023,Casoria,"Museo, Galleria e/o raccolta",1
+063024,Castellammare di Stabia,Area Archeologica,2
+063024,Castellammare di Stabia,"Museo, Galleria e/o raccolta",2
+063024,Castellammare di Stabia,Villa o Palazzo di interesse storico o artistico,1
+063032,Frattamaggiore,"Museo, Galleria e/o raccolta",1
+063034,Giugliano in Campania,Monumento,1
+063034,Giugliano in Campania,Parco Archeologico,1
+063035,Gragnano,"Museo, Galleria e/o raccolta",1
+063037,Ischia,"Museo, Galleria e/o raccolta",1
+063038,Lacco Ameno,"Museo, Galleria e/o raccolta",1
+063038,Lacco Ameno,Villa o Palazzo di interesse storico o artistico,1
+063039,Lettere,Architettura Fortificata,1
+063047,Monte di Procida,Area Archeologica,1
+063049,Napoli,Altro,3
+063049,Napoli,Architettura Civile,1
+063049,Napoli,Architettura Fortificata,2
+063049,Napoli,Archivio di Stato,1
+063049,Napoli,Area Archeologica,4
+063049,Napoli,Biblioteca Statale,2
+063049,Napoli,I tesori della Cultura,2
+063049,Napoli,Monumento,6
+063049,Napoli,"Museo, Galleria e/o raccolta",33
+063049,Napoli,Parco Archeologico,1
+063049,Napoli,Villa o Palazzo di interesse storico o artistico,2
+063050,Nola,Chiesa o edificio di culto,1
+063050,Nola,"Museo, Galleria e/o raccolta",3
+063055,Poggiomarino,Parco Archeologico,1
+063058,Pompei,"Museo, Galleria e/o raccolta",1
+063058,Pompei,Parco Archeologico,1
+063059,Portici,"Museo, Galleria e/o raccolta",2
+063060,Pozzuoli,Area Archeologica,6
+063060,Pozzuoli,Monumento,2
+063060,Pozzuoli,"Museo, Galleria e/o raccolta",1
+063060,Pozzuoli,Parco Archeologico,1
+063061,Procida,"Museo, Galleria e/o raccolta",1
+063063,Quarto,Area Archeologica,1
+063064,Ercolano,Monumento,1
+063064,Ercolano,"Museo, Galleria e/o raccolta",2
+063064,Ercolano,Parco Archeologico,1
+063064,Ercolano,Villa o Palazzo di interesse storico o artistico,1
+063067,San Giorgio a Cremano,"Museo, Galleria e/o raccolta",1
+063071,Sant'Agnello,"Museo, Galleria e/o raccolta",1
+063072,Sant'Anastasia,"Museo, Galleria e/o raccolta",1
+063079,Somma Vesuviana,"Museo, Galleria e/o raccolta",1
+063080,Sorrento,"Museo, Galleria e/o raccolta",2
+063081,Striano,MiC,1
+063082,Terzigno,"Museo, Galleria e/o raccolta",1
+063083,Torre Annunziata,Villa o Palazzo di interesse storico o artistico,1
+063084,Torre del Greco,Area Archeologica,1
+063084,Torre del Greco,"Museo, Galleria e/o raccolta",3
+063086,Vico Equense,"Museo, Galleria e/o raccolta",2
+064002,Altavilla Irpina,"Museo, Galleria e/o raccolta",1
+064003,Andretta,"Museo, Galleria e/o raccolta",1
+064004,Aquilonia,"Museo, Galleria e/o raccolta",1
+064005,Ariano Irpino,Area Archeologica,1
+064005,Ariano Irpino,"Museo, Galleria e/o raccolta",3
+064006,Atripalda,Area Archeologica,1
+064006,Atripalda,"Museo, Galleria e/o raccolta",1
+064007,Avella,Area Archeologica,1
+064007,Avella,"Museo, Galleria e/o raccolta",1
+064007,Avella,Parco Archeologico,1
+064008,Avellino,Architettura Fortificata,1
+064008,Avellino,Archivio di Stato,1
+064008,Avellino,"Museo, Galleria e/o raccolta",4
+064011,Bisaccia,Architettura Fortificata,1
+064011,Bisaccia,"Museo, Galleria e/o raccolta",1
+064012,Bonito,"Museo, Galleria e/o raccolta",1
+064015,Calitri,"Museo, Galleria e/o raccolta",1
+064020,Casalbore,Monumento,1
+064030,Conza della Campania,Area Archeologica,1
+064033,Fontanarosa,"Museo, Galleria e/o raccolta",1
+064037,Greci,"Museo, Galleria e/o raccolta",1
+064038,Grottaminarda,"Museo, Galleria e/o raccolta",1
+064041,Lacedonia,"Museo, Galleria e/o raccolta",1
+064043,Lauro,"Museo, Galleria e/o raccolta",1
+064043,Lauro,Villa o Palazzo di interesse storico o artistico,1
+064049,Mercogliano,Biblioteca Statale,1
+064049,Mercogliano,"Museo, Galleria e/o raccolta",1
+064049,Mercogliano,Villa o Palazzo di interesse storico o artistico,1
+064050,Mirabella Eclano,"Museo, Galleria e/o raccolta",2
+064050,Mirabella Eclano,Parco Archeologico,1
+064052,Montecalvo Irpino,"Museo, Galleria e/o raccolta",1
+064057,Montella,"Museo, Galleria e/o raccolta",1
+064058,Montemarano,"Museo, Galleria e/o raccolta",2
+064063,Morra De Sanctis,"Museo, Galleria e/o raccolta",1
+064066,Nusco,Villa o Palazzo di interesse storico o artistico,1
+064067,Ospedaletto d'Alpinolo,Chiesa o edificio di culto,1
+064079,Rocca San Felice,"Museo, Galleria e/o raccolta",1
+064086,San Potito Ultra,"Museo, Galleria e/o raccolta",1
+064092,Sant'Angelo dei Lombardi,"Museo, Galleria e/o raccolta",1
+064101,Solofra,Chiesa o edificio di culto,1
+064105,Summonte,"Museo, Galleria e/o raccolta",1
+064107,Taurasi,"Museo, Galleria e/o raccolta",1
+064109,Torella dei Lombardi,"Museo, Galleria e/o raccolta",1
+064112,Trevico,"Museo, Galleria e/o raccolta",1
+064113,Tufo,"Museo, Galleria e/o raccolta",1
+064117,Villamaina,"Museo, Galleria e/o raccolta",1
+064118,Villanova del Battista,"Museo, Galleria e/o raccolta",1
+064119,Volturara Irpina,"Museo, Galleria e/o raccolta",1
+064121,Montoro,"Museo, Galleria e/o raccolta",1
+065002,Agropoli,"Museo, Galleria e/o raccolta",1
+065006,Amalfi,Architettura Civile,1
+065006,Amalfi,"Museo, Galleria e/o raccolta",1
+065006,Amalfi,Villa o Palazzo di interesse storico o artistico,1
+065009,Ascea,Parco Archeologico,1
+065010,Atena Lucana,"Museo, Galleria e/o raccolta",1
+065013,Baronissi,"Museo, Galleria e/o raccolta",1
+065015,Bellosguardo,"Museo, Galleria e/o raccolta",1
+065017,Buccino,MiC,1
+065017,Buccino,Parco Archeologico,1
+065018,Buonabitacolo,"Museo, Galleria e/o raccolta",1
+065019,Caggiano,"Museo, Galleria e/o raccolta",1
+065022,Campagna,"Museo, Galleria e/o raccolta",1
+065025,Capaccio Paestum,Area Archeologica,1
+065025,Capaccio Paestum,"Museo, Galleria e/o raccolta",1
+065025,Capaccio Paestum,Parco Archeologico,2
+065029,Caselle in Pittari,"Museo, Galleria e/o raccolta",1
+065031,Castellabate,"Museo, Galleria e/o raccolta",1
+065035,Castel San Lorenzo,"Museo, Galleria e/o raccolta",1
+065037,Cava de' Tirreni,Area Archeologica,1
+065037,Cava de' Tirreni,Biblioteca Statale,1
+065037,Cava de' Tirreni,Chiesa o edificio di culto,1
+065037,Cava de' Tirreni,"Museo, Galleria e/o raccolta",2
+065039,Centola,"Museo, Galleria e/o raccolta",1
+065048,Corleto Monforte,"Museo, Galleria e/o raccolta",1
+065050,Eboli,Area Archeologica,1
+065050,Eboli,"Museo, Galleria e/o raccolta",1
+065051,Felitto,Architettura Civile,2
+065051,Felitto,"Museo, Galleria e/o raccolta",2
+065053,Furore,"Museo, Galleria e/o raccolta",1
+065065,Magliano Vetere,"Museo, Galleria e/o raccolta",1
+065066,Maiori,"Museo, Galleria e/o raccolta",1
+065068,Minori,Area Archeologica,1
+065069,Moio della Civitella,"Museo, Galleria e/o raccolta",1
+065071,Montecorice,"Museo, Galleria e/o raccolta",1
+065076,Montesano sulla Marcellana,"Museo, Galleria e/o raccolta",1
+065077,Morigerati,"Museo, Galleria e/o raccolta",1
+065078,Nocera Inferiore,"Museo, Galleria e/o raccolta",3
+065079,Nocera Superiore,Area Archeologica,2
+065083,Oliveto Citra,"Museo, Galleria e/o raccolta",1
+065087,Padula,Monumento,1
+065087,Padula,"Museo, Galleria e/o raccolta",2
+065088,Pagani,"Museo, Galleria e/o raccolta",3
+065090,Pellezzano,"Museo, Galleria e/o raccolta",1
+065091,Perdifumo,"Museo, Galleria e/o raccolta",2
+065093,Pertosa,"Museo, Galleria e/o raccolta",1
+065097,Polla,"Museo, Galleria e/o raccolta",1
+065098,Pollica,"Museo, Galleria e/o raccolta",1
+065099,Pontecagnano Faiano,"Museo, Galleria e/o raccolta",1
+065099,Pontecagnano Faiano,Parco Archeologico,1
+065104,Ravello,"Museo, Galleria e/o raccolta",3
+065107,Roccagloriosa,"Museo, Galleria e/o raccolta",1
+065111,Roscigno,Altro,1
+065111,Roscigno,"Museo, Galleria e/o raccolta",1
+065114,Sala Consilina,Chiesa o edificio di culto,1
+065114,Sala Consilina,"Museo, Galleria e/o raccolta",1
+065116,Salerno,Archivio di Stato,1
+065116,Salerno,Area Archeologica,1
+065116,Salerno,I tesori della Cultura,1
+065116,Salerno,Monumento,1
+065116,Salerno,"Museo, Galleria e/o raccolta",10
+065116,Salerno,Villa o Palazzo di interesse storico o artistico,1
+065135,Sarno,"Museo, Galleria e/o raccolta",1
+065135,Sarno,Villa o Palazzo di interesse storico o artistico,1
+065137,Scafati,Villa o Palazzo di interesse storico o artistico,1
+065140,Serre,"Museo, Galleria e/o raccolta",1
+065146,Teggiano,"Museo, Galleria e/o raccolta",3
+065154,Vallo della Lucania,"Museo, Galleria e/o raccolta",1
+066003,Alfedena,"Museo, Galleria e/o raccolta",1
+066006,Avezzano,Archivio di Stato,1
+066006,Avezzano,"Museo, Galleria e/o raccolta",2
+066011,Bisegna,"Museo, Galleria e/o raccolta",1
+066014,Calascio,Architettura Fortificata,1
+066014,Calascio,Chiesa o edificio di culto,1
+066018,Cansano,Area Archeologica,1
+066019,Capestrano,Chiesa o edificio di culto,2
+066022,Caporciano,Chiesa o edificio di culto,1
+066026,Castel del Monte,"Museo, Galleria e/o raccolta",1
+066027,Castel di Ieri,Chiesa o edificio di culto,1
+066028,Castel di Sangro,"Museo, Galleria e/o raccolta",1
+066032,Celano,"Museo, Galleria e/o raccolta",2
+066033,Cerchio,"Museo, Galleria e/o raccolta",1
+066035,Civitella Alfedena,"Museo, Galleria e/o raccolta",1
+066036,Civitella Roveto,"Museo, Galleria e/o raccolta",1
+066037,Cocullo,"Museo, Galleria e/o raccolta",1
+066039,Collelongo,"Museo, Galleria e/o raccolta",1
+066041,Corfinio,Chiesa o edificio di culto,1
+066041,Corfinio,"Museo, Galleria e/o raccolta",1
+066043,Fontecchio,"Museo, Galleria e/o raccolta",1
+066049,L'Aquila,Archivio di Stato,1
+066049,L'Aquila,Area Archeologica,4
+066049,L'Aquila,Chiesa o edificio di culto,1
+066049,L'Aquila,I tesori della Cultura,1
+066049,L'Aquila,Monumento,1
+066049,L'Aquila,"Museo, Galleria e/o raccolta",5
+066053,Magliano de' Marsi,Chiesa o edificio di culto,1
+066054,Massa d'Albe,Area Archeologica,1
+066054,Massa d'Albe,Chiesa o edificio di culto,1
+066057,Morino,"Museo, Galleria e/o raccolta",1
+066059,Ocre,Chiesa o edificio di culto,2
+066059,Ocre,"Museo, Galleria e/o raccolta",1
+066061,Opi,"Museo, Galleria e/o raccolta",1
+066068,Pescasseroli,"Museo, Galleria e/o raccolta",1
+066069,Pescina,"Museo, Galleria e/o raccolta",1
+066069,Pescina,Villa o Palazzo di interesse storico o artistico,1
+066070,Pescocostanzo,Chiesa o edificio di culto,1
+066070,Pescocostanzo,"Museo, Galleria e/o raccolta",1
+066072,Pizzoli,Area Archeologica,1
+066072,Pizzoli,Chiesa o edificio di culto,1
+066078,Rivisondoli,"Museo, Galleria e/o raccolta",1
+066083,Rocca Pia,"Museo, Galleria e/o raccolta",1
+066084,Roccaraso,Chiesa o edificio di culto,1
+066086,San Benedetto in Perillis,"Museo, Galleria e/o raccolta",1
+066087,San Demetrio ne' Vestini,"Museo, Galleria e/o raccolta",1
+066088,San Pio delle Camere,Chiesa o edificio di culto,1
+066093,Scanno,Chiesa o edificio di culto,4
+066093,Scanno,"Museo, Galleria e/o raccolta",2
+066094,Scontrone,"Museo, Galleria e/o raccolta",1
+066098,Sulmona,Archivio di Stato,1
+066098,Sulmona,Area Archeologica,1
+066098,Sulmona,Chiesa o edificio di culto,6
+066098,Sulmona,"Museo, Galleria e/o raccolta",7
+066099,Tagliacozzo,Chiesa o edificio di culto,1
+066099,Tagliacozzo,"Museo, Galleria e/o raccolta",1
+066102,Trasacco,Chiesa o edificio di culto,1
+066103,Villalago,"Museo, Galleria e/o raccolta",1
+066106,Villavallelonga,"Museo, Galleria e/o raccolta",1
+066107,Villetta Barrea,"Museo, Galleria e/o raccolta",2
+067001,Alba Adriatica,"Museo, Galleria e/o raccolta",1
+067004,Atri,Chiesa o edificio di culto,1
+067004,Atri,"Museo, Galleria e/o raccolta",4
+067004,Atri,Villa o Palazzo di interesse storico o artistico,1
+067008,Campli,Area Archeologica,1
+067008,Campli,Chiesa o edificio di culto,2
+067008,Campli,Monumento,1
+067008,Campli,"Museo, Galleria e/o raccolta",1
+067010,Castel Castagna,Chiesa o edificio di culto,1
+067012,Castelli,Chiesa o edificio di culto,3
+067012,Castelli,"Museo, Galleria e/o raccolta",2
+067017,Civitella del Tronto,Architettura Fortificata,1
+067018,Colledara,Chiesa o edificio di culto,1
+067020,Controguerra,"Museo, Galleria e/o raccolta",1
+067025,Giulianova,Area Archeologica,1
+067025,Giulianova,Chiesa o edificio di culto,3
+067025,Giulianova,"Museo, Galleria e/o raccolta",4
+067026,Isola del Gran Sasso d'Italia,Chiesa o edificio di culto,3
+067026,Isola del Gran Sasso d'Italia,"Museo, Galleria e/o raccolta",1
+067028,Montorio al Vomano,Chiesa o edificio di culto,1
+067029,Morro d'Oro,Chiesa o edificio di culto,1
+067029,Morro d'Oro,"Museo, Galleria e/o raccolta",1
+067030,Mosciano Sant'Angelo,"Museo, Galleria e/o raccolta",1
+067031,Nereto,"Museo, Galleria e/o raccolta",1
+067032,Notaresco,Chiesa o edificio di culto,1
+067032,Notaresco,"Museo, Galleria e/o raccolta",2
+067035,Pineto,Architettura Fortificata,1
+067037,Roseto degli Abruzzi,"Museo, Galleria e/o raccolta",2
+067039,Sant'Omero,Chiesa o edificio di culto,1
+067041,Teramo,Archivio di Stato,1
+067041,Teramo,Area Archeologica,2
+067041,Teramo,Chiesa o edificio di culto,2
+067041,Teramo,I tesori della Cultura,1
+067041,Teramo,Monumento,1
+067041,Teramo,"Museo, Galleria e/o raccolta",3
+067043,Torricella Sicura,"Museo, Galleria e/o raccolta",1
+067044,Tortoreto,"Museo, Galleria e/o raccolta",2
+067045,Tossicia,Chiesa o edificio di culto,1
+067045,Tossicia,"Museo, Galleria e/o raccolta",1
+067045,Tossicia,Villa o Palazzo di interesse storico o artistico,1
+067047,Martinsicuro,"Museo, Galleria e/o raccolta",2
+068005,Bussi sul Tirino,Chiesa o edificio di culto,1
+068007,Caramanico Terme,"Museo, Galleria e/o raccolta",1
+068008,Carpineto della Nora,Chiesa o edificio di culto,1
+068012,Città Sant'Angelo,Chiesa o edificio di culto,1
+068012,Città Sant'Angelo,"Museo, Galleria e/o raccolta",2
+068021,Loreto Aprutino,Chiesa o edificio di culto,1
+068021,Loreto Aprutino,"Museo, Galleria e/o raccolta",1
+068022,Manoppello,Chiesa o edificio di culto,2
+068022,Manoppello,"Museo, Galleria e/o raccolta",1
+068025,Moscufo,Chiesa o edificio di culto,1
+068026,Nocciano,"Museo, Galleria e/o raccolta",1
+068027,Penne,Chiesa o edificio di culto,2
+068027,Penne,"Museo, Galleria e/o raccolta",2
+068028,Pescara,Archivio di Stato,1
+068028,Pescara,Monumento,1
+068028,Pescara,"Museo, Galleria e/o raccolta",6
+068031,Picciano,"Museo, Galleria e/o raccolta",1
+068033,Popoli Terme,Architettura Civile,1
+068034,Roccamorice,Chiesa o edificio di culto,1
+068035,Rosciano,Chiesa o edificio di culto,1
+068040,Serramonacesca,Chiesa o edificio di culto,1
+068043,Torre de' Passeri,Chiesa o edificio di culto,1
+068043,Torre de' Passeri,"Museo, Galleria e/o raccolta",1
+069006,Bomba,"Museo, Galleria e/o raccolta",1
+069007,Borrello,"Museo, Galleria e/o raccolta",1
+069008,Bucchianico,Chiesa o edificio di culto,1
+069010,Canosa Sannita,"Museo, Galleria e/o raccolta",1
+069020,Castiglione Messer Marino,"Museo, Galleria e/o raccolta",1
+069022,Chieti,Archivio di Stato,1
+069022,Chieti,Area Archeologica,3
+069022,Chieti,Chiesa o edificio di culto,2
+069022,Chieti,I tesori della Cultura,2
+069022,Chieti,Monumento,1
+069022,Chieti,"Museo, Galleria e/o raccolta",4
+069027,Crecchio,"Museo, Galleria e/o raccolta",2
+069031,Fara San Martino,"Museo, Galleria e/o raccolta",1
+069033,Fossacesia,Chiesa o edificio di culto,1
+069035,Francavilla al Mare,"Museo, Galleria e/o raccolta",2
+069043,Guardiagrele,Chiesa o edificio di culto,1
+069043,Guardiagrele,"Museo, Galleria e/o raccolta",5
+069045,Lama dei Peligni,"Museo, Galleria e/o raccolta",1
+069046,Lanciano,Archivio di Stato,1
+069046,Lanciano,Chiesa o edificio di culto,3
+069046,Lanciano,Monumento,1
+069046,Lanciano,"Museo, Galleria e/o raccolta",5
+069054,Montenerodomo,Area Archeologica,1
+069055,Monteodorisio,"Museo, Galleria e/o raccolta",1
+069058,Ortona,Architettura Fortificata,1
+069058,Ortona,Chiesa o edificio di culto,4
+069058,Ortona,"Museo, Galleria e/o raccolta",4
+069060,Palena,"Museo, Galleria e/o raccolta",2
+069061,Palmoli,"Museo, Galleria e/o raccolta",1
+069071,Rapino,"Museo, Galleria e/o raccolta",1
+069081,San Giovanni Teatino,"Museo, Galleria e/o raccolta",1
+069083,San Salvo,Area Archeologica,3
+069083,San Salvo,Parco Archeologico,1
+069085,Sant'Eusanio del Sangro,"Museo, Galleria e/o raccolta",1
+069092,Tornareccio,Area Archeologica,2
+069099,Vasto,Area Archeologica,1
+069099,Vasto,Chiesa o edificio di culto,2
+069099,Vasto,Parco Archeologico,1
+070002,Baranello,"Museo, Galleria e/o raccolta",1
+070003,Bojano,Chiesa o edificio di culto,1
+070005,Busso,Parco Archeologico,1
+070006,Campobasso,Architettura Fortificata,1
+070006,Campobasso,Archivio di Stato,1
+070006,Campobasso,"Museo, Galleria e/o raccolta",5
+070006,Campobasso,Villa o Palazzo di interesse storico o artistico,1
+070011,Casacalenda,Altro,5
+070011,Casacalenda,"Museo, Galleria e/o raccolta",2
+070012,Casalciprano,"Museo, Galleria e/o raccolta",1
+070019,Civitacampomarano,Architettura Fortificata,1
+070022,Duronia,Altro,1
+070025,Gambatesa,Monumento,1
+070027,Guardialfiera,Chiesa o edificio di culto,1
+070030,Jelsi,"Museo, Galleria e/o raccolta",2
+070031,Larino,Chiesa o edificio di culto,1
+070031,Larino,"Museo, Galleria e/o raccolta",1
+070037,Matrice,Area Archeologica,1
+070048,Morrone del Sannio,Area Archeologica,1
+070056,Provvidenti,Altro,1
+070057,Riccia,Chiesa o edificio di culto,1
+070060,Roccavivara,Area Archeologica,1
+070066,San Giovanni in Galdo,Chiesa o edificio di culto,1
+070071,San Polo Matese,"Museo, Galleria e/o raccolta",1
+070075,Sepino,Area Archeologica,1
+070075,Sepino,"Museo, Galleria e/o raccolta",1
+070081,Trivento,Chiesa o edificio di culto,1
+071001,Accadia,"Museo, Galleria e/o raccolta",1
+071002,Alberona,"Museo, Galleria e/o raccolta",2
+071004,Apricena,"Museo, Galleria e/o raccolta",1
+071005,Ascoli Satriano,Parco Archeologico,1
+071006,Biccari,"Museo, Galleria e/o raccolta",2
+071007,Bovino,"Museo, Galleria e/o raccolta",2
+071011,Carlantino,"Museo, Galleria e/o raccolta",1
+071018,Celenza Valfortore,"Museo, Galleria e/o raccolta",1
+071020,Cerignola,"Museo, Galleria e/o raccolta",2
+071022,Deliceto,"Museo, Galleria e/o raccolta",1
+071024,Foggia,Archivio di Stato,1
+071024,Foggia,Area Archeologica,1
+071024,Foggia,"Museo, Galleria e/o raccolta",6
+071024,Foggia,Parco Archeologico,2
+071027,Lesina,"Museo, Galleria e/o raccolta",2
+071028,Lucera,Area Archeologica,1
+071028,Lucera,"Museo, Galleria e/o raccolta",2
+071029,Manfredonia,Architettura Fortificata,1
+071029,Manfredonia,"Museo, Galleria e/o raccolta",1
+071029,Manfredonia,Parco Archeologico,1
+071031,Mattinata,"Museo, Galleria e/o raccolta",2
+071033,Monte Sant'Angelo,Chiesa o edificio di culto,2
+071033,Monte Sant'Angelo,"Museo, Galleria e/o raccolta",5
+071035,Orsara di Puglia,"Museo, Galleria e/o raccolta",1
+071038,Peschici,"Museo, Galleria e/o raccolta",1
+071042,Rocchetta Sant'Antonio,Architettura Fortificata,1
+071046,San Giovanni Rotondo,"Museo, Galleria e/o raccolta",2
+071049,San Nicandro Garganico,"Museo, Galleria e/o raccolta",1
+071050,San Paolo di Civitate,"Museo, Galleria e/o raccolta",1
+071051,San Severo,"Museo, Galleria e/o raccolta",3
+071056,Torremaggiore,"Museo, Galleria e/o raccolta",1
+071058,Troia,Chiesa o edificio di culto,2
+071058,Troia,"Museo, Galleria e/o raccolta",1
+071059,Vico del Gargano,"Museo, Galleria e/o raccolta",2
+071060,Vieste,"Museo, Galleria e/o raccolta",1
+072001,Acquaviva delle Fonti,Altro,1
+072001,Acquaviva delle Fonti,Archivio di Stato,1
+072003,Alberobello,"Museo, Galleria e/o raccolta",5
+072003,Alberobello,Villa o Palazzo di interesse storico o artistico,1
+072004,Altamura,Altro,2
+072004,Altamura,"Museo, Galleria e/o raccolta",4
+072006,Bari,Altro,2
+072006,Bari,Architettura Fortificata,2
+072006,Bari,Archivio di Stato,1
+072006,Bari,Biblioteca Statale,1
+072006,Bari,Chiesa o edificio di culto,1
+072006,Bari,I tesori della Cultura,4
+072006,Bari,Monumento,1
+072006,Bari,"Museo, Galleria e/o raccolta",12
+072006,Bari,Villa o Palazzo di interesse storico o artistico,2
+072008,Binetto,Area Archeologica,1
+072011,Bitonto,"Museo, Galleria e/o raccolta",4
+072017,Castellana Grotte,Altro,1
+072017,Castellana Grotte,Monumento,1
+072017,Castellana Grotte,"Museo, Galleria e/o raccolta",2
+072019,Conversano,"Museo, Galleria e/o raccolta",3
+072020,Corato,"Museo, Galleria e/o raccolta",1
+072021,Gioia del Colle,Area Archeologica,1
+072021,Gioia del Colle,"Museo, Galleria e/o raccolta",1
+072022,Giovinazzo,Area Archeologica,1
+072023,Gravina in Puglia,"Museo, Galleria e/o raccolta",3
+072027,Modugno,Architettura Fortificata,1
+072029,Molfetta,"Museo, Galleria e/o raccolta",4
+072030,Monopoli,"Museo, Galleria e/o raccolta",3
+072032,Noicattaro,"Museo, Galleria e/o raccolta",1
+072035,Polignano a Mare,"Museo, Galleria e/o raccolta",1
+072036,Putignano,"Museo, Galleria e/o raccolta",1
+072037,Rutigliano,"Museo, Galleria e/o raccolta",3
+072038,Ruvo di Puglia,"Museo, Galleria e/o raccolta",3
+072043,Terlizzi,Biblioteca,1
+072043,Terlizzi,"Museo, Galleria e/o raccolta",2
+072046,Triggiano,"Museo, Galleria e/o raccolta",1
+073003,Castellaneta,"Museo, Galleria e/o raccolta",1
+073004,Crispiano,"Museo, Galleria e/o raccolta",1
+073007,Ginosa,"Museo, Galleria e/o raccolta",1
+073008,Grottaglie,"Museo, Galleria e/o raccolta",2
+073009,Laterza,Altro,1
+073009,Laterza,"Museo, Galleria e/o raccolta",2
+073011,Lizzano,"Museo, Galleria e/o raccolta",1
+073012,Manduria,Chiesa o edificio di culto,1
+073012,Manduria,"Museo, Galleria e/o raccolta",2
+073013,Martina Franca,"Museo, Galleria e/o raccolta",2
+073015,Massafra,"Museo, Galleria e/o raccolta",1
+073022,Pulsano,"Museo, Galleria e/o raccolta",1
+073027,Taranto,Archivio di Stato,1
+073027,Taranto,Area Archeologica,1
+073027,Taranto,Monumento,1
+073027,Taranto,"Museo, Galleria e/o raccolta",4
+074001,Brindisi,Archivio di Stato,1
+074001,Brindisi,Area Archeologica,1
+074001,Brindisi,Chiesa o edificio di culto,1
+074001,Brindisi,Monumento,1
+074001,Brindisi,Monumento Funerario,1
+074001,Brindisi,"Museo, Galleria e/o raccolta",3
+074003,Ceglie Messapica,"Museo, Galleria e/o raccolta",1
+074007,Fasano,"Museo, Galleria e/o raccolta",1
+074009,Latiano,"Museo, Galleria e/o raccolta",5
+074010,Mesagne,"Museo, Galleria e/o raccolta",1
+074011,Oria,"Museo, Galleria e/o raccolta",3
+074012,Ostuni,Monumento,1
+074012,Ostuni,"Museo, Galleria e/o raccolta",2
+074014,San Michele Salentino,"Museo, Galleria e/o raccolta",1
+074017,San Vito dei Normanni,"Museo, Galleria e/o raccolta",1
+074020,Villa Castelli,"Museo, Galleria e/o raccolta",1
+075002,Alessano,"Museo, Galleria e/o raccolta",1
+075003,Alezio,"Museo, Galleria e/o raccolta",1
+075010,Calimera,"Museo, Galleria e/o raccolta",1
+075011,Campi Salentina,"Museo, Galleria e/o raccolta",1
+075015,Carpignano Salentino,Altro,1
+075015,Carpignano Salentino,Area Archeologica,1
+075015,Carpignano Salentino,Biblioteca,1
+075020,Cavallino,"Museo, Galleria e/o raccolta",1
+075022,Copertino,Architettura Fortificata,1
+075026,Cutrofiano,"Museo, Galleria e/o raccolta",2
+075029,Galatina,"Museo, Galleria e/o raccolta",1
+075031,Gallipoli,Altro,1
+075031,Gallipoli,"Museo, Galleria e/o raccolta",2
+075033,Giurdignano,Altro,1
+075035,Lecce,Architettura Fortificata,1
+075035,Lecce,Chiesa o edificio di culto,1
+075035,Lecce,Monumento,1
+075035,Lecce,"Museo, Galleria e/o raccolta",12
+075035,Lecce,Parco Archeologico,1
+075039,Maglie,"Museo, Galleria e/o raccolta",2
+075051,Muro Leccese,"Museo, Galleria e/o raccolta",1
+075057,Otranto,Monumento,1
+075059,Parabita,"Museo, Galleria e/o raccolta",2
+075061,Poggiardo,"Museo, Galleria e/o raccolta",2
+075068,San Cesario di Lecce,"Museo, Galleria e/o raccolta",1
+075077,Specchia,"Museo, Galleria e/o raccolta",1
+075084,Taurisano,"Museo, Galleria e/o raccolta",1
+075089,Tuglie,"Museo, Galleria e/o raccolta",2
+075090,Ugento,"Museo, Galleria e/o raccolta",3
+075095,San Cassiano,Architettura Civile,1
+075097,Porto Cesareo,"Museo, Galleria e/o raccolta",1
+075098,Presicce-Acquarica,"Museo, Galleria e/o raccolta",1
+076002,Acerenza,Architettura Civile,1
+076002,Acerenza,"Museo, Galleria e/o raccolta",3
+076003,Albano di Lucania,"Museo, Galleria e/o raccolta",1
+076006,Atella,Altro,1
+076006,Atella,Architettura Fortificata,1
+076007,Avigliano,Monumento,1
+076010,Baragiano,"Museo, Galleria e/o raccolta",1
+076011,Barile,Chiesa o edificio di culto,1
+076020,San Paolo Albanese,"Museo, Galleria e/o raccolta",1
+076027,Cersosimo,"Museo, Galleria e/o raccolta",2
+076036,Genzano di Lucania,"Museo, Galleria e/o raccolta",1
+076037,Grumento Nova,"Museo, Galleria e/o raccolta",1
+076040,Latronico,"Museo, Galleria e/o raccolta",2
+076041,Laurenzana,"Museo, Galleria e/o raccolta",1
+076043,Lavello,"Museo, Galleria e/o raccolta",2
+076044,Maratea,"Museo, Galleria e/o raccolta",1
+076046,Marsicovetere,Parco Archeologico,1
+076048,Melfi,I tesori della Cultura,1
+076048,Melfi,"Museo, Galleria e/o raccolta",4
+076052,Montemurro,"Museo, Galleria e/o raccolta",1
+076053,Muro Lucano,"Museo, Galleria e/o raccolta",2
+076057,Palazzo San Gervasio,Area Archeologica,1
+076057,Palazzo San Gervasio,"Museo, Galleria e/o raccolta",1
+076058,Pescopagano,"Museo, Galleria e/o raccolta",1
+076063,Potenza,Archivio di Stato,1
+076063,Potenza,Biblioteca Statale,1
+076063,Potenza,Monumento,1
+076063,Potenza,"Museo, Galleria e/o raccolta",4
+076066,Rionero in Vulture,"Museo, Galleria e/o raccolta",1
+076078,San Severino Lucano,"Museo, Galleria e/o raccolta",2
+076083,Satriano di Lucania,"Museo, Galleria e/o raccolta",2
+076085,Senise,"Museo, Galleria e/o raccolta",1
+076088,Terranova di Pollino,"Museo, Galleria e/o raccolta",1
+076094,Vaglio Basilicata,Area Archeologica,1
+076094,Vaglio Basilicata,"Museo, Galleria e/o raccolta",2
+076095,Venosa,Monumento Funerario,1
+076095,Venosa,"Museo, Galleria e/o raccolta",3
+076095,Venosa,Parco Archeologico,3
+077001,Accettura,"Museo, Galleria e/o raccolta",1
+077002,Aliano,Archivio,1
+077002,Aliano,"Museo, Galleria e/o raccolta",3
+077003,Bernalda,Area Archeologica,1
+077003,Bernalda,"Museo, Galleria e/o raccolta",2
+077003,Bernalda,Parco Archeologico,1
+077013,Irsina,"Museo, Galleria e/o raccolta",1
+077014,Matera,Altro,2
+077014,Matera,Archivio di Stato,1
+077014,Matera,I tesori della Cultura,1
+077014,Matera,"Museo, Galleria e/o raccolta",9
+077014,Matera,Villa o Palazzo di interesse storico o artistico,1
+077016,Montalbano Jonico,"Museo, Galleria e/o raccolta",1
+077017,Montescaglioso,"Museo, Galleria e/o raccolta",1
+077020,Pisticci,Parco Archeologico,1
+077021,Policoro,I tesori della Cultura,1
+077021,Policoro,"Museo, Galleria e/o raccolta",1
+077021,Policoro,Parco Archeologico,1
+077027,Stigliano,"Museo, Galleria e/o raccolta",1
+077028,Tricarico,Chiesa o edificio di culto,1
+077028,Tricarico,"Museo, Galleria e/o raccolta",1
+077030,Valsinni,"Museo, Galleria e/o raccolta",1
+078003,Acri,Altro,1
+078003,Acri,"Museo, Galleria e/o raccolta",2
+078007,Alessandria del Carretto,"Museo, Galleria e/o raccolta",1
+078009,Altomonte,"Museo, Galleria e/o raccolta",2
+078010,Amantea,"Museo, Galleria e/o raccolta",1
+078011,Amendolara,"Museo, Galleria e/o raccolta",1
+078017,Bisignano,"Museo, Galleria e/o raccolta",3
+078018,Bocchigliero,"Museo, Galleria e/o raccolta",1
+078026,Carolei,Monumento,1
+078029,Cassano all'Ionio,Area Archeologica,1
+078029,Cassano all'Ionio,I tesori della Cultura,1
+078029,Cassano all'Ionio,"Museo, Galleria e/o raccolta",1
+078033,Castrovillari,Archivio di Stato,1
+078033,Castrovillari,"Museo, Galleria e/o raccolta",3
+078034,Celico,"Museo, Galleria e/o raccolta",1
+078036,Cerchiara di Calabria,Area Archeologica,1
+078036,Cerchiara di Calabria,"Museo, Galleria e/o raccolta",2
+078040,Cetraro,"Museo, Galleria e/o raccolta",1
+078041,Civita,"Museo, Galleria e/o raccolta",2
+078043,Colosimi,"Museo, Galleria e/o raccolta",2
+078045,Cosenza,Archivio di Stato,1
+078045,Cosenza,Biblioteca Statale,1
+078045,Cosenza,Monumento,1
+078045,Cosenza,"Museo, Galleria e/o raccolta",7
+078048,Diamante,"Museo, Galleria e/o raccolta",1
+078051,Fagnano Castello,"Museo, Galleria e/o raccolta",1
+078057,Frascineto,Altro,1
+078057,Frascineto,"Museo, Galleria e/o raccolta",3
+078059,Grimaldi,"Museo, Galleria e/o raccolta",1
+078060,Grisolia,"Museo, Galleria e/o raccolta",1
+078061,Guardia Piemontese,"Museo, Galleria e/o raccolta",1
+078063,Laino Borgo,Chiesa o edificio di culto,1
+078063,Laino Borgo,"Museo, Galleria e/o raccolta",1
+078068,Longobucco,"Museo, Galleria e/o raccolta",2
+078069,Lungro,Altro,1
+078069,Lungro,Monumento,1
+078069,Lungro,"Museo, Galleria e/o raccolta",2
+078071,Maierà,"Museo, Galleria e/o raccolta",1
+078079,Mendicino,"Museo, Galleria e/o raccolta",1
+078080,Mongrassano,"Museo, Galleria e/o raccolta",1
+078081,Montalto Uffugo,"Museo, Galleria e/o raccolta",1
+078083,Morano Calabro,Altro,1
+078083,Morano Calabro,"Museo, Galleria e/o raccolta",1
+078085,Mottafollone,"Museo, Galleria e/o raccolta",1
+078086,Nocara,"Museo, Galleria e/o raccolta",2
+078089,Paludi,Parco Archeologico,1
+078090,Panettieri,"Museo, Galleria e/o raccolta",1
+078091,Paola,Monumento,1
+078092,Papasidero,Area Archeologica,1
+078092,Papasidero,"Museo, Galleria e/o raccolta",1
+078096,Pedivigliano,"Museo, Galleria e/o raccolta",1
+078101,Praia a Mare,"Museo, Galleria e/o raccolta",1
+078102,Rende,"Museo, Galleria e/o raccolta",6
+078107,Roseto Capo Spulico,"Museo, Galleria e/o raccolta",1
+078114,San Demetrio Corone,"Museo, Galleria e/o raccolta",1
+078119,San Giovanni in Fiore,"Museo, Galleria e/o raccolta",1
+078120,San Lorenzo Bellizzi,Chiesa o edificio di culto,1
+078123,San Marco Argentano,"Museo, Galleria e/o raccolta",3
+078132,Santa Maria del Cedro,Parco Archeologico,1
+078133,Santa Sofia d'Epiro,"Museo, Galleria e/o raccolta",1
+078136,Saracena,"Museo, Galleria e/o raccolta",2
+078138,Scalea,"Museo, Galleria e/o raccolta",1
+078143,Spezzano della Sila,Monumento,1
+078143,Spezzano della Sila,"Museo, Galleria e/o raccolta",1
+078145,Tarsia,"Museo, Galleria e/o raccolta",1
+078148,Torano Castello,Monumento,1
+078149,Tortora,"Museo, Galleria e/o raccolta",1
+078150,Trebisacce,"Museo, Galleria e/o raccolta",1
+078150,Trebisacce,Parco Archeologico,1
+078150,Trebisacce,Parco o Giardino di interesse storico o artistico,1
+078152,Vaccarizzo Albanese,"Museo, Galleria e/o raccolta",1
+078153,Verbicaro,Altro,1
+078155,Zumpano,"Museo, Galleria e/o raccolta",1
+078156,Casali del Manco,"Museo, Galleria e/o raccolta",1
+078157,Corigliano-Rossano,Architettura Fortificata,1
+078157,Corigliano-Rossano,Monumento,2
+078157,Corigliano-Rossano,"Museo, Galleria e/o raccolta",6
+079004,Amato,"Museo, Galleria e/o raccolta",1
+079005,Andali,"Museo, Galleria e/o raccolta",1
+079011,Borgia,Area Archeologica,1
+079017,Caraffa di Catanzaro,"Museo, Galleria e/o raccolta",1
+079023,Catanzaro,Archivio di Stato,1
+079023,Catanzaro,Monumento,1
+079023,Catanzaro,"Museo, Galleria e/o raccolta",11
+079036,Cropani,"Museo, Galleria e/o raccolta",2
+079047,Falerna,"Museo, Galleria e/o raccolta",1
+079052,Fossato Serralta,"Museo, Galleria e/o raccolta",1
+079059,Girifalco,Area Archeologica,1
+079061,Guardavalle,"Museo, Galleria e/o raccolta",1
+079063,Isca sullo Ionio,"Museo, Galleria e/o raccolta",1
+079068,Magisano,"Museo, Galleria e/o raccolta",1
+079080,Montauro,"Museo, Galleria e/o raccolta",1
+079114,San Pietro a Maida,"Museo, Galleria e/o raccolta",1
+079118,Sant'Andrea Apostolo dello Ionio,"Museo, Galleria e/o raccolta",1
+079130,Sersale,"Museo, Galleria e/o raccolta",1
+079133,Simeri Crichi,"Museo, Galleria e/o raccolta",1
+079137,Soverato,"Museo, Galleria e/o raccolta",1
+079142,Squillace,"Museo, Galleria e/o raccolta",1
+079143,Stalettì,"Museo, Galleria e/o raccolta",1
+079146,Taverna,"Museo, Galleria e/o raccolta",1
+079147,Tiriolo,"Museo, Galleria e/o raccolta",1
+079157,Zagarise,"Museo, Galleria e/o raccolta",1
+079160,Lamezia Terme,Archivio di Stato,1
+079160,Lamezia Terme,"Museo, Galleria e/o raccolta",5
+080007,Bagnara Calabra,"Museo, Galleria e/o raccolta",2
+080010,Bivongi,Monumento di Archeologia Industriale,4
+080010,Bivongi,"Museo, Galleria e/o raccolta",1
+080011,Bova,"Museo, Galleria e/o raccolta",1
+080013,Bova Marina,"Museo, Galleria e/o raccolta",1
+080013,Bova Marina,Parco Archeologico,1
+080016,Calanna,Area Archeologica,1
+080018,Campo Calabro,"Museo, Galleria e/o raccolta",1
+080028,Cittanova,Altro,1
+080030,Cosoleto,"Museo, Galleria e/o raccolta",1
+080036,Gerace,Area Archeologica,1
+080036,Gerace,Chiesa o edificio di culto,1
+080036,Gerace,Monumento,1
+080036,Gerace,"Museo, Galleria e/o raccolta",1
+080038,Gioia Tauro,Altro,1
+080038,Gioia Tauro,"Museo, Galleria e/o raccolta",1
+080039,Gioiosa Ionica,Area Archeologica,1
+080039,Gioiosa Ionica,"Museo, Galleria e/o raccolta",2
+080043,Locri,Archivio di Stato,1
+080043,Locri,Area Archeologica,1
+080043,Locri,"Museo, Galleria e/o raccolta",3
+080044,Mammola,Parco o Giardino di interesse storico o artistico,1
+080052,Monasterace,Area Archeologica,1
+080052,Monasterace,I tesori della Cultura,1
+080054,Motta San Giovanni,Monumento,1
+080055,Oppido Mamertina,"Museo, Galleria e/o raccolta",2
+080056,Palizzi,Monumento,1
+080057,Palmi,Archivio di Stato,1
+080057,Palmi,Monumento,1
+080057,Palmi,"Museo, Galleria e/o raccolta",5
+080057,Palmi,Parco Archeologico,1
+080061,Polistena,"Museo, Galleria e/o raccolta",1
+080063,Reggio di Calabria,Altro,2
+080063,Reggio di Calabria,Archivio di Stato,1
+080063,Reggio di Calabria,I tesori della Cultura,1
+080063,Reggio di Calabria,Monumento,2
+080063,Reggio di Calabria,"Museo, Galleria e/o raccolta",13
+080065,Rizziconi,Monumento,1
+080069,Rosarno,"Museo, Galleria e/o raccolta",1
+080084,Scido,Area Archeologica,1
+080084,Scido,"Museo, Galleria e/o raccolta",1
+080092,Stilo,Monumento,2
+080096,Villa San Giovanni,Altro,1
+081002,Buseto Palizzolo,"Museo, Galleria e/o raccolta",1
+081003,Calatafimi-Segesta,Parco Archeologico,1
+081004,Campobello di Mazara,Area Archeologica,1
+081004,Campobello di Mazara,"Museo, Galleria e/o raccolta",2
+081006,Castelvetrano,Parco Archeologico,1
+081008,Erice,Architettura Fortificata,1
+081008,Erice,Chiesa o edificio di culto,4
+081008,Erice,"Museo, Galleria e/o raccolta",2
+081010,Gibellina,"Museo, Galleria e/o raccolta",1
+081011,Marsala,Altro,2
+081011,Marsala,"Museo, Galleria e/o raccolta",5
+081012,Mazara del Vallo,"Museo, Galleria e/o raccolta",3
+081013,Paceco,Architettura Civile,1
+081013,Paceco,"Museo, Galleria e/o raccolta",1
+081015,Partanna,"Museo, Galleria e/o raccolta",2
+081018,Salemi,"Museo, Galleria e/o raccolta",2
+081019,Santa Ninfa,"Museo, Galleria e/o raccolta",1
+081020,San Vito Lo Capo,"Museo, Galleria e/o raccolta",1
+081021,Trapani,Archivio di Stato,1
+081021,Trapani,"Museo, Galleria e/o raccolta",1
+082002,Alimena,"Museo, Galleria e/o raccolta",1
+082006,Bagheria,"Museo, Galleria e/o raccolta",1
+082007,Balestrate,"Museo, Galleria e/o raccolta",1
+082010,Bisacquino,Altro,1
+082010,Bisacquino,"Museo, Galleria e/o raccolta",1
+082011,Bolognetta,"Museo, Galleria e/o raccolta",1
+082020,Capaci,"Museo, Galleria e/o raccolta",1
+082022,Castelbuono,"Museo, Galleria e/o raccolta",1
+082023,Casteldaccia,Chiesa o edificio di culto,1
+082027,Cefalù,"Museo, Galleria e/o raccolta",1
+082031,Cinisi,"Museo, Galleria e/o raccolta",1
+082033,Contessa Entellina,"Museo, Galleria e/o raccolta",1
+082034,Corleone,"Museo, Galleria e/o raccolta",1
+082034,Corleone,Villa o Palazzo di interesse storico o artistico,1
+082037,Geraci Siculo,Altro,1
+082045,Lercara Friddi,Parco Archeologico,1
+082046,Marineo,"Museo, Galleria e/o raccolta",1
+082049,Monreale,Chiesa o edificio di culto,1
+082049,Monreale,"Museo, Galleria e/o raccolta",2
+082053,Palermo,Altro,1
+082053,Palermo,Architettura Civile,1
+082053,Palermo,Archivio di Stato,3
+082053,Palermo,Area Archeologica,1
+082053,Palermo,Chiesa o edificio di culto,4
+082053,Palermo,Monumento,3
+082053,Palermo,"Museo, Galleria e/o raccolta",16
+082053,Palermo,Parco Archeologico,1
+082053,Palermo,Villa o Palazzo di interesse storico o artistico,10
+082054,Partinico,Monumento,1
+082055,Petralia Soprana,"Museo, Galleria e/o raccolta",1
+082056,Petralia Sottana,"Museo, Galleria e/o raccolta",1
+082058,Polizzi Generosa,"Museo, Galleria e/o raccolta",1
+082063,San Cipirello,Area Archeologica,1
+082063,San Cipirello,"Museo, Galleria e/o raccolta",1
+082065,San Mauro Castelverde,"Museo, Galleria e/o raccolta",1
+082067,Santa Flavia,Area Archeologica,1
+082070,Termini Imerese,"Museo, Galleria e/o raccolta",1
+083001,Alcara li Fusi,"Museo, Galleria e/o raccolta",1
+083005,Barcellona Pozzo di Gotto,Architettura Fortificata,1
+083005,Barcellona Pozzo di Gotto,"Museo, Galleria e/o raccolta",2
+083009,Capo d'Orlando,Area Archeologica,1
+083009,Capo d'Orlando,"Museo, Galleria e/o raccolta",1
+083016,Castroreale,Chiesa o edificio di culto,1
+083016,Castroreale,"Museo, Galleria e/o raccolta",1
+083032,Giardini-Naxos,"Museo, Galleria e/o raccolta",1
+083041,Lipari,"Museo, Galleria e/o raccolta",1
+083043,Malfa,"Museo, Galleria e/o raccolta",2
+083048,Messina,Architettura Civile,1
+083048,Messina,Chiesa o edificio di culto,1
+083048,Messina,"Museo, Galleria e/o raccolta",6
+083049,Milazzo,"Museo, Galleria e/o raccolta",4
+083051,Mirto,Altro,1
+083060,Naso,"Museo, Galleria e/o raccolta",1
+083062,Novara di Sicilia,"Museo, Galleria e/o raccolta",1
+083066,Patti,Area Archeologica,1
+083066,Patti,"Museo, Galleria e/o raccolta",2
+083072,Roccalumera,Parco o Giardino di interesse storico o artistico,1
+083073,Roccavaldina,"Museo, Galleria e/o raccolta",1
+083079,San Marco d'Alunzio,"Museo, Galleria e/o raccolta",1
+083091,Santo Stefano di Camastra,"Museo, Galleria e/o raccolta",1
+083093,Savoca,"Museo, Galleria e/o raccolta",1
+083094,Scaletta Zanclea,Architettura Fortificata,1
+083096,Spadafora,Architettura Fortificata,1
+083097,Taormina,Monumento,1
+083097,Taormina,Parco o Giardino di interesse storico o artistico,1
+083101,Tusa,"Museo, Galleria e/o raccolta",2
+084001,Agrigento,Archivio di Stato,1
+084001,Agrigento,I tesori della Cultura,1
+084001,Agrigento,"Museo, Galleria e/o raccolta",6
+084001,Agrigento,Parco Archeologico,1
+084001,Agrigento,Villa o Palazzo di interesse storico o artistico,1
+084014,Cattolica Eraclea,"Museo, Galleria e/o raccolta",1
+084021,Licata,Area Archeologica,1
+084021,Licata,"Museo, Galleria e/o raccolta",1
+084025,Montevago,"Museo, Galleria e/o raccolta",2
+084031,Ravanusa,Area Archeologica,1
+084031,Ravanusa,"Museo, Galleria e/o raccolta",1
+084033,Ribera,"Museo, Galleria e/o raccolta",2
+084034,Sambuca di Sicilia,"Museo, Galleria e/o raccolta",3
+084039,Sant'Angelo Muxaro,Area Archeologica,1
+084040,Santo Stefano Quisquina,Chiesa o edificio di culto,1
+084041,Sciacca,Archivio di Stato,1
+084041,Sciacca,Biblioteca,1
+084041,Sciacca,Comune,1
+084041,Sciacca,"Museo, Galleria e/o raccolta",1
+085004,Caltanissetta,Altro,1
+085004,Caltanissetta,Archivio di Stato,1
+085004,Caltanissetta,Area Archeologica,1
+085004,Caltanissetta,"Museo, Galleria e/o raccolta",3
+085007,Gela,"Museo, Galleria e/o raccolta",1
+085008,Marianopoli,"Museo, Galleria e/o raccolta",1
+085013,Niscemi,Architettura Civile,1
+085013,Niscemi,"Museo, Galleria e/o raccolta",1
+085015,Riesi,"Museo, Galleria e/o raccolta",1
+085019,Sommatino,"Museo, Galleria e/o raccolta",1
+086002,Aidone,Area Archeologica,1
+086002,Aidone,"Museo, Galleria e/o raccolta",1
+086007,Centuripe,"Museo, Galleria e/o raccolta",1
+086009,Enna,Archivio di Stato,1
+086009,Enna,"Museo, Galleria e/o raccolta",3
+086014,Piazza Armerina,Altro,1
+086014,Piazza Armerina,Area Archeologica,2
+086014,Piazza Armerina,"Museo, Galleria e/o raccolta",2
+086014,Piazza Armerina,Parco o Giardino di interesse storico o artistico,1
+086017,Sperlinga,Altro,1
+086020,Villarosa,Altro,1
+087002,Aci Castello,Area Archeologica,1
+087002,Aci Castello,"Museo, Galleria e/o raccolta",1
+087004,Acireale,Chiesa o edificio di culto,1
+087004,Acireale,"Museo, Galleria e/o raccolta",2
+087006,Adrano,"Museo, Galleria e/o raccolta",1
+087009,Bronte,Altro,1
+087009,Bronte,Architettura Fortificata,1
+087011,Caltagirone,Archivio di Stato,1
+087011,Caltagirone,"Museo, Galleria e/o raccolta",11
+087015,Catania,Archivio di Stato,1
+087015,Catania,Area Archeologica,1
+087015,Catania,Biblioteca,1
+087015,Catania,Chiesa o edificio di culto,1
+087015,Catania,I tesori della Cultura,1
+087015,Catania,"Museo, Galleria e/o raccolta",11
+087015,Catania,Parco o Giardino di interesse storico o artistico,1
+087015,Catania,Villa o Palazzo di interesse storico o artistico,1
+087017,Giarre,"Museo, Galleria e/o raccolta",2
+087018,Grammichele,Area Archeologica,1
+087018,Grammichele,Parco Archeologico,1
+087020,Licodia Eubea,"Museo, Galleria e/o raccolta",1
+087021,Linguaglossa,"Museo, Galleria e/o raccolta",1
+087025,Militello in Val di Catania,"Museo, Galleria e/o raccolta",3
+087027,Mineo,"Museo, Galleria e/o raccolta",2
+087029,Misterbianco,"Museo, Galleria e/o raccolta",2
+087031,Nicolosi,Monumento,1
+087036,Raddusa,"Museo, Galleria e/o raccolta",1
+087037,Ramacca,"Museo, Galleria e/o raccolta",1
+087038,Randazzo,"Museo, Galleria e/o raccolta",2
+087039,Riposto,"Museo, Galleria e/o raccolta",1
+087046,Sant'Alfio,"Museo, Galleria e/o raccolta",1
+087048,Santa Venerina,"Museo, Galleria e/o raccolta",1
+087049,Scordia,"Museo, Galleria e/o raccolta",1
+087050,Trecastagni,Chiesa o edificio di culto,1
+087054,Vizzini,"Museo, Galleria e/o raccolta",1
+088002,Chiaramonte Gulfi,"Museo, Galleria e/o raccolta",8
+088003,Comiso,"Museo, Galleria e/o raccolta",1
+088006,Modica,Architettura Civile,1
+088006,Modica,Archivio di Stato,1
+088006,Modica,Chiesa o edificio di culto,1
+088006,Modica,"Museo, Galleria e/o raccolta",4
+088006,Modica,Parco Archeologico,1
+088008,Pozzallo,Architettura Fortificata,1
+088009,Ragusa,Archivio di Stato,1
+088009,Ragusa,"Museo, Galleria e/o raccolta",3
+088012,Vittoria,Architettura Fortificata,1
+088012,Vittoria,"Museo, Galleria e/o raccolta",2
+089004,Buscemi,Altro,1
+089004,Buscemi,"Museo, Galleria e/o raccolta",1
+089005,Canicattini Bagni,"Museo, Galleria e/o raccolta",1
+089006,Carlentini,Area Archeologica,1
+089009,Floridia,"Museo, Galleria e/o raccolta",2
+089011,Lentini,"Museo, Galleria e/o raccolta",1
+089012,Melilli,"Museo, Galleria e/o raccolta",1
+089013,Noto,Architettura Civile,1
+089013,Noto,Archivio di Stato,1
+089013,Noto,Area Archeologica,2
+089013,Noto,"Museo, Galleria e/o raccolta",1
+089017,Siracusa,Archivio di Stato,1
+089017,Siracusa,Area Archeologica,2
+089017,Siracusa,Monumento Funerario,4
+089017,Siracusa,"Museo, Galleria e/o raccolta",5
+089018,Solarino,Architettura Fortificata,1
+089018,Solarino,"Museo, Galleria e/o raccolta",2
+089019,Sortino,"Museo, Galleria e/o raccolta",2
+089021,Priolo Gargallo,Area Archeologica,1
+090058,Porto Torres,I tesori della Cultura,1
+090058,Porto Torres,"Museo, Galleria e/o raccolta",1
+090064,Sassari,I tesori della Cultura,2
+091044,Macomer,Area Archeologica,2
+092009,Cagliari,I tesori della Cultura,2
+092009,Cagliari,Monumento,1
+092050,Pula,Area Archeologica,1
+093001,Andreis,"Museo, Galleria e/o raccolta",2
+093009,Caneva,"Museo, Galleria e/o raccolta",2
+093012,Cavasso Nuovo,"Museo, Galleria e/o raccolta",1
+093014,Cimolais,"Museo, Galleria e/o raccolta",1
+093015,Claut,"Museo, Galleria e/o raccolta",1
+093016,Clauzetto,"Museo, Galleria e/o raccolta",1
+093019,Erto e Casso,"Museo, Galleria e/o raccolta",1
+093024,Frisanco,"Museo, Galleria e/o raccolta",1
+093025,Maniago,"Museo, Galleria e/o raccolta",2
+093027,Montereale Valcellina,Area Archeologica,2
+093027,Montereale Valcellina,Monumento di Archeologia Industriale,1
+093030,Pinzano al Tagliamento,Architettura Civile,1
+093031,Polcenigo,"Museo, Galleria e/o raccolta",1
+093033,Pordenone,Archivio di Stato,1
+093033,Pordenone,Area Archeologica,1
+093033,Pordenone,"Museo, Galleria e/o raccolta",4
+093037,Sacile,"Museo, Galleria e/o raccolta",1
+093038,San Giorgio della Richinvelda,"Museo, Galleria e/o raccolta",1
+093041,San Vito al Tagliamento,"Museo, Galleria e/o raccolta",1
+093042,Sequals,"Museo, Galleria e/o raccolta",2
+093043,Sesto al Reghena,Chiesa o edificio di culto,1
+093050,Vivaro,Architettura Civile,1
+093050,Vivaro,"Museo, Galleria e/o raccolta",2
+094002,Agnone,"Museo, Galleria e/o raccolta",2
+094019,Filignano,"Museo, Galleria e/o raccolta",1
+094022,Frosolone,"Museo, Galleria e/o raccolta",1
+094023,Isernia,Archivio di Stato,1
+094023,Isernia,"Museo, Galleria e/o raccolta",3
+094025,Macchia d'Isernia,Architettura Fortificata,1
+094030,Monteroduni,Villa o Palazzo di interesse storico o artistico,1
+094032,Pescolanciano,"Museo, Galleria e/o raccolta",1
+094035,Pietrabbondante,Area Archeologica,1
+094037,Poggio Sannita,Monumento,1
+094042,Rocchetta a Volturno,Area Archeologica,2
+094043,San Pietro Avellana,"Museo, Galleria e/o raccolta",2
+094046,Sant'Angelo del Pesco,"Museo, Galleria e/o raccolta",1
+094047,Sant'Elena Sannita,"Museo, Galleria e/o raccolta",1
+094048,Scapoli,"Museo, Galleria e/o raccolta",2
+094052,Venafro,Area Archeologica,1
+094052,Venafro,I tesori della Cultura,1
+094052,Venafro,"Museo, Galleria e/o raccolta",2
+095001,Abbasanta,Area Archeologica,1
+096004,Biella,Archivio di Stato,1
+096004,Biella,"Museo, Galleria e/o raccolta",6
+096005,Bioglio,"Museo, Galleria e/o raccolta",1
+096012,Candelo,"Museo, Galleria e/o raccolta",1
+096020,Cossato,"Museo, Galleria e/o raccolta",1
+096028,Graglia,"Museo, Galleria e/o raccolta",1
+096031,Massazza,Architettura Fortificata,1
+096032,Masserano,"Museo, Galleria e/o raccolta",1
+096038,Muzzano,"Museo, Galleria e/o raccolta",1
+096039,Netro,"Museo, Galleria e/o raccolta",1
+096041,Occhieppo Superiore,"Museo, Galleria e/o raccolta",1
+096050,Pray,"Museo, Galleria e/o raccolta",1
+096053,Ronco Biellese,"Museo, Galleria e/o raccolta",1
+096054,Roppolo,"Museo, Galleria e/o raccolta",1
+096055,Rosazza,"Museo, Galleria e/o raccolta",1
+096058,Salussola,"Museo, Galleria e/o raccolta",1
+096063,Sordevolo,"Museo, Galleria e/o raccolta",2
+096082,Zubiena,"Museo, Galleria e/o raccolta",1
+096088,Valdilana,Archivio,1
+096088,Valdilana,"Museo, Galleria e/o raccolta",1
+097001,Abbadia Lariana,"Museo, Galleria e/o raccolta",1
+097007,Barzio,"Museo, Galleria e/o raccolta",1
+097013,Calolziocorte,"Museo, Galleria e/o raccolta",1
+097036,Galbiate,"Museo, Galleria e/o raccolta",2
+097038,Garlate,"Museo, Galleria e/o raccolta",1
+097042,Lecco,"Museo, Galleria e/o raccolta",7
+097046,Mandello del Lario,"Museo, Galleria e/o raccolta",1
+097048,Merate,"Museo, Galleria e/o raccolta",1
+097069,Premana,Altro,1
+097069,Premana,"Museo, Galleria e/o raccolta",1
+097084,Varenna,"Museo, Galleria e/o raccolta",2
+098019,Codogno,"Museo, Galleria e/o raccolta",2
+098031,Lodi,"Museo, Galleria e/o raccolta",6
+098034,Mairago,Monumento,1
+098050,Sant'Angelo Lodigiano,Architettura Fortificata,1
+098050,Sant'Angelo Lodigiano,"Museo, Galleria e/o raccolta",3
+098051,Santo Stefano Lodigiano,Fondazione,1
+099001,Bellaria-Igea Marina,"Museo, Galleria e/o raccolta",1
+099002,Cattolica,"Museo, Galleria e/o raccolta",1
+099003,Coriano,"Museo, Galleria e/o raccolta",2
+099004,Gemmano,"Museo, Galleria e/o raccolta",1
+099006,Mondaino,"Museo, Galleria e/o raccolta",2
+099008,Montefiore Conca,Architettura Civile,1
+099009,Montegridolfo,"Museo, Galleria e/o raccolta",1
+099011,Morciano di Romagna,Architettura Civile,1
+099013,Riccione,"Museo, Galleria e/o raccolta",2
+099014,Rimini,Architettura Civile,1
+099014,Rimini,"Museo, Galleria e/o raccolta",7
+099015,Saludecio,"Museo, Galleria e/o raccolta",1
+099017,San Giovanni in Marignano,Architettura Civile,1
+099017,San Giovanni in Marignano,"Museo, Galleria e/o raccolta",1
+099018,Santarcangelo di Romagna,"Museo, Galleria e/o raccolta",4
+099020,Verucchio,"Museo, Galleria e/o raccolta",4
+099021,Casteldelci,"Museo, Galleria e/o raccolta",1
+099023,Novafeltria,"Museo, Galleria e/o raccolta",1
+099024,Pennabilli,"Museo, Galleria e/o raccolta",3
+099025,San Leo,Architettura Fortificata,1
+099025,San Leo,"Museo, Galleria e/o raccolta",1
+099026,Sant'Agata Feltria,Architettura Civile,1
+099026,Sant'Agata Feltria,"Museo, Galleria e/o raccolta",3
+099027,Talamello,"Museo, Galleria e/o raccolta",1
+099028,Poggio Torriana,"Museo, Galleria e/o raccolta",1
+099029,Montescudo-Monte Colombo,Architettura Civile,1
+099029,Montescudo-Monte Colombo,"Museo, Galleria e/o raccolta",2
+100002,Carmignano,Area Archeologica,1
+100002,Carmignano,"Museo, Galleria e/o raccolta",2
+100002,Carmignano,Parco o Giardino di interesse storico o artistico,1
+100004,Poggio a Caiano,I tesori della Cultura,1
+100004,Poggio a Caiano,"Museo, Galleria e/o raccolta",1
+100004,Poggio a Caiano,Villa o Palazzo di interesse storico o artistico,1
+100005,Prato,Architettura Fortificata,1
+100005,Prato,Archivio di Stato,1
+100005,Prato,"Museo, Galleria e/o raccolta",12
+100006,Vaiano,"Museo, Galleria e/o raccolta",1
+100007,Vernio,"Museo, Galleria e/o raccolta",1
+101002,Caccuri,"Museo, Galleria e/o raccolta",1
+101005,Castelsilano,"Museo, Galleria e/o raccolta",2
+101008,Cirò Marina,"Museo, Galleria e/o raccolta",1
+101010,Crotone,Architettura Fortificata,1
+101010,Crotone,Monumento,2
+101010,Crotone,"Museo, Galleria e/o raccolta",3
+101011,Crucoli,"Museo, Galleria e/o raccolta",1
+101013,Isola di Capo Rizzuto,Architettura Fortificata,1
+101013,Isola di Capo Rizzuto,Monumento,1
+101013,Isola di Capo Rizzuto,"Museo, Galleria e/o raccolta",1
+101021,San Nicola dell'Alto,"Museo, Galleria e/o raccolta",1
+101022,Santa Severina,Architettura Fortificata,1
+101022,Santa Severina,Area Archeologica,2
+101022,Santa Severina,"Museo, Galleria e/o raccolta",1
+102003,Briatico,"Museo, Galleria e/o raccolta",1
+102011,Filadelfia,"Museo, Galleria e/o raccolta",1
+102014,Francavilla Angitola,"Museo, Galleria e/o raccolta",1
+102021,Mileto,"Museo, Galleria e/o raccolta",1
+102023,Monterosso Calabro,"Museo, Galleria e/o raccolta",2
+102025,Nicotera,Area Archeologica,1
+102025,Nicotera,"Museo, Galleria e/o raccolta",3
+102027,Pizzo,"Museo, Galleria e/o raccolta",2
+102029,Polia,"Museo, Galleria e/o raccolta",1
+102037,Serra San Bruno,Altro,1
+102037,Serra San Bruno,"Museo, Galleria e/o raccolta",2
+102040,Soriano Calabro,"Museo, Galleria e/o raccolta",2
+102044,Tropea,Archivio,1
+102044,Tropea,"Museo, Galleria e/o raccolta",2
+102045,Vallelonga,"Museo, Galleria e/o raccolta",1
+102047,Vibo Valentia,Altro,1
+102047,Vibo Valentia,"Museo, Galleria e/o raccolta",2
+102050,Zungri,"Museo, Galleria e/o raccolta",1
+103001,Antrona Schieranco,"Museo, Galleria e/o raccolta",1
+103010,Belgirate,"Museo, Galleria e/o raccolta",1
+103016,Cannero Riviera,"Museo, Galleria e/o raccolta",1
+103026,Crodo,"Museo, Galleria e/o raccolta",4
+103028,Domodossola,"Museo, Galleria e/o raccolta",3
+103031,Formazza,"Museo, Galleria e/o raccolta",1
+103033,Ghiffa,"Museo, Galleria e/o raccolta",1
+103034,Gignese,"Museo, Galleria e/o raccolta",1
+103036,Gurro,"Museo, Galleria e/o raccolta",1
+103039,Macugnaga,"Museo, Galleria e/o raccolta",1
+103041,Malesco,"Museo, Galleria e/o raccolta",1
+103044,Mergozzo,Area Archeologica,1
+103044,Mergozzo,"Museo, Galleria e/o raccolta",1
+103050,Omegna,"Museo, Galleria e/o raccolta",2
+103051,Ornavasso,"Museo, Galleria e/o raccolta",3
+103056,Premia,"Museo, Galleria e/o raccolta",1
+103060,Re,"Museo, Galleria e/o raccolta",1
+103062,Santa Maria Maggiore,"Museo, Galleria e/o raccolta",2
+103064,Stresa,"Museo, Galleria e/o raccolta",3
+103066,Trarego Viggiona,"Museo, Galleria e/o raccolta",1
+103069,Valstrona,"Museo, Galleria e/o raccolta",2
+103072,Verbania,"Museo, Galleria e/o raccolta",4
+103075,Villadossola,"Museo, Galleria e/o raccolta",1
+103076,Villette,"Museo, Galleria e/o raccolta",1
+108002,Aicurzio,Villa o Palazzo di interesse storico o artistico,1
+108004,Arcore,"Museo, Galleria e/o raccolta",1
+108009,Biassono,"Museo, Galleria e/o raccolta",1
+108012,Brugherio,"Museo, Galleria e/o raccolta",1
+108017,Cavenago di Brianza,"Museo, Galleria e/o raccolta",1
+108023,Desio,"Museo, Galleria e/o raccolta",1
+108024,Giussano,"Museo, Galleria e/o raccolta",1
+108028,Lissone,"Museo, Galleria e/o raccolta",1
+108033,Monza,Monumento,1
+108033,Monza,"Museo, Galleria e/o raccolta",1
+108033,Monza,Villa o Palazzo di interesse storico o artistico,1
+108035,Nova Milanese,"Museo, Galleria e/o raccolta",1
+108038,Ronco Briantino,"Museo, Galleria e/o raccolta",1
+108052,Caponago,"Museo, Galleria e/o raccolta",1
+108054,Lentate sul Seveso,"Museo, Galleria e/o raccolta",1
+109005,Falerone,"Museo, Galleria e/o raccolta",1
+109006,Fermo,Architettura Civile,1
+109006,Fermo,Archivio di Stato,1
+109006,Fermo,Monumento,1
+109006,Fermo,"Museo, Galleria e/o raccolta",3
+109009,Lapedona,Chiesa o edificio di culto,1
+109009,Lapedona,"Museo, Galleria e/o raccolta",1
+109011,Massa Fermana,"Museo, Galleria e/o raccolta",3
+109013,Montappone,"Museo, Galleria e/o raccolta",1
+109014,Montefalcone Appennino,"Museo, Galleria e/o raccolta",1
+109015,Montefortino,"Museo, Galleria e/o raccolta",2
+109020,Montelparo,"Museo, Galleria e/o raccolta",1
+109021,Monte Rinaldo,"Museo, Galleria e/o raccolta",1
+109022,Monterubbiano,"Museo, Galleria e/o raccolta",2
+109026,Monte Vidon Corrado,"Museo, Galleria e/o raccolta",1
+109027,Montottone,"Museo, Galleria e/o raccolta",1
+109028,Moresco,"Museo, Galleria e/o raccolta",1
+109037,Sant'Elpidio a Mare,"Museo, Galleria e/o raccolta",3
+109039,Smerillo,"Museo, Galleria e/o raccolta",3
+110001,Andria,I tesori della Cultura,1
+110001,Andria,Monumento,1
+110001,Andria,"Museo, Galleria e/o raccolta",1
+110002,Barletta,Archivio di Stato,1
+110002,Barletta,Chiesa o edificio di culto,1
+110002,Barletta,"Museo, Galleria e/o raccolta",3
+110002,Barletta,Parco Archeologico,1
+110003,Bisceglie,Area Archeologica,1
+110003,Bisceglie,"Museo, Galleria e/o raccolta",3
+110004,Canosa di Puglia,Area Archeologica,2
+110004,Canosa di Puglia,Monumento,1
+110004,Canosa di Puglia,"Museo, Galleria e/o raccolta",4
+110005,Margherita di Savoia,"Museo, Galleria e/o raccolta",2
+110006,Minervino Murge,"Museo, Galleria e/o raccolta",1
+110007,San Ferdinando di Puglia,Altro,1
+110007,San Ferdinando di Puglia,"Museo, Galleria e/o raccolta",1
+110008,Spinazzola,"Museo, Galleria e/o raccolta",2
+110009,Trani,Architettura Fortificata,1
+110009,Trani,Archivio di Stato,1
+110009,Trani,"Museo, Galleria e/o raccolta",4
+110010,Trinitapoli,"Museo, Galleria e/o raccolta",1
+111039,Mandas,"Museo, Galleria e/o raccolta",1
+111071,Sant'Antioco,"Museo, Galleria e/o raccolta",1
+111105,Villasimius,Architettura Fortificata,1
+112001,Alghero,"Museo, Galleria e/o raccolta",3
+112003,Ardara,Chiesa o edificio di culto,1
+112004,Banari,"Museo, Galleria e/o raccolta",1
+112009,Bonorva,Area Archeologica,1
+112009,Bonorva,"Museo, Galleria e/o raccolta",1
+112014,Burgos,Architettura Fortificata,1
+112014,Burgos,"Museo, Galleria e/o raccolta",1
+112017,Cheremule,Area Archeologica,1
+112019,Codrongianos,Chiesa o edificio di culto,1
+112023,Florinas,Area Archeologica,1
+112028,Laerru,Chiesa o edificio di culto,1
+112036,Nulvi,"Museo, Galleria e/o raccolta",1
+112037,Olmedo,Chiesa o edificio di culto,1
+112039,Ossi,Area Archeologica,1
+112039,Ossi,Parco Archeologico,1
+112040,Ozieri,Architettura Civile,1
+112040,Ozieri,Area Archeologica,1
+112040,Ozieri,Chiesa o edificio di culto,1
+112041,Padria,"Museo, Galleria e/o raccolta",1
+112043,Perfugas,Chiesa o edificio di culto,1
+112043,Perfugas,"Museo, Galleria e/o raccolta",1
+112044,Ploaghe,"Museo, Galleria e/o raccolta",1
+112046,Pozzomaggiore,"Museo, Galleria e/o raccolta",2
+112050,Sassari,Archivio di Stato,1
+112050,Sassari,Area Archeologica,1
+112050,Sassari,Biblioteca Statale,1
+112050,Sassari,"Museo, Galleria e/o raccolta",6
+112050,Sassari,Villa o Palazzo di interesse storico o artistico,1
+112054,Siligo,"Museo, Galleria e/o raccolta",1
+112055,Sorso,"Museo, Galleria e/o raccolta",1
+112056,Stintino,"Museo, Galleria e/o raccolta",1
+112058,Thiesi,Chiesa o edificio di culto,1
+112058,Thiesi,"Museo, Galleria e/o raccolta",1
+112060,Torralba,Area Archeologica,1
+112061,Tula,"Museo, Galleria e/o raccolta",1
+112065,Viddalba,"Museo, Galleria e/o raccolta",1
+112066,Villanova Monteleone,Area Archeologica,1
+112066,Villanova Monteleone,Parco Archeologico,1
+113001,Aggius,"Museo, Galleria e/o raccolta",2
+113004,Arzachena,Architettura Fortificata,1
+113006,Berchidda,"Museo, Galleria e/o raccolta",1
+113007,Bortigiadas,"Museo, Galleria e/o raccolta",1
+113008,Buddusò,"Museo, Galleria e/o raccolta",1
+113010,Calangianus,"Museo, Galleria e/o raccolta",1
+113012,La Maddalena,Architettura Fortificata,1
+113012,La Maddalena,"Museo, Galleria e/o raccolta",3
+113014,Luogosanto,Villa o Palazzo di interesse storico o artistico,1
+113015,Luras,"Museo, Galleria e/o raccolta",2
+113017,Olbia,Architettura Fortificata,1
+113020,Palau,"Museo, Galleria e/o raccolta",1
+113021,San Teodoro,"Museo, Galleria e/o raccolta",1
+113025,Tempio Pausania,"Museo, Galleria e/o raccolta",1
+114001,Aritzo,Altro,1
+114001,Aritzo,"Museo, Galleria e/o raccolta",2
+114002,Atzara,"Museo, Galleria e/o raccolta",1
+114003,Austis,"Museo, Galleria e/o raccolta",1
+114004,Belvì,Altro,1
+114006,Bitti,Area Archeologica,1
+114006,Bitti,"Museo, Galleria e/o raccolta",2
+114011,Dorgali,Area Archeologica,1
+114011,Dorgali,"Museo, Galleria e/o raccolta",3
+114013,Fonni,Chiesa o edificio di culto,1
+114015,Galtellì,"Museo, Galleria e/o raccolta",1
+114017,Irgoli,"Museo, Galleria e/o raccolta",2
+114022,Lula,Area Archeologica,1
+114023,Macomer,Area Archeologica,1
+114023,Macomer,"Museo, Galleria e/o raccolta",1
+114024,Mamoiada,"Museo, Galleria e/o raccolta",2
+114025,Meana Sardo,Area Archeologica,1
+114027,Nuoro,Archivio di Stato,1
+114027,Nuoro,"Museo, Galleria e/o raccolta",5
+114028,Oliena,Area Archeologica,1
+114034,Orani,"Museo, Galleria e/o raccolta",2
+114036,Orosei,"Museo, Galleria e/o raccolta",1
+114039,Orune,Area Archeologica,1
+114043,Posada,Architettura Fortificata,1
+114051,Tiana,Area Archeologica,1
+115004,Ales,Chiesa o edificio di culto,1
+115004,Ales,"Museo, Galleria e/o raccolta",1
+115006,Arborea,"Museo, Galleria e/o raccolta",1
+115014,Bidonì,"Museo, Galleria e/o raccolta",1
+115017,Bosa,Chiesa o edificio di culto,2
+115017,Bosa,"Museo, Galleria e/o raccolta",3
+115018,Busachi,"Museo, Galleria e/o raccolta",1
+115019,Cabras,Area Archeologica,1
+115019,Cabras,"Museo, Galleria e/o raccolta",1
+115020,Cuglieri,Architettura Fortificata,1
+115023,Fordongianus,Architettura Civile,1
+115023,Fordongianus,Parco Archeologico,1
+115024,Ghilarza,"Museo, Galleria e/o raccolta",1
+115027,Gonnostramatza,"Museo, Galleria e/o raccolta",1
+115028,Laconi,"Museo, Galleria e/o raccolta",1
+115031,Masullas,"Museo, Galleria e/o raccolta",1
+115032,Milis,"Museo, Galleria e/o raccolta",1
+115037,Morgongiori,"Museo, Galleria e/o raccolta",1
+115039,Neoneli,"Museo, Galleria e/o raccolta",1
+115045,Oristano,Archivio di Stato,1
+115045,Oristano,"Museo, Galleria e/o raccolta",1
+115047,Pau,"Museo, Galleria e/o raccolta",1
+115053,Samugheo,"Museo, Galleria e/o raccolta",1
+115057,Santu Lussurgiu,"Museo, Galleria e/o raccolta",1
+115073,Suni,Area Archeologica,3
+115073,Suni,"Museo, Galleria e/o raccolta",1
+115073,Suni,Parco Archeologico,1
+116005,Elini,Area Archeologica,3
+116005,Elini,"Museo, Galleria e/o raccolta",1
+116010,Lanusei,Area Archeologica,1
+116010,Lanusei,"Museo, Galleria e/o raccolta",1
+116011,Loceri,"Museo, Galleria e/o raccolta",2
+116013,Osini,Area Archeologica,3
+116013,Osini,Parco Archeologico,1
+116013,Osini,Parco o Giardino di interesse storico o artistico,1
+116016,Tertenia,"Museo, Galleria e/o raccolta",1
+116017,Tortolì,"Museo, Galleria e/o raccolta",1
+116019,Ulassai,"Museo, Galleria e/o raccolta",1
+116023,Seui,"Museo, Galleria e/o raccolta",1
+117001,Arbus,"Museo, Galleria e/o raccolta",2
+117002,Barumini,Area Archeologica,2
+117002,Barumini,"Museo, Galleria e/o raccolta",1
+117003,Collinas,Chiesa o edificio di culto,1
+117007,Gonnosfanadiga,"Museo, Galleria e/o raccolta",1
+117008,Guspini,"Museo, Galleria e/o raccolta",1
+117010,Lunamatrona,"Museo, Galleria e/o raccolta",1
+117015,Sanluri,"Museo, Galleria e/o raccolta",1
+117016,Sardara,Area Archeologica,1
+117016,Sardara,Chiesa o edificio di culto,2
+117016,Sardara,"Museo, Galleria e/o raccolta",1
+117021,Siddi,"Museo, Galleria e/o raccolta",2
+117021,Siddi,Parco o Giardino di interesse storico o artistico,1
+117025,Villacidro,"Museo, Galleria e/o raccolta",1
+117027,Villanovaforru,Altro,1
+117027,Villanovaforru,"Museo, Galleria e/o raccolta",1
+117028,Villanovafranca,Parco Archeologico,1
+118001,Armungia,Architettura Civile,1
+118001,Armungia,"Museo, Galleria e/o raccolta",2
+118006,Cagliari,Altro,2
+118006,Cagliari,Architettura Fortificata,2
+118006,Cagliari,Archivio di Stato,1
+118006,Cagliari,Biblioteca Statale,1
+118006,Cagliari,Chiesa o edificio di culto,2
+118006,Cagliari,Monumento,2
+118006,Cagliari,"Museo, Galleria e/o raccolta",17
+118006,Cagliari,Villa o Palazzo di interesse storico o artistico,5
+118008,Castiadas,"Museo, Galleria e/o raccolta",1
+118011,Dolianova,"Museo, Galleria e/o raccolta",1
+118012,Domus de Maria,"Museo, Galleria e/o raccolta",1
+118017,Esterzili,Monumento,1
+118018,Genoni,Architettura Civile,1
+118018,Genoni,"Museo, Galleria e/o raccolta",2
+118021,Goni,Parco Archeologico,1
+118024,Isili,Area Archeologica,1
+118024,Isili,"Museo, Galleria e/o raccolta",1
+118025,Mandas,"Museo, Galleria e/o raccolta",1
+118028,Monserrato,"Museo, Galleria e/o raccolta",1
+118034,Orroli,"Museo, Galleria e/o raccolta",1
+118035,Ortacesus,"Museo, Galleria e/o raccolta",1
+118037,Pula,"Museo, Galleria e/o raccolta",2
+118038,Quartu Sant'Elena,"Museo, Galleria e/o raccolta",1
+118049,Selegas,"Museo, Galleria e/o raccolta",1
+118050,Senorbì,"Museo, Galleria e/o raccolta",1
+118052,Serri,Area Archeologica,1
+118056,Siliqua,Architettura Fortificata,2
+118058,Sinnai,"Museo, Galleria e/o raccolta",1
+118063,Ussana,Architettura Fortificata,1
+118067,Villanova Tulo,Area Archeologica,1
+118069,Villasalto,"Museo, Galleria e/o raccolta",1
+118070,Villasimius,"Museo, Galleria e/o raccolta",1
+119001,Buggerru,"Museo, Galleria e/o raccolta",1
+119002,Calasetta,"Museo, Galleria e/o raccolta",1
+119003,Carbonia,"Museo, Galleria e/o raccolta",2
+119003,Carbonia,Parco Archeologico,1
+119004,Carloforte,"Museo, Galleria e/o raccolta",1
+119005,Domusnovas,"Museo, Galleria e/o raccolta",1
+119006,Fluminimaggiore,Area Archeologica,1
+119006,Fluminimaggiore,"Museo, Galleria e/o raccolta",1
+119009,Iglesias,Altro,2
+119009,Iglesias,Monumento di Archeologia Industriale,1
+119009,Iglesias,"Museo, Galleria e/o raccolta",5
+119016,Portoscuso,Architettura Fortificata,1
+119018,Santadi,"Museo, Galleria e/o raccolta",2
+119020,Sant'Antioco,Architettura Fortificata,1
+119020,Sant'Antioco,Area Archeologica,2
+119020,Sant'Antioco,"Museo, Galleria e/o raccolta",2
+119021,Tratalias,Chiesa o edificio di culto,1
