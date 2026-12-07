@@ -473,7 +473,7 @@ codice_istat,comune,km_linee_alta_tensione,tensione_max_kv,antenne
 003143,Suno,5.93,132,38
 003144,Terdobbiate,3.36,132,13
 003146,Tornaco,1.4,132,6
-003149,Trecate,30.6,220,109
+003149,Trecate,30.6,220,110
 003153,Vaprio d'Agogna,2.96,132,14
 003154,Varallo Pombia,7.2,380,36
 003158,Vespolate,0.96,132,6
@@ -3209,7 +3209,7 @@ codice_istat,comune,km_linee_alta_tensione,tensione_max_kv,antenne
 026012,Castelfranco Veneto,14.92,132,131
 026013,Castello di Godego,3.56,380,11
 026014,Cavaso del Tomba,4.42,220,17
-026015,Cessalto,11.6,132,40
+026015,Cessalto,11.6,132,44
 026016,Chiarano,9.37,380,25
 026017,Cimadolmo,4.56,132,30
 026018,Cison di Valmarino,8.46,220,42
@@ -3261,7 +3261,7 @@ codice_istat,comune,km_linee_alta_tensione,tensione_max_kv,antenne
 026066,Resana,8.14,132,50
 026067,Revine Lago,2.93,132,25
 026068,Riese Pio X,4.42,380,32
-026069,Roncade,23.36,380,79
+026069,Roncade,23.36,380,80
 026070,Salgareda,16.91,380,80
 026071,San Biagio di Callalta,14.78,380,54
 026072,San Fior,6.64,380,48
@@ -4718,7 +4718,7 @@ codice_istat,comune,km_linee_alta_tensione,tensione_max_kv,antenne
 058088,Rocca Priora,2.37,380,5
 058089,Rocca Santo Stefano,1.31,150,4
 058090,Roiate,0.0,,6
-058091,Roma,1019.37,380,3495
+058091,Roma,1019.37,380,3507
 058092,Roviano,0.0,,0
 058093,Sacrofano,1.67,380,4
 058094,Sambuci,0.0,,0
@@ -5486,7 +5486,7 @@ codice_istat,comune,km_linee_alta_tensione,tensione_max_kv,antenne
 066061,Opi,0.0,,33
 066062,Oricola,3.67,150,55
 066063,Ortona dei Marsi,4.24,150,48
-066064,Ortucchio,0.0,,0
+066064,Ortucchio,0.0,,8
 066065,Ovindoli,7.29,150,25
 066066,Pacentro,0.0,,7
 066067,Pereto,0.0,,3
@@ -5524,7 +5524,7 @@ codice_istat,comune,km_linee_alta_tensione,tensione_max_kv,antenne
 066099,Tagliacozzo,13.43,150,199
 066100,Tione degli Abruzzi,0.0,,0
 066101,Tornimparte,0.0,,4
-066102,Trasacco,0.0,,16
+066102,Trasacco,0.0,,22
 066103,Villalago,0.0,,0
 066104,Villa Santa Lucia degli Abruzzi,0.0,,0
 066105,Villa Sant'Angelo,0.0,,0
@@ -7651,7 +7651,7 @@ codice_istat,comune,km_linee_alta_tensione,tensione_max_kv,antenne
 114039,Orune,3.94,150,10
 114040,Osidda,3.06,150,7
 114041,Ottana,1.15,220,13
-114042,Ovodda,13.19,220,86
+114042,Ovodda,13.19,220,87
 114043,Posada,7.69,150,23
 114044,Sarule,8.8,150,20
 114045,Seulo,0.0,,28

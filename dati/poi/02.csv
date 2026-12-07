@@ -4,7 +4,9 @@ w141854444,luogo di culto,servizi,Cappella di Dayllon dedicata a Santa Barbara,4
 w143261972,luogo di culto,servizi,Chiesa parrocchiale di Santo Stefano,45.808431,7.272522,007001,Allein,Le Plan de Clavel,2,11010,,,,,,Q118315026
 w146375144,luogo di culto,servizi,San Bernardo,45.807202,7.270838,007001,Allein,,,,,,,,,
 w143261924,luogo di culto,servizi,s. Stefano,45.812692,7.271664,007001,Allein,,,,,,,,,
+n5003080621,monumento,cultura,Monumento ai caduti di Allein,45.808277,7.27226,007001,Allein,,,,,,,,,
 n13468552334,municipio,servizi,Municipio di Allein,45.808247,7.271787,007001,Allein,,1,11010,,,,,,Q134623245
+w146375217,museo,cultura,Museo del Carnevale della Coumba Frèide,45.80387,7.279856,007001,Allein,Ayez,,,,,,,,Q3854020
 n13887814410,ricarica auto elettriche,servizi,,45.808615,7.271428,007001,Allein,,,,,,,Plenitude,,
 n6005322168,ufficio postale,servizi,Ufficio postale Allein,45.80825,7.271898,007001,Allein,,3,11010,,,,Poste Italiane,Poste Italiane,
 n7846645558,alimentari,spesa,,45.833705,7.602699,007002,Antey-Saint-André,,,,,,,,,
@@ -71,6 +73,13 @@ n14014580201,alimentari,spesa,Nateka Mini market,45.734772,7.296163,007003,Aosta
 n14001100001,ambulatorio,salute,Azienda USL Aosta,45.735275,7.29962,007003,Aosta,,,,,,,,,
 n14002309601,ambulatorio,salute,IRV - Istituto Radiologico Valdostano,45.731029,7.310722,007003,Aosta,,,,,https://www.gruppoirv.it/,0165 279800,,,
 n14001326601,ambulatorio,salute,Poliambulatorio azienda USL,45.74027,7.321063,007003,Aosta,,,,,,,,,
+n2390435483,area archeologica,cultura,,45.760511,7.303059,007003,Aosta,,,,,,,,,
+w478993880,area archeologica,cultura,,45.737125,7.318247,007003,Aosta,,,,,,,,,
+n2662274391,area archeologica,cultura,Anfiteatro romano di Aosta,45.739632,7.321875,007003,Aosta,,,,,,,,,Q2844396
+n6551074134,area archeologica,cultura,Area Funeraria fuori Porta Decumana,45.735325,7.312017,007003,Aosta,Corso Battaglione Aosta,10b,,,https://www.lovevda.it/it/banca-dati/8/archeologia/aosta/area-funeraria-fuori-porta-decumana/1349,+39 0165 275911,,,Q3346916
+n2031459292,area archeologica,cultura,Basilica paleocristiana di San Lorenzo,45.739311,7.324532,007003,Aosta,,,,,,,,,
+w119555456,area archeologica,cultura,Teatro romano di Aosta,45.738575,7.322183,007003,Aosta,,,,"Apr-Sep: Mo-Su 09:00-19:00; Oct-Mar: Mo-Su 10:00-13:00, 14:00-17:00",https://www.lovevda.it/it/banca-dati/8/architettura-romana/aosta/teatro-romano/736,+39 0165 231665,,,Q3527911
+w670954093,area archeologica,cultura,Villa Romana della Consolata,45.743752,7.319558,007003,Aosta,Regione Consolata,,,"Apr-Sep: Tu,Fr 09:00-12:30; Su 14:00-18:00; Oct-Mar: Tu,Fr 09:00-12:30; Jan 1 off; Dec 25 off",https://www.lovevda.it/it/banca-dati/8/architettura-romana/aosta/villa-della-consolata/752,+39 0165 275911,,,Q4012803
 w246311834,area cani,tempo libero,,45.738891,7.30974,007003,Aosta,,,,,,,,,
 w162444801,asilo,istruzione,,45.759687,7.300939,007003,Aosta,,,,,,,,,
 n1282009348,asilo,istruzione,Asilo Nido,45.73376,7.297415,007003,Aosta,,,,,,,,,
@@ -203,6 +212,9 @@ w247452855,bike sharing,trasporti,Piazza Ducler,45.733864,7.307239,007003,Aosta,
 w247396113,bike sharing,trasporti,Strada Paravera,45.734101,7.323628,007003,Aosta,,,,,https://www.regione.vda.it/gestione/riviweb/templates/aspx/environnement.aspx?pkArt=1406,+39 0165 300560,,,
 w247463125,bike sharing,trasporti,Terminal BUS,45.734881,7.323008,007003,Aosta,,,,,https://www.regione.vda.it/gestione/riviweb/templates/aspx/environnement.aspx?pkArt=1406,+39 0165 300560,,,
 w247465151,bike sharing,trasporti,Via Caduti del Lavoro,45.735945,7.329464,007003,Aosta,,,,,https://www.regione.vda.it/gestione/riviweb/templates/aspx/environnement.aspx?pkArt=1406,+39 0165 300560,,,
+n3302099230,castello,cultura,Castello di Bramafam (Torre di Bramafam),45.733978,7.318745,007003,Aosta,,,,,,,,,Q2968654
+w246859214,castello,cultura,Castello di Montfleury,45.731523,7.298436,007003,Aosta,,,,,,,,,Q13580496
+w162259777,castello,cultura,Torre dei Balivi / Tour du Bailliage,45.740341,7.322099,007003,Aosta,,,,,,,,,Q18753887
 w162206120,centro commerciale,spesa,,45.734446,7.312731,007003,Aosta,,,,Mo-Sa 08:00-19:00,,,,,
 w1320691912,centro sportivo,tempo libero,,45.729334,7.29413,007003,Aosta,,,,,,,,,
 w248833547,centro sportivo,tempo libero,Bocciofila,45.733255,7.289375,007003,Aosta,,,,,,,,,
@@ -306,7 +318,16 @@ n14003632501,macelleria,spesa,I Piaceri Della Carne,45.739579,7.314049,007003,Ao
 n14004951403,macelleria,spesa,Zoppo Carni,45.736144,7.31655,007003,Aosta,Via - Rue Édouard Aubert,16,11100,,,,,,
 w291903284,mercato,spesa,Champ de la Croix,45.759312,7.30377,007003,Aosta,,,,,,,,,
 w119557168,mercato,spesa,Mercato coperto / Halles d'Aoste,45.73626,7.325183,007003,Aosta,Piazza dei Cavalieri di Vittorio Veneto - Place des Chevaliers de Vittorio Veneto,,11100,"Mo, Tu, Th, Fr 07:30-14:00; We, Sa 07:00-15:00",,,,,
+w162619352,monumento,cultura,Arco di Augusto / Arc d'Auguste,45.739269,7.328115,007003,Aosta,,,,,,,,,Q1891991
+n5143203575,monumento,cultura,Casa di Sant'Anselmo,45.738573,7.325788,007003,Aosta,Via Sant'Anselmo - Rue Saint-Anselme,66,,,,,,,
+n2031459235,monumento,cultura,Chiostro di Sant'Orso,45.739187,7.325435,007003,Aosta,,,,,,,,,
+n2031459236,monumento,cultura,Collegiata di Sant'Orso,45.739062,7.325258,007003,Aosta,,,,,,,,,
+n2390433843,monumento,cultura,"Madonnina, Chemin Des Vignobles",45.746985,7.304868,007003,Aosta,,,,,,,,,
+w289447387,monumento,cultura,Porta Prætoria / Porte Prétorienne,45.737958,7.323532,007003,Aosta,,,,,,,,,
 w119555275,municipio,servizi,Municipio di Aosta / Hôtel de Ville d'Aoste,45.737525,7.320253,007003,Aosta,Piazza / Place Émile Chanoux,1,,,,,,,Q113334895
+w82298005,museo,cultura,Area Megalitica di Saint-Martin-de-Corléans,45.735346,7.297383,007003,Aosta,,,,Apr-Sep: Mo-Su 09:00-19:00; Oct-Mar: Tu-Su 10:00-18:00; Mo off; Jan 1 off; Dec 25 off,https://www.lovevda.it/it/banca-dati/8/archeologia/aosta/area-megalitica-di-saint-martin-de-corleans-museo-e-parco-archeologico/751,+39 0165 552420,,,Q1651532
+n6809891090,museo,cultura,Centro Saint-Bénin / Centre Saint-Bénin,45.735648,7.320679,007003,Aosta,Via Festaz St. Bénin,27,11100,"Tu-Su 10:00-13:00, 14:00-18:00, Mo off",,+39 0165 272687,,,
+n4548989643,museo,cultura,Museo Archeologico Regionale / Musée archéologique régional,45.738624,7.316098,007003,Aosta,Piazza / Place Pierre-Léonard Roncas,12,,"Apr-Sep: Mo-Su 09:00-19:00; Oct-Mar: Mo-Su 10:00-13:00, 14:00-18:00; Jan 1 off; Dec 25 off",https://www.regione.vda.it/cultura/mostre_musei/musei/mar_aosta/default_i.aspx,+39 0165 275902,,,Q3329493
 w1293085021,ospedale,salute,Accettazione Covid,45.740468,7.314038,007003,Aosta,,,,,,,,,
 w248009220,ospedale,salute,Hôpital régional d'Aosta Umberto Parini,45.741077,7.313591,007003,Aosta,,,,,,,,,
 w163033813,ospedale,salute,Ospedale Beauregard / Hôpital Beauregard,45.743012,7.341296,007003,Aosta,Via / Rue Lino Vaccari,,11100,,,,,,
@@ -515,6 +536,10 @@ n14003078901,vigili del fuoco,servizi,Corpo valdostano dei Vigili del fuoco,45.7
 n3675335323,banca,servizi,Intesa-San Paolo,45.648366,7.714587,007004,Arnad,,,,,,,,,
 n3583832839,bar caffetteria,ristorazione,Bar Lo Doir,45.64218,7.723992,007004,Arnad,,,,,,,,,
 n3675335265,bar caffetteria,ristorazione,Rouge et Noir,45.64808,7.715472,007004,Arnad,Via Clapey,25,11020,,,,Daniela Crestani,,
+n3890034690,castello,cultura,Casaforte di Ville,45.641572,7.726246,007004,Arnad,,,,,,,,,Q19545305
+w352761282,castello,cultura,Castello Inferiore della Costa,45.640692,7.728322,007004,Arnad,,,,,,,,,Q67772626
+w194248529,castello,cultura,Castello Superiore Di Arnad,45.642216,7.73183,007004,Arnad,,,,,,,,,Q3662985
+w352761283,castello,cultura,Castello Vallaise / Château Vallaise,45.640086,7.729346,007004,Arnad,,,,,,,,,Q3662978
 n925960694,farmacia,salute,Farmacia Bramato dr. Pasquale,45.648176,7.715327,007004,Arnad,Fraz. Clapey,24,,,,+39 0125 966911,Bramato Pasquale,,
 n3583833756,luogo di culto,servizi,,45.643752,7.721641,007004,Arnad,,,,,,,,,
 n4547585589,luogo di culto,servizi,,45.637419,7.713355,007004,Arnad,,,,,,,,,
@@ -524,6 +549,7 @@ n1316185751,luogo di culto,servizi,Cappella Sant'Anna,45.646384,7.750282,007004,
 n1316185961,luogo di culto,servizi,Cappella dei Santi Giuseppe e Antonio,45.639617,7.730269,007004,Arnad,,,,,,,,,
 n1316185899,luogo di culto,servizi,Chiesa di san Martino - Parrocchiale Arnad,45.645134,7.719629,007004,Arnad,,,,,,,,,Q3582579
 w287824785,luogo di culto,servizi,Santuario di Machaby,45.635203,7.744881,007004,Arnad,,,,,,,,,Q3471728
+n3583834018,monumento,cultura,,45.64474,7.720874,007004,Arnad,,,,,,,,,
 n3583832842,municipio,servizi,Municipio di Arnad,45.644971,7.721332,007004,Arnad,,,,,https://www.comune.arnad.ao.it/,,,,Q134626150
 n3583833960,parco giochi,tempo libero,,45.644542,7.721145,007004,Arnad,,,,,,,,,
 n3583834001,parco giochi,tempo libero,,45.644691,7.721527,007004,Arnad,,,,,,,,,
@@ -545,13 +571,20 @@ n14101273302,alimentari,spesa,,45.700422,7.15927,007005,Arvier,,,,"Mo-Sa 08:00-1
 n4421962224,bancomat,servizi,,45.70337,7.167671,007005,Arvier,,,,,,,Banca di Credito Cooperativo Valdostana,,
 n1771247037,bar caffetteria,ristorazione,,45.701865,7.167896,007005,Arvier,,,,,,,,,
 n4421966640,biblioteca,istruzione,,45.702648,7.166049,007005,Arvier,,,,,,,,,
+n1456970217,castello,cultura,Casa Forte Di Planaval,45.672702,7.083301,007005,Arvier,,,,,,,,,Q16537673
+w194247918,castello,cultura,Castello La Mothe,45.702657,7.168224,007005,Arvier,,,,,,,,,Q3662644
+n437246298,castello,cultura,Castello di Montmayeur,45.688426,7.140401,007005,Arvier,,,,,,,,,Q3662473
+w134013836,castello,cultura,La Mothe,45.702671,7.168201,007005,Arvier,,,,,,,,,Q3662644
 n2138833321,farmacia,salute,Farmacia di Arvier della Dott.ssa Luisa Alimentato,45.703556,7.169659,007005,Arvier,,,,"Mo-Fr 08:30-13:00, 15:30-19:30; Sa 09:00-12:30, 16:00-19:00",https://farmacia-di-arvier-della-dottssa-luisa-alimentato.business.site/,+39 0165 929018,Di Arvier di Alimentato Luisa,,
 n859535450,luogo di culto,servizi,,45.696218,7.147937,007005,Arvier,,,,,,,,,
 w582357992,luogo di culto,servizi,Cappella di San Leonardo,45.696226,7.157443,007005,Arvier,,,,,,,,,
 n1462269325,luogo di culto,servizi,Notre Dame De Rochefort,45.70068,7.153077,007005,Arvier,,,,,,,,,
 n12314473714,luogo di culto,servizi,Santa Croce,45.707012,7.181625,007005,Arvier,,,,,,,,,
 n4319355325,medico,salute,,45.703653,7.169595,007005,Arvier,,,,,,,,,
+n4319748163,monumento,cultura,Maurice Garin,45.702389,7.162594,007005,Arvier,,,,,,,,,
 w133996871,municipio,servizi,Municipio di Arvier,45.703552,7.169352,007005,Arvier,Via Corrado Gex,8,11011,,,,,,Q134626155
+w1088126682,museo,cultura,Spazio Espositivo Cappella Saint-Joseph,45.702464,7.167283,007005,Arvier,,,,,,,Comune di Arvier,,
+n9174698501,museo,cultura,museo parrocchiale,45.702731,7.167666,007005,Arvier,,,,,,,,,
 w445223392,parco giochi,tempo libero,,45.701472,7.168065,007005,Arvier,,,,,,,,,
 w133996851,piscina,tempo libero,,45.702995,7.165184,007005,Arvier,,,,,,,,,
 w134015490,piscina,tempo libero,,45.699773,7.166994,007005,Arvier,,,,,,,,,
@@ -564,7 +597,16 @@ n4421966642,scuola,istruzione,,45.702683,7.165707,007005,Arvier,,,,,,,,,
 n2049912508,stazione ferroviaria,trasporti,Arvier,45.704113,7.166668,007005,Arvier,,,,,,,Rete Ferroviaria Italiana,,Q3095675
 n4421969010,supermercato,spesa,Crai,45.702834,7.163582,007005,Arvier,Via Lostan,102,11011,"Mo-Sa 08:30-12:30,15:30-19:30; Su 09:00-12:30",,+39 0165 99024,CRAI,Crai,
 n2138833320,ufficio postale,servizi,,45.703521,7.169376,007005,Arvier,,,,,,,,,
+w1333186313,area archeologica,cultura,,45.794596,7.146732,007006,Avise,,,,,,,,,
+w1333186314,area archeologica,cultura,,45.79462,7.146713,007006,Avise,,,,,,,,,
+w1333186315,area archeologica,cultura,,45.794458,7.14681,007006,Avise,,,,,,,,,
+w1333186316,area archeologica,cultura,,45.794405,7.147154,007006,Avise,,,,,,,,,
+w1333186317,area archeologica,cultura,,45.794684,7.147257,007006,Avise,,,,,,,,,
+w1333186318,area archeologica,cultura,,45.794746,7.146948,007006,Avise,,,,,,,,,
+n13180103876,area archeologica,cultura,Villaggio Età del Ferro Tour Ronde,45.689643,7.087847,007006,Avise,,,,,,,,,
 n12890538501,bar,ristorazione,Vineria La Barrique,45.706553,7.126812,007006,Avise,,,,,,,,,
+w187668291,castello,cultura,Castello Blonay,45.708304,7.14089,007006,Avise,,,,,,,,,Q3662495
+n1983001271,castello,cultura,Castello di Avise,45.70881,7.140034,007006,Avise,,,,,,,,,Q2968186
 n5607460810,luogo di culto,servizi,,45.710724,7.147251,007006,Avise,,,,,,,,,
 w149016487,luogo di culto,servizi,,45.722308,7.124649,007006,Avise,,,,,,,,,
 w187668287,luogo di culto,servizi,Chiesa di San Brizio,45.708665,7.141011,007006,Avise,,,,,,,,,Q118315224
@@ -592,6 +634,7 @@ n3890483955,bar,ristorazione,Kramer Tal Bar,45.812559,7.689393,007007,Ayas,,,,,,
 n7806915786,biblioteca,istruzione,Biblioteque,45.814155,7.68856,007007,Ayas,,,,,,,,,
 n4288491763,bike sharing,trasporti,Rent Play,45.831501,7.72556,007007,Ayas,,,,,,,,,
 n3895339756,bike sharing,trasporti,Rentaplay,45.8319,7.725771,007007,Ayas,,,,,,,,,
+n3890483954,castello,cultura,Casa Challant - Maison Fournier,45.812184,7.688624,007007,Ayas,,,,,,,,,Q67772148
 n372793690,cinema,tempo libero,Cinema Sant'Anna,45.831563,7.726271,007007,Ayas,,,,"""Apre in basa alla programmazione e alla stagione con spettacoli alle 17.30 o alle 21.00""",,,,,
 n1297316120,distributore carburante,servizi,,45.810922,7.695488,007007,Ayas,,,,,,,Alliod Giuseppe,Total Erg,
 n1289266183,distributore carburante,servizi,IP,45.831383,7.725244,007007,Ayas,,,,,,,Ip Services S.R.L.,IP,
@@ -626,6 +669,9 @@ n1820425671,macelleria,spesa,Da Lucio e Max,45.831736,7.726173,007007,Ayas,,,,,,
 n11612985622,macelleria,spesa,Da Maurizio,45.833707,7.726996,007007,Ayas,,,,,,,,,
 n3692112444,macelleria,spesa,Macelleria Salumeria,45.813395,7.689843,007007,Ayas,,,,,,,,,
 n3932283577,macelleria,spesa,Maison de la viande,45.837235,7.730892,007007,Ayas,Route Ramey,92,,,,,,,
+n3895339779,monumento,cultura,,45.832082,7.725927,007007,Ayas,,,,,,,,,
+n10154922725,monumento,cultura,,45.812524,7.688391,007007,Ayas,,,,,,,,,
+n2435150143,monumento,cultura,Bosco delle Statue,45.842842,7.732506,007007,Ayas,,,,,,,,,
 n13468615664,municipio,servizi,Municipio di Ayas,45.811499,7.686587,007007,Ayas,,,,,,,,,Q134623218
 n4357541417,ospedale,salute,Volontari Soccorso Valle d'Ayas,45.825828,7.714936,007007,Ayas,,,,,,,,,
 n3890486244,panificio,spesa,,45.811674,7.688307,007007,Ayas,,,,,,,,,
@@ -701,6 +747,7 @@ n1988134645,bar,ristorazione,,45.701508,7.24066,007008,Aymavilles,,,,,,,,,
 n12017194394,bar,ristorazione,Bar Gelateria Quota Ottomila,45.701363,7.239976,007008,Aymavilles,Frazione Chef-Lieu,22,11010,,,,,,
 n9880244979,bar caffetteria,ristorazione,Bar del rafting,45.704475,7.241428,007008,Aymavilles,,,,,,,Azaraaniela,,
 n7760902615,bar caffetteria,ristorazione,Le Petit Grenier,45.678493,7.238127,007008,Aymavilles,,,,,,,,,
+w180736202,castello,cultura,Castello di Aymavilles,45.702372,7.248128,007008,Aymavilles,,,,"Apr-Jun, Sep: Tu-Su,PH 09:00-19:00; Jul-Aug: Mo-Su,PH 09:00-19:00; Oct-Mar: Tu-Su,PH 10:00-18:00; Jan 01, Dec 25 off",https://www.comune.aymavilles.ao.it/turismo/territorio/castelli-e-dintorni/castello-di-aymavilles,,,,Q2968191
 n14002156301,centro sportivo,tempo libero,Rafting Republic - rafting Valle D’Aosta,45.704366,7.241603,007008,Aymavilles,,,,,,,,,
 n1988096972,distributore carburante,servizi,Q8,45.705747,7.246171,007008,Aymavilles,,,,24/7,,,Servizi & Gestioni Italia S.R.L.,Q8,
 n1988134625,farmacia,salute,Farmacia Dr. Max Aymavilles Cheriettes,45.701579,7.24179,007008,Aymavilles,Località Cheriettes,16a,,,,+39 0165 906016,Farmacia Aymaville Cheriettes,Dr. Max,
@@ -709,6 +756,7 @@ w161659540,luogo di culto,servizi,,45.67805,7.238379,007008,Aymavilles,,,,,,,,,
 w161659577,luogo di culto,servizi,Chiesa di Saint-Léger,45.699732,7.238013,007008,Aymavilles,,,,,,,,,Q36988480
 w161659151,luogo di culto,servizi,Chiesa di Saint-Martin,45.702153,7.241212,007008,Aymavilles,,,,,,,,,
 n1988134634,municipio,servizi,Municipio di Aymavilles,45.701372,7.240575,007008,Aymavilles,Frazione Chef-Lieu,1,11010,,,,,,Q134626141
+n847296432,museo,cultura,,45.677563,7.223832,007008,Aymavilles,,,,,,,,,
 n14010594301,parco,tempo libero,Parco giochi,45.699608,7.238878,007008,Aymavilles,,,,,,,,,
 n12017194396,ricarica auto elettriche,servizi,,45.701177,7.23953,007008,Aymavilles,,,,,,,Be Charge,Be Charge,
 n14002155701,ricarica auto elettriche,servizi,,45.704575,7.242531,007008,Aymavilles,,,,,,,,,
@@ -720,13 +768,19 @@ n1988096981,ristorante,ristorazione,Laghetto,45.70402,7.242217,007008,Aymavilles
 w161659559,ristorante,ristorazione,Old Grizzly,45.700872,7.244703,007008,Aymavilles,Via Micheley,1,11010,"Th-Tu 12:00-14:00, 19:15-22:00",https://www.oldgrizzlypetitrestaurant.it/,+39 0165 902661,,,
 n2969261470,ristorante,ristorazione,Vinosteria Antirouille,45.701487,7.241108,007008,Aymavilles,Frazione Chef-Lieu,8,11010,,,,,,
 w161659703,ufficio postale,servizi,Ufficio Postale di Aymavilles,45.701408,7.240005,007008,Aymavilles,,,,,https://www.poste.it,,,,
+n3810141464,area archeologica,cultura,Geosito archeologico di Bard,45.605934,7.74758,007009,Bard,,,,,,,,,Q3760818
 n9672011300,bancomat,servizi,,45.60765,7.746559,007009,Bard,,,,,,,,,
 n13464462478,bar,ristorazione,Cantina La crèche,45.608628,7.746207,007009,Bard,,,,,,,,,
 n1775920841,bar caffetteria,ristorazione,Bar del Borgo,45.610218,7.745087,007009,Bard,Via Vittorio Emanuele II,,11020,,,,,,
+n1746542514,castello,cultura,,45.613589,7.744453,007009,Bard,,,,,,,,,Q67772751
+r21114886,castello,cultura,Forte di Bard,45.608062,7.744675,007009,Bard,Via Vittorio Emanuele II,89,11020,,https://www.fortedibard.it,+39 0125 833811,,,Q2255867
+n14024284460,galleria d'arte,cultura,The Wild Gallery,45.608159,7.745181,007009,Bard,,,,,,,,,
 n7834206969,luogo di culto,servizi,,45.611713,7.744834,007009,Bard,,,,,,,,,
 n1476448641,luogo di culto,servizi,Cappella della Beata Vergine,45.61472,7.75051,007009,Bard,,,,,,,,,
 w162847834,luogo di culto,servizi,Chiesa parrocchiale dell'Assunzione di Maria,45.608237,7.746183,007009,Bard,,,,,,,,,
 n1746633415,municipio,servizi,Municipio di Bard,45.607661,7.746501,007009,Bard,Piazza Cavour,4,,,www.comune.bard.ao.it,+39 0125 803134,,,Q134623256
+w1497146569,museo,cultura,Ecomuseo della Castagna,45.615727,7.750677,007009,Bard,,,,,,,,,Q55677498
+n1194448827,museo,cultura,Museo delle Alpi / Musée des Alpes,45.608012,7.745024,007009,Bard,,,11020,,https://www.fortedibard.it/musei/museo-delle-alpi/,+39 0125 833811,,,Q3868120
 n7834182231,parco giochi,tempo libero,,45.607371,7.746682,007009,Bard,,,,,,,,,
 n5787674493,ricarica auto elettriche,servizi,,45.611761,7.743639,007009,Bard,,,,,,,E-chanoux,,
 n13121296709,ricarica auto elettriche,servizi,,45.610005,7.74473,007009,Bard,,,,,,,,,
@@ -746,6 +800,7 @@ n4396606599,luogo di culto,servizi,,45.919932,7.530104,007010,Bionaz,,,,,,,,,
 n1312175682,luogo di culto,servizi,Cappella Madonna del Carmine,45.883379,7.452714,007010,Bionaz,,,,,,,,,Q118315260
 w226073427,luogo di culto,servizi,Cappella di La Lè,45.917777,7.523727,007010,Bionaz,,,,,,,,,
 w137989692,luogo di culto,servizi,chiesa di Santa Margherita,45.873627,7.422627,007010,Bionaz,,,,,,,,,Q118315264
+n1404325385,monumento,cultura,17 century Rascard,45.917426,7.524226,007010,Bionaz,,,,,,,,,
 n13468588567,municipio,servizi,Municipio di Bionaz,45.873688,7.423654,007010,Bionaz,,,,,,,,,Q134623243
 n12193376394,ricarica auto elettriche,servizi,,45.877155,7.429856,007010,Bionaz,,,,,,,,,
 n4398905000,ristorante,ristorazione,,45.921147,7.532951,007010,Bionaz,,,,,,,,,
@@ -757,6 +812,7 @@ n8545014405,bancomat,servizi,,45.734429,7.416158,007011,Brissogne,,,,24/7,,,Post
 n13057942829,bar,ristorazione,,45.737912,7.403844,007011,Brissogne,,,,,,,,,
 n1913152314,bar caffetteria,ristorazione,,45.732139,7.414086,007011,Brissogne,,,,,,,,,
 n1913150009,bar caffetteria,ristorazione,Bar Trattoria Pacou,45.734318,7.416354,007011,Brissogne,Località Pacou,6,11020,,,,,,
+n1310669550,castello,cultura,Castello Di Brissogne,45.726439,7.403349,007011,Brissogne,,,,,,,,,Q3662510
 n226982265,distributore carburante,servizi,Agip,45.737227,7.405939,007011,Brissogne,,,,,,,Maglione Antonio S.R.L.,Eni,
 n1913150008,farmacia,salute,Farmacia Pasculli,45.734416,7.416272,007011,Brissogne,Località Pacou,4,,,,+39 0165 762424,Pasculli Antonio Nicola,,
 n5756867694,luogo di culto,servizi,,45.688157,7.407571,007011,Brissogne,,,,,,,,,
@@ -777,6 +833,7 @@ n3043754538,supermercato,spesa,,45.737065,7.405975,007011,Brissogne,,,,,,,,,
 n3043754589,supermercato,spesa,,45.737372,7.404372,007011,Brissogne,,,,,,,,,
 n8364722094,alimentari,spesa,Carrefour Express,45.758163,7.731653,007012,Brusson,Rue Fontaine,2,11022,,,,,Carrefour Express,
 n3276369548,alimentari,spesa,Market A&O Patrizia & Fulvio,45.758546,7.733994,007012,Brusson,,,11022,,,,,,
+n2995707515,area archeologica,cultura,Tumolo dell'età del ferro,45.763247,7.716687,007012,Brusson,,,,,,,,,
 n1297316413,banca,servizi,Intesa Sanpaolo,45.758678,7.728219,007012,Brusson,,,,,,,Intesa San Paolo,Intesa Sanpaolo,
 n1297316669,banca,servizi,UniCredit Bank,45.758273,7.732819,007012,Brusson,,,,,,,Unicredit - CRT,UniCredit Bank,
 n4092440189,bar,ristorazione,,45.76655,7.713364,007012,Brusson,,,,,,,,,
@@ -791,6 +848,7 @@ n1287522658,bar caffetteria,ristorazione,Bar Croce Bianca,45.73901,7.746567,0070
 n3452076724,bar caffetteria,ristorazione,Bar Hotel Italia,45.758459,7.735079,007012,Brusson,,,,,,,,,
 n4092438800,bar caffetteria,ristorazione,The Silly Monkey Snack Bar,45.766006,7.71349,007012,Brusson,Rue Vollon,57,,,,,,,
 n3276377278,biblioteca,istruzione,Biblioteca Comunale di Brusson,45.758983,7.73434,007012,Brusson,,,,,,+39 0125 301004,,,Q112913970
+w118099417,castello,cultura,Castello di Graines,45.738321,7.753983,007012,Brusson,,,,,,,,,Q786152
 n12521394213,centro sportivo,tempo libero,,45.762164,7.712809,007012,Brusson,,,,,,,,,
 w293812045,centro sportivo,tempo libero,,45.760027,7.720588,007012,Brusson,,,,,,,,,
 w394966816,distributore carburante,servizi,,45.756437,7.734737,007012,Brusson,Strada Regionale 45 della Valle D'Ayas,8,11022,,,,Economy S.R.L.,Economysrl,
@@ -815,7 +873,12 @@ n1821509096,luogo di culto,servizi,San Grato,45.756389,7.753138,007012,Brusson,,
 w112461571,luogo di culto,servizi,San Maurizio,45.759488,7.732147,007012,Brusson,,,,,,,,,Q85860840
 n1297316551,macelleria,spesa,Macelleria Fiorin,45.758379,7.732038,007012,Brusson,,,,,,,,,
 n1297316276,macelleria,spesa,Macelleria-Alimentari,45.758185,7.729475,007012,Brusson,Rue Trois Villages,,11022,,,,,,
+n3670389835,monumento,cultura,,45.739674,7.746696,007012,Brusson,,,,,,,,,
+n4288028410,monumento,cultura,Antico Compressore,45.754638,7.743664,007012,Brusson,,,,,,,,,
+n1767586997,monumento,cultura,Casa del Conte di Challant,45.757571,7.728885,007012,Brusson,,,,,,,,,
+n3670548464,monumento,cultura,Toujours plus haut,45.739945,7.745508,007012,Brusson,,,,,,,,,
 w112461545,municipio,servizi,Municipio di Brusson,45.758646,7.732653,007012,Brusson,,,,,,,,,Q134623220
+n4293296279,museo,cultura,Centro Documentazione Miniere Chamousira,45.759539,7.720691,007012,Brusson,Loc. Laghetto Brusson,,,,,,,,
 n1821113074,ospedale,salute,Casa Di Cura Per La Salute Della Mente,45.755019,7.737931,007012,Brusson,,,,,,,,,
 n1297316345,ospedale,salute,Continuità Assistenziale (Ex Guardia Medica) ASL-Ambulatorio,45.759956,7.731839,007012,Brusson,,,11022,,,,,,
 n1297316655,panificio,spesa,,45.758145,7.731898,007012,Brusson,Rue Trois Villages,,11022,,,,,,
@@ -869,6 +932,7 @@ n1818704693,luogo di culto,servizi,San Lorenzo,45.719986,7.74896,007013,Challand
 n1819821874,luogo di culto,servizi,San Martino,45.713524,7.730819,007013,Challand-Saint-Anselme,,,,,,,,,
 n3463155630,luogo di culto,servizi,Sant'Anna,45.704843,7.726685,007013,Challand-Saint-Anselme,,,,,,,,,
 n1682016658,luogo di culto,servizi,Santa Maria Maddalena,45.70985,7.724094,007013,Challand-Saint-Anselme,,,,,,,,,
+n8821176188,monumento,cultura,Monumento agli alpini,45.71562,7.73582,007013,Challand-Saint-Anselme,,,,,,,,,
 n1272066385,municipio,servizi,Municipio Di Challand Saint Anselme - in ristrutturazione sino settembre 2022,45.716428,7.736586,007013,Challand-Saint-Anselme,Viale Avvocato Cesare Bionaz,153,11020,,,,,,
 n8821176198,municipio,servizi,Municipio Di Challand Saint Anselme - sede provvisoria uffici amministrativi-anagrafe sino settembre 2022,45.716551,7.736869,007013,Challand-Saint-Anselme,Viale Avvocato Cesare Bionaz,,11020,,,,,,
 n8821176197,municipio,servizi,Municipio Di Challand Saint Anselme - sede provvisoria uffici tecnici sino settembre 2022,45.716053,7.736795,007013,Challand-Saint-Anselme,Viale Avvocato Cesare Bionaz,,11020,,,,,,
@@ -887,12 +951,15 @@ n1270061228,supermercato,spesa,A&O Challand Saint Anselme,45.715659,7.736663,007
 n1272066267,ufficio postale,servizi,Ufficio Postale di Challand Saint Anselme,45.716371,7.73669,007013,Challand-Saint-Anselme,Viale Avvocato Cesare Bionaz,154,11020,,,,Poste Italiane,,
 n2495997978,vigili del fuoco,servizi,Vigili del Fuoco Volontari Challand Saint Anselme,45.714105,7.736819,007013,Challand-Saint-Anselme,,,,,,,,,
 n3472663375,alimentari,spesa,Varisellaz-Demoz,45.691674,7.70559,007014,Challand-Saint-Victor,,,,,,,,,
+w118127093,castello,cultura,Castello di Villa-Challand / Château de Ville-Challand,45.684907,7.700251,007014,Challand-Saint-Victor,,,,,,,,,Q112489
+w116757238,castello,cultura,Torre Di Bonot,45.685504,7.717029,007014,Challand-Saint-Victor,,,,,,,,,Q67772404
 n1819821894,luogo di culto,servizi,,45.688723,7.703876,007014,Challand-Saint-Victor,,,,,,,,,
 n3787650426,luogo di culto,servizi,,45.691839,7.704452,007014,Challand-Saint-Victor,,,,,,,,,
 w119723105,luogo di culto,servizi,"Cappella dei Santi Giacomo il Maggiore, Erasmo e Chiaro",45.68858,7.712381,007014,Challand-Saint-Victor,,,,,,,,,
 n1885274110,luogo di culto,servizi,Cappella di San Grato,45.68756,7.728182,007014,Challand-Saint-Victor,,,,,,,,,
 n1819821867,luogo di culto,servizi,Cappella di San Prejet,45.685922,7.706538,007014,Challand-Saint-Victor,,,,,,,,,
 w116729118,luogo di culto,servizi,Chiesa Di San Vittore,45.690991,7.7114,007014,Challand-Saint-Victor,,,,,,,,,
+n3724861536,monumento,cultura,Stambecco,45.687539,7.710241,007014,Challand-Saint-Victor,,,,,,,,,
 n1274321332,municipio,servizi,Municipio di Challand-Saint-Victor,45.689736,7.706415,007014,Challand-Saint-Victor,,,,,,,,,Q134623228
 n3787561093,parco giochi,tempo libero,,45.689716,7.707516,007014,Challand-Saint-Victor,,,,,,,,,
 n3787561680,parco giochi,tempo libero,,45.690938,7.711195,007014,Challand-Saint-Victor,,,,,,,,,
@@ -908,6 +975,20 @@ n3784836430,supermercato,spesa,"Alimentari ""Qua la zampa""",45.688823,7.70604,0
 n1885091182,ufficio postale,servizi,,45.689613,7.706241,007014,Challand-Saint-Victor,,,,,,,Poste Italiane,,
 n2495997979,vigili del fuoco,servizi,Vigili del Fuoco Volontari Challand Saint Victor,45.688527,7.704428,007014,Challand-Saint-Victor,,,,,,,,,
 n7409247420,alimentari,spesa,"Alimentari ""Compro qui""",45.744333,7.548898,007015,Chambave,Rue Emile Chanoux,19,11023,,,,,,
+n6795811700,area archeologica,cultura,,45.705778,7.565631,007015,Chambave,,,,,,,,,
+n6795811701,area archeologica,cultura,,45.705829,7.565934,007015,Chambave,,,,,,,,,
+n6795811702,area archeologica,cultura,,45.705841,7.565935,007015,Chambave,,,,,,,,,
+n6795811703,area archeologica,cultura,,45.706035,7.565589,007015,Chambave,,,,,,,,,
+n6795811704,area archeologica,cultura,,45.705872,7.565868,007015,Chambave,,,,,,,,,
+n6795811705,area archeologica,cultura,,45.705948,7.565741,007015,Chambave,,,,,,,,,
+n6795811706,area archeologica,cultura,,45.706096,7.565806,007015,Chambave,,,,,,,,,
+n6795811707,area archeologica,cultura,,45.705969,7.566113,007015,Chambave,,,,,,,,,
+n6795811708,area archeologica,cultura,,45.706123,7.566147,007015,Chambave,,,,,,,,,
+n6795811709,area archeologica,cultura,,45.706173,7.566214,007015,Chambave,,,,,,,,,
+n6795811710,area archeologica,cultura,,45.706238,7.566211,007015,Chambave,,,,,,,,,
+n6795811711,area archeologica,cultura,,45.706217,7.566101,007015,Chambave,,,,,,,,,
+n6795811713,area archeologica,cultura,,45.706367,7.56601,007015,Chambave,,,,,,,,,
+n6795811714,area archeologica,cultura,,45.706477,7.566048,007015,Chambave,,,,,,,,,
 n8938495119,farmacia,salute,Farmacia Dr. Stefano Quacquarini,45.744347,7.548785,007015,Chambave,Via Chanoux,15,,,,+39 0166 46125,Quacquarini Stefano,,
 w260849466,luogo di culto,servizi,Addolorata,45.745648,7.527467,007015,Chambave,,,,,,,,,
 w164765301,luogo di culto,servizi,Madonna de La Salette,45.745314,7.539534,007015,Chambave,,,,,,,,,
@@ -954,6 +1035,9 @@ w208406976,luogo di culto,servizi,Cappella Crestaz,45.687921,7.638814,007017,Cha
 n3693382544,luogo di culto,servizi,Madonna delle Nevi,45.683108,7.610263,007017,Champdepraz,,,,,,,,,Q118315316
 n4497152333,luogo di culto,servizi,chiesa di San Francesco de Sales,45.685619,7.658934,007017,Champdepraz,,,,,,,,,Q118315321
 n4501983158,medico,salute,Albert Laniece,45.68542,7.661463,007017,Champdepraz,,,,Th 16:00-17:00,,+39 0125 92050,,,
+n4497068003,monumento,cultura,,45.685674,7.658031,007017,Champdepraz,,,,,,,,,
+n4502383571,monumento,cultura,,45.68564,7.663904,007017,Champdepraz,,,,,,,,,
+n4358940867,monumento,cultura,Stambecco,45.681835,7.669863,007017,Champdepraz,,,,,,,,,
 w452890735,municipio,servizi,Municipio di Champdepraz,45.685796,7.657783,007017,Champdepraz,,,,,,,,,Q134623221
 n4501983164,panificio,spesa,,45.685899,7.661614,007017,Champdepraz,,,,,,,,,
 n4502522784,panificio,spesa,,45.684546,7.666101,007017,Champdepraz,,,,,,,,,
@@ -972,6 +1056,7 @@ n4266407932,bar,ristorazione,,45.622719,7.635524,007018,Champorcher,,,,,,,,,
 n4554200505,bar,ristorazione,Bar le Foyer,45.622069,7.615964,007018,Champorcher,,,,,,,,,
 n3419829002,bar caffetteria,ristorazione,Bar del Ponte,45.622715,7.605853,007018,Champorcher,Chardonney,,,,,,,,
 n1453640692,bar caffetteria,ristorazione,Mellier,45.622508,7.637564,007018,Champorcher,,,,,,,,,
+w459598149,castello,cultura,Castello di Champorcher,45.623068,7.62252,007018,Champorcher,,,,,,,,,Q13430801
 n3415086643,farmacia,salute,,45.623436,7.620183,007018,Champorcher,,24,,,,+39 0125 301140,Sant'Anna del Dr. Castagneri Giovanni,,
 n4557353122,luogo di culto,servizi,,45.622883,7.638064,007018,Champorcher,,,,,,,,,
 n4558694597,luogo di culto,servizi,,45.621137,7.63536,007018,Champorcher,,,,,,,,,
@@ -985,6 +1070,7 @@ n1453697833,luogo di culto,servizi,Esaltazione Santa Croce,45.617977,7.636988,00
 w136882784,luogo di culto,servizi,Notre Dame De La Neige,45.602269,7.521765,007018,Champorcher,,,,,,,,,
 w395243138,luogo di culto,servizi,oratorio di sant'anna,45.63143,7.655464,007018,Champorcher,,,,,,,,,
 n4555317781,macelleria,spesa,,45.623531,7.621585,007018,Champorcher,,,,,,,,,
+n4554169717,monumento,cultura,,45.623024,7.622705,007018,Champorcher,,,,,,,,,
 n1920776487,municipio,servizi,Municipio di Champorcher,45.624478,7.620853,007018,Champorcher,,,,,,,,,Q134623237
 n4552635772,parco giochi,tempo libero,,45.621565,7.613307,007018,Champorcher,,,,,,,,,
 n4552637095,parco giochi,tempo libero,,45.621479,7.60986,007018,Champorcher,,,,,,,,,
@@ -1032,6 +1118,8 @@ n2564283087,ufficio postale,servizi,Poste Plan Félinaz,45.728447,7.323031,00701
 n5853343518,alimentari,spesa,,45.751607,7.622087,007020,Châtillon,Via Circonvallazione,13,11024,,,,Svp Benz S.R.L.,,
 n3118310770,alimentari,spesa,Carrefour Express,45.749389,7.617912,007020,Châtillon,Via Chanoux,180,11024,Mo-Sa 07:30-20:00; Su 08:30-19:30,,,,Carrefour Express,
 n13982154022,alimentari,spesa,Crai,45.749171,7.60703,007020,Châtillon,,,,,,,,CRAI,
+w1212842519,area archeologica,cultura,Strada Romana delle Gallie,45.744737,7.602535,007020,Châtillon,,,,,,,,,
+w378888388,area archeologica,cultura,Torchio da uva,45.755724,7.630899,007020,Châtillon,,,,,,,,,
 n3024015327,autostazione,trasporti,Châtillon,45.749902,7.616725,007020,Châtillon,,,,,,,,,
 n13092779022,banca,servizi,BCC Valdostana,45.748423,7.61124,007020,Châtillon,,,,,,,,,
 n12115691782,banca,servizi,Banca Sella,45.74997,7.621153,007020,Châtillon,,,,,,,,Banca Sella,
@@ -1046,6 +1134,12 @@ n13092779012,bar,ristorazione,Il Boccio Bar,45.750171,7.616303,007020,Châtillon
 n13092779029,bar caffetteria,ristorazione,Caffè Due,45.748538,7.612838,007020,Châtillon,Piazza Duc,2,,,,,,,
 n5167092849,bar caffetteria,ristorazione,My Chef,45.748287,7.622483,007020,Châtillon,,,,,,,,,
 n13092424026,bar caffetteria,ristorazione,Snack Bar Il Chiosco,45.749895,7.616677,007020,Châtillon,,,,,,,,,
+w165261857,castello,cultura,Castello Gamba,45.745377,7.601325,007020,Châtillon,Strada Comunale Cret De Breil,,11024,Apr-Sep: Mo-Su 09:00-19:00; Oct-Jan: Th-Su 10:00-16:00; Feb-Mar off,https://www.castellogamba.vda.it/,+39 0166 563252,,,Q29706
+w194265521,castello,cultura,Castello di Châtillon,45.750504,7.612737,007020,Châtillon,,,,,,,,,Q3662355
+n1351498175,castello,cultura,Castello di Ussel,45.741638,7.62834,007020,Châtillon,,,,,,,,,Q2968346
+n3022544265,castello,cultura,Torre di Conoz,45.753513,7.61077,007020,Châtillon,,,,,,,,,Q3995561
+w333777247,castello,cultura,Torre di Néran,45.754801,7.639088,007020,Châtillon,,,,,,,,,Q16617015
+w333777249,castello,cultura,Torre di Néran,45.754823,7.638923,007020,Châtillon,,,,,,,,,Q16617015
 n4377469923,dentista,salute,Sarvadon,45.752017,7.616456,007020,Châtillon,Via Tour de Grange,43,11024,,,+39 0166 563046,,,
 n12044174952,distributore carburante,servizi,Eni,45.747355,7.624197,007020,Châtillon,Autostrada della Valle d'Aosta,,11024,,,,Nuova Sidap S.R.L.,Eni,
 n4377469956,distributore carburante,servizi,Esso,45.749818,7.619507,007020,Châtillon,Via Emilio Chanoux,182,11024,24/7,https://carburanti.esso.it/it-it/find-station/esso-chatillon-essochatillon-100106437,+39 016 662 451,Rossi Carlo,Esso,
@@ -1064,7 +1158,10 @@ r2202945,luogo di culto,servizi,Convento Frati Cappuccini,45.748819,7.614897,007
 w165262036,luogo di culto,servizi,Madonna delle Grazie,45.747874,7.610631,007020,Châtillon,,,,,,,,,
 n1825723949,luogo di culto,servizi,Saint Joseph (cappella di Merlin),45.753488,7.620533,007020,Châtillon,,,,,,,,,Q118315349
 n13092779016,macelleria,spesa,,45.748765,7.614049,007020,Châtillon,Via Chanoux,93,,,,,,,
+n1855365167,monumento,cultura,Monte Cervino,45.748466,7.604804,007020,Châtillon,,,,,,,,,
 w165261698,municipio,servizi,Municipio di Châtillon,45.748643,7.611287,007020,Châtillon,,,,,,,,,
+n9392953101,museo,cultura,Museo d'arte moderna e contemporanea della Valle d'aosta,45.745421,7.601376,007020,Châtillon,Località Cret De Breil,,11024,,https://www.castellogamba.vda.it/,,,,
+n11844914400,museo,cultura,Museo del Miele,45.748651,7.6111,007020,Châtillon,,,,,,,,,Q113224533
 n13092779032,panificio,spesa,Boulangerie,45.748442,7.612629,007020,Châtillon,,,,,,,,,
 n4377469954,panificio,spesa,Pasticceria Caffetteria Bertoncin,45.749721,7.618211,007020,Châtillon,Via Chanoux,169,11024,,,,,,
 w1018362344,parco,tempo libero,,45.745815,7.600837,007020,Châtillon,,,,,,,,,
@@ -1131,12 +1228,15 @@ n11101832278,bar caffetteria,ristorazione,La maison di gout,45.595498,7.390846,0
 n7742091655,bar caffetteria,ristorazione,Montagne di Carta,45.609659,7.355504,007021,Cogne,,,,,,,,,
 n3660590923,bar caffetteria,ristorazione,Petit Giles,45.617119,7.357827,007021,Cogne,Frazione Gimillan,118,11012,,,,,,
 n7742125354,biblioteca,istruzione,,45.609043,7.356048,007021,Cogne,,,,,,,,,
+w129850769,castello,cultura,Casa Forte Di Tarambel,45.62344,7.332875,007021,Cogne,,,,,,,,,Q29617
 w130032324,centro sportivo,tempo libero,"Palestra Comunale ""Vincenzo Perruchon""",45.611012,7.35427,007021,Cogne,,,,,,,,,
 n7742125444,centro sportivo,tempo libero,Palestra arrampicata indoor,45.611022,7.354053,007021,Cogne,,,,,,,,,
 n1842637099,cinema,tempo libero,Grivola,45.608392,7.355312,007021,Cogne,,,,,,,,,
 n3559296810,distributore carburante,servizi,IP,45.61808,7.338229,007021,Cogne,,,,,https://www.gruppoapi.com/ricerca-stazioni-servizio/station/42087,,Notre Maison di Irma Angelo Stefania e Andrea Celesia S.N.C.,IP,
 n3696773505,farmacia,salute,Farmacia di Cogne delle Dott.sse Frisone & Ruffier,45.608254,7.35591,007021,Cogne,Rue Bourgeois,40,,,,+39 0165 74401,Di Cogne Dr.Sse Frisone - Ruffier S.N.C.,,
 n7742125356,frutta e verdura,spesa,Frutta e Verdura Carlo Guichardaz,45.60807,7.35705,007021,Cogne,Rue Mines de Cogne,6,,"Mo-Sa 09:00-12:30,16:00-19:00; Su,PH 09:00-12:30",,,,,
+n13302686205,galleria d'arte,cultura,,45.608495,7.359996,007021,Cogne,,,,,,,,,
+n7742091669,galleria d'arte,cultura,Mostra permanente del Pizzo al Tombolo - I Merletti di Cogne,45.609832,7.355609,007021,Cogne,Via Dottor Grappein,50,,,,,,,
 n14087899219,gelateria,ristorazione,Al bacio,45.60854,7.354511,007021,Cogne,,,,,,,,,
 n7742091657,gelateria,ristorazione,Edelweiss,45.609024,7.354315,007021,Cogne,,,,,,,,,
 n8960351017,gelateria,ristorazione,Gelateria Artigianale dolce natura,45.594334,7.390552,007021,Cogne,Frazione Lillaz,68,,,,,,,
@@ -1155,7 +1255,15 @@ w1453924511,luogo di culto,servizi,Chiesetta di San Giacomo,45.598354,7.407564,0
 w130003462,luogo di culto,servizi,Sant'Orso,45.607226,7.358295,007021,Cogne,,,,,,,,,
 n2400501831,luogo di culto,servizi,Sant'Orso in Cogne,45.593444,7.390503,007021,Cogne,,,,,,,,,
 n6645860944,macelleria,spesa,Macelleria Marco,45.609482,7.355254,007021,Cogne,,,,,,,,,
+n2400502062,monumento,cultura,,45.608008,7.362139,007021,Cogne,,,,,,,,,
 n13468874227,municipio,servizi,Municipio di Cogne,45.608142,7.355891,007021,Cogne,,,,,,,,,Q134626146
+w130037453,museo,cultura,,45.610886,7.363202,007021,Cogne,,,,,,,,,
+w130037601,museo,cultura,,45.610698,7.362678,007021,Cogne,,,,,,,,,
+w130037612,museo,cultura,,45.61055,7.362287,007021,Cogne,,,,,,,,,
+n843940291,museo,cultura,Centro Visitatori Parco Nationale Gran Paradiso,45.610661,7.362327,007021,Cogne,,,,,,,,,
+n843940157,museo,cultura,Centro di Educatione Ambientale,45.610951,7.362588,007021,Cogne,,,,,,,,,
+n7664050089,museo,cultura,Maison de Cogne Gérard Dayné,45.607009,7.358643,007021,Cogne,,,,"Tu-Su 10:00-12:30,14:00-18:00",,,,,Q55354259
+n843940203,museo,cultura,Museo Minerario Regio Gran Paradiso,45.610731,7.362504,007021,Cogne,,,,,,,,,
 n7742125439,palestra,tempo libero,Sala pesi,45.610869,7.354182,007021,Cogne,,,,,,,,,
 w423200779,parco,tempo libero,,45.607856,7.355511,007021,Cogne,,,,,,,,,
 n843888428,parco,tempo libero,Parco Geologico,45.593945,7.39236,007021,Cogne,,,,24/7,,,,,
@@ -1244,6 +1352,7 @@ n14028592062,bike sharing,trasporti,,45.81575,6.960729,007022,Courmayeur,,,,,,,C
 n4942386023,bike sharing,trasporti,Club Des Sports Val Ferret,45.831197,6.986078,007022,Courmayeur,Plampincieux,,,,https://www.courmayeurmontblanc.it/en/services/rentals/club-des-sports-courmayeur-val-ferret/,,,,
 n13027432385,bike sharing,trasporti,CourmaeBike,45.791623,6.971508,007022,Courmayeur,,,,,,,,,
 n9900139818,bike sharing,trasporti,Courmaebike,45.790565,6.973922,007022,Courmayeur,,,,,,,Courmaebike.it,,
+n1497776389,castello,cultura,Ex Ricovero Magg. Sonza,45.763415,6.870377,007022,Courmayeur,,,,,,,,,Q67772746
 w184979418,centro sportivo,tempo libero,Courmayeur Forum Sport Center,45.794256,6.96416,007022,Courmayeur,,,,,,,,,
 w184979487,centro sportivo,tempo libero,Courmayeur Forum Sport Center,45.793794,6.964366,007022,Courmayeur,,,,,,,,,
 n12921922098,centro sportivo,tempo libero,Royal Driving Experience,45.812871,6.959246,007022,Courmayeur,,,,,,,,,
@@ -1263,6 +1372,10 @@ w160843200,luogo di culto,servizi,Chiesa di San Pantaleone,45.791558,6.972739,00
 w161482846,luogo di culto,servizi,Chiesa di Santa Margherita,45.815421,6.958771,007022,Courmayeur,,,,,,,,,Q118315379
 w148214318,luogo di culto,servizi,Notre-Dame de la Guérison,45.813515,6.947862,007022,Courmayeur,Strada per la Val Veny,,11013,,https://www.lovevda.it/it/banca-dati/8/chiese-e-santuari/courmayeur/santuario-di-notre-dame-de-guerison/931,+39 0165 869085,,,Q3344681
 w160975022,municipio,servizi,Municipio di Courmayeur,45.793051,6.972171,007022,Courmayeur,,,,,,,,,Q134623216
+n1867921057,museo,cultura,,45.752522,6.816237,007022,Courmayeur,,,,Jun 25-Sep 15,,,,,
+w148176314,museo,cultura,,45.829083,6.950385,007022,Courmayeur,,,,,,,,,
+n847131934,museo,cultura,Mostra dei cristalli,45.845843,6.931613,007022,Courmayeur,,,,,,,,,
+n3696653187,museo,cultura,Museo Alpino Duca degli Abruzzi,45.79183,6.972587,007022,Courmayeur,Strada del Villair,2,11013,"May, Jun, Sep, Oct, Nov: Tu-Su 08:30-12:30,16:00-18:30; Mo off; Jul 1-Aug 31: Mo-Su 08:30-12:30,16:00-19:00; Dec 1-Apr 30: Mo 16:00-19:00; Tu-Su 08:30-13:00,16:00-19:00",https://www.guidecourmayeur.com/,+39 0165 842064,,,Q55354262
 n14006195192,panificio,spesa,Pan Per Focaccia,45.79078,6.973378,007022,Courmayeur,,,,,,,,,
 w327789492,parco,tempo libero,,45.79171,6.971097,007022,Courmayeur,,,,,,,,,
 w813827648,parco,tempo libero,Parco Bollino,45.794561,6.972025,007022,Courmayeur,,,,,,,,,
@@ -1337,6 +1450,7 @@ n2538299307,bar,ristorazione,Mon Bijou Lounge Bar Ristoburger,45.60304,7.766895,
 n14007268054,bar caffetteria,ristorazione,,45.598409,7.757852,007023,Donnas,,,,,,,,,
 n3773602160,bar caffetteria,ristorazione,Caffè Comola,45.602942,7.766248,007023,Donnas,,,,,,,,,
 w246847034,biblioteca,istruzione,Biblioteca di Donnas,45.603284,7.766689,007023,Donnas,,,,,https://biblio.regione.vda.it/biblioteche-sbv/Donnas/,,,,Q113687392
+w312326076,castello,cultura,Torre di Pramotton,45.586374,7.790245,007023,Donnas,,,,,,,,,Q3995597
 w164671769,centro sportivo,tempo libero,,45.599176,7.78213,007023,Donnas,,,,,,,,,
 n1762885344,centro sportivo,tempo libero,Stadio Crestella,45.599097,7.78191,007023,Donnas,,,,,,,,,
 n4010771382,distributore carburante,servizi,Eni,45.601754,7.785634,007023,Donnas,Via Roma,189,11020,,,,Enjoy Wash S.A.S. di Sarteur Bagnod Elvis,Eni,
@@ -1353,7 +1467,9 @@ n4736470053,luogo di culto,servizi,Chiesa della Natività di Maria Vergine,45.59
 n3776921107,luogo di culto,servizi,Chiesa di San Pietro in Vincoli,45.603539,7.770556,007023,Donnas,,,,,,,,,Q116215022
 w458340304,luogo di culto,servizi,Sposalizio di Maria Vergine,45.609062,7.772173,007023,Donnas,,,,,,,,,
 n3776921109,macelleria,spesa,Macelleria Nicco,45.603616,7.768094,007023,Donnas,,,,,,,,,
+n1756537985,monumento,cultura,Maison Henrielli,45.603593,7.76467,007023,Donnas,,,,,,,,,
 n2538299073,municipio,servizi,Municipio di Donnas,45.603462,7.767473,007023,Donnas,Viale Selve,10,11020,Mo-Fr 08:30-12:00; Th 14:30-16:30,https://www.comune.donnas.ao.it/,+39 0125 804728,,,Q134626138
+n9241324437,museo,cultura,Museo della vite e del vino,45.603197,7.7672,007023,Donnas,,9,11020,,https://www.lovevda.it/it/banca-dati/8/musei/donnas/museo-della-vite-e-del-vino/1279,+39 0125 804728,,,
 n1761381053,ospedale,salute,Poliambulatorio di Donnas,45.603387,7.773594,007023,Donnas,Via Roma,,,,,,,,
 n3675468745,panificio,spesa,Le bontà del forno,45.60299,7.773781,007023,Donnas,,,,,,,,,
 n2538244176,parco giochi,tempo libero,,45.613365,7.761471,007023,Donnas,,,,,,,,,
@@ -1377,10 +1493,12 @@ n11431883803,bar,ristorazione,,45.843425,7.287302,007024,Doues,,,,,,,,,
 w865439239,luogo di culto,servizi,Cappella di Chatellair,45.827216,7.310461,007024,Doues,,,,,,,,,
 w498819123,luogo di culto,servizi,Chiesa di San Biagio,45.818626,7.306734,007024,Doues,,,,,,,,,Q87978098
 w230163480,luogo di culto,servizi,Notre Dame de la Neige,45.847136,7.287872,007024,Doues,,,,,,,,,
+n5003023022,monumento,cultura,Monumento ai caduti,45.818845,7.306318,007024,Doues,,,,,,,,,
 n13468881131,municipio,servizi,Municipio di Doues,45.818685,7.306443,007024,Doues,,,,,,,,,Q134623230
 w1067514898,parco giochi,tempo libero,,45.817897,7.306166,007024,Doues,,,,,,,,,
 n6584767627,ristorante,ristorazione,Le Relais de la Grandze,45.818657,7.305066,007024,Doues,La Cretaz,27,11010,,,,,,
 n5025738781,ufficio postale,servizi,,45.818686,7.306359,007024,Doues,,,,,,,,,
+n1483467439,area archeologica,cultura,Tumulo età del ferro,45.728726,7.705215,007025,Emarèse,,,,,,,,,
 n8426596584,bancomat,servizi,,45.724691,7.700426,007025,Emarèse,,,,24/7,,,Poste Italiane,,
 n3860816148,luogo di culto,servizi,,45.724558,7.690423,007025,Emarèse,,,,,,,,,
 n3860952161,luogo di culto,servizi,,45.724905,7.699697,007025,Emarèse,,,,,,,,,
@@ -1434,6 +1552,7 @@ n13785287448,autostazione,trasporti,,45.733632,7.502996,007027,Fénis,,,,,,,,,
 n9458217664,bancomat,servizi,,45.737409,7.490279,007027,Fénis,,,,,,,,,
 n2818059694,bar,ristorazione,,45.738819,7.490579,007027,Fénis,,,,,,,,,
 n9458226944,bar caffetteria,ristorazione,Bar Fenis,45.735908,7.494646,007027,Fénis,25,,,,,,,,
+r11976193,castello,cultura,Castello di Fénis,45.736936,7.488912,007027,Fénis,"Strada comunale ""Delle Piane""",,11020,Tu-Su 10:00-13:00,https://www.lovevda.it/it/banca-dati/8/castelli-e-torri/fenis/castello-di-fenis/979,+39 0165 764263,,,Q607126
 n10230965814,frutta e verdura,spesa,Au potager de grand-mère,45.741525,7.493535,007027,Fénis,Les Crêtes,11,11020,,https://www.facebook.com/AuPotagerNicoletta/,+393391797608,,,
 n13050920747,gelateria,ristorazione,Baron Goloso,45.736904,7.490871,007027,Fénis,,,,,,,,,
 n3405404185,luogo di culto,servizi,Cappella della Cerise (San Bernardo di Mentone),45.716691,7.499603,007027,Fénis,,,,,,,,,
@@ -1449,7 +1568,9 @@ n2129572615,luogo di culto,servizi,"Chiesa parrocchiale di ""San Maurizio""",45.
 n1665850617,luogo di culto,servizi,Eremo Di Saint Julien,45.720237,7.495652,007027,Fénis,,,,,,,,,Q107249676
 w169450625,luogo di culto,servizi,Santa Lucia,45.734038,7.482277,007027,Fénis,,,,,,,,,
 n9458226628,macelleria,spesa,Macelleria salumeria - Racchio,45.734648,7.49549,007027,Fénis,5,,,,,+39 0165 764104,,,
+n3697131633,monumento,cultura,,45.620238,7.476095,007027,Fénis,,,,,,,,,
 w165089860,municipio,servizi,Municipio Fenis,45.736138,7.494303,007027,Fénis,,,,,,,,,Q134623217
+w151275029,museo,cultura,Museo dell'Artigianato Valdostano di tradizione,45.737769,7.487494,007027,Fénis,,,,"Apr 01-Jun 30: Tu-Su 10:00-12:30,13:30-17:00; Jul 01-Aug 31: Tu-Su 10:00-18:00; Sep 01-Oct 31: Tu-Su 10:00-12:30,13:30-17:00; Mo off; Jan 01 off; Dec 25 off",https://www.lartisana.vda.it/,+39 0165 763912,,,Q3329813
 n11013727537,panificio,spesa,La Bottega,45.732354,7.507667,007027,Fénis,,,,Tu-Fr 09:00-14:00; Sa 10:00-12:00,,,,,
 w170869683,parco,tempo libero,"Area Ricreazionale ""Tzanti de Bouva""",45.739292,7.490737,007027,Fénis,,,,,,,,,
 w333042188,parco giochi,tempo libero,,45.73945,7.49037,007027,Fénis,,,,,,,,,
@@ -1486,6 +1607,7 @@ w348335280,luogo di culto,servizi,Cappella di San Rocco,45.647494,7.859948,00702
 w348237714,luogo di culto,servizi,Chiesa di Sant'Antonio Abate,45.648128,7.859163,007028,Fontainemore,,,,,,,,,Q111132479
 n1512654251,luogo di culto,servizi,Santa Maria Maddalena,45.6488,7.845537,007028,Fontainemore,,,,,,,,,
 n13468865754,municipio,servizi,Municipio di Fontainemore,45.648948,7.860908,007028,Fontainemore,,,,,,,,,Q134623235
+n4075439758,museo,cultura,Ecomuseo della Media Montagna,45.64432,7.872872,007028,Fontainemore,,,,,,,,,Q72681105
 w348237656,parco,tempo libero,,45.645778,7.858473,007028,Fontainemore,,,,,,,,,
 n4048645794,parco giochi,tempo libero,,45.649401,7.860322,007028,Fontainemore,,,,,,,,,
 n13097061821,parco giochi,tempo libero,,45.645921,7.858773,007028,Fontainemore,,,,,,,,,
@@ -1536,6 +1658,7 @@ w912539720,luogo di culto,servizi,,45.767111,7.301929,007030,Gignod,,,,,,,,,
 w146634414,luogo di culto,servizi,Chiesa Sant'Ilario di Gignod,45.781782,7.297417,007030,Gignod,,,,,,,,,Q112035023
 w147028018,luogo di culto,servizi,Chiesa del Planet,45.770416,7.294203,007030,Gignod,,,,,,,,,
 n4193598892,luogo di culto,servizi,"Grotta ""Je te salue""",45.787393,7.277404,007030,Gignod,,,,,,,,,
+n13851791084,monumento,cultura,Monumento Alpini,45.779064,7.296416,007030,Gignod,,,,,,,,,
 n13468888251,municipio,servizi,Municipio di Gignod,45.778234,7.296187,007030,Gignod,,,11010,,,,,,Q134626144
 w292171372,parco giochi,tempo libero,Area feste del Comune di Gignod,45.780122,7.298203,007030,Gignod,,,,,,,,,
 n11350982873,ricarica auto elettriche,servizi,,45.77843,7.251494,007030,Gignod,,,,,https://www.repower.com/dina/,,Repower,,
@@ -1554,6 +1677,7 @@ w161821213,banca,servizi,Banca di Credito Cooperativo Valdostana,45.721287,7.292
 n3820274498,bar,ristorazione,Prestige Gressan,45.721622,7.291862,007031,Gressan,Frazione Taxel,22,11020,,,,,,
 n14002731997,bar caffetteria,ristorazione,Jungle ristobar,45.72847,7.308963,007031,Gressan,Regione Tzamberlet,3,11100,Mo-Fr 07:00-20:00; Sa 07:00-13:00; Su off,,388 757 0958,,,
 n14006399501,biblioteca,istruzione,Biblioteca Comunale,45.719983,7.285698,007031,Gressan,,,,,,0165 250946,,,
+n1737747920,castello,cultura,Tour de Villa,45.714668,7.282965,007031,Gressan,,,,,,,,,Q3662928
 w246249296,centro sportivo,tempo libero,"Area Verde ""LES ILES"" di Gressan",45.726699,7.289909,007031,Gressan,,,,,,,,,
 n3808053346,centro sportivo,tempo libero,Bel Air,45.726198,7.29439,007031,Gressan,,,,,,,,,
 n14003105801,centro sportivo,tempo libero,Palestra arrampicata boulder,45.727097,7.29169,007031,Gressan,,,,24/7,,,,,
@@ -1615,6 +1739,7 @@ w342991393,luogo di culto,servizi,Oratorio della Madonna delle Nevi di Oagre,45.
 w154266772,luogo di culto,servizi,Oratorio di Sant'Anna,45.853296,7.80462,007032,Gressoney-La-Trinité,,,,,,,,,Q118315452
 n11172012893,mercato,spesa,Mercato della domenica periodo estivo,45.832162,7.822533,007032,Gressoney-La-Trinité,,,,Su 07:00+,,,,,
 n13468643681,municipio,servizi,Municipio di Gressoney-La-Trinité,45.827236,7.823041,007032,Gressoney-La-Trinité,,,,,,,,,Q134623241
+w60359980,museo,cultura,Walser Ecomuseum,45.827084,7.8231,007032,Gressoney-La-Trinité,,,,,,,,,Q78193061
 n9929895805,ospedale,salute,Ambulatorio Medico,45.827419,7.821988,007032,Gressoney-La-Trinité,,,,,,,Medico della Mutua,,
 n4194932185,parco giochi,tempo libero,,45.827614,7.822401,007032,Gressoney-La-Trinité,,,,,,,,,
 n4200378253,parco giochi,tempo libero,,45.857362,7.813565,007032,Gressoney-La-Trinité,,,,,,,,,
@@ -1653,6 +1778,7 @@ n1352505406,bar caffetteria,ristorazione,Lyskamm,45.779471,7.824854,007033,Gress
 n3668533535,bar caffetteria,ristorazione,Pinter Bar,45.778027,7.825241,007033,Gressoney-Saint-Jean,,,,,,,,,
 n4172946250,bar caffetteria,ristorazione,Steina Stube,45.749726,7.843776,007033,Gressoney-Saint-Jean,,1a,,,,,,,
 n13005822205,bike sharing,trasporti,Bergland,45.772276,7.829173,007033,Gressoney-Saint-Jean,,,,,,,,,
+w338168700,castello,cultura,Castel Savoia / Château Savoie,45.76408,7.826685,007033,Gressoney-Saint-Jean,Strada Castello Savoia,1,11025,"Oct-Mar Tu-Su 10:00-13:00, 14:00-17:00; Apr-Sep Tu-Su 09:00-19:00; Dec 25 off; Jan 01 off || Jul-Aug Mo 09:00-19:00 ""aperto i lunedì di luglio e agosto""",https://www.lovevda.it/it/banca-dati/8/castelli-e-torri/gressoney-saint-jean/castello-savoia/873,+39 0125 355396,,,Q112485
 w120728429,centro sportivo,tempo libero,"Centro sportivo ""Gressoney Sport Haus""",45.766468,7.835689,007033,Gressoney-Saint-Jean,,,,,,,,,
 n4176814727,distributore carburante,servizi,Europam,45.76796,7.834226,007033,Gressoney-Saint-Jean,,,,,,,Casagrande di Casagrande Giuseppe & C. S.N.C.,Europam,
 n1192747300,farmacia,salute,Farmacia Monte Rosa,45.780886,7.825103,007033,Gressoney-Saint-Jean,Piazza Luigi Beck Peccoz,5,,,,+39 0125 355144,Monte Rosa,,
@@ -1673,7 +1799,9 @@ w833181853,luogo di culto,servizi,Chiesa di San Nicola,45.812296,7.824489,007033
 w120676742,luogo di culto,servizi,Chiesa parrocchiale di San Giovanni Battista,45.779124,7.825411,007033,Gressoney-Saint-Jean,,,,,,,,,Q16540169
 n2970394735,macelleria,spesa,Macelleria Metzk,45.77944,7.823519,007033,Gressoney-Saint-Jean,,,,,,,,,
 n11173970513,mercato,spesa,Mercato di Gressoney-Saint-Jean,45.779992,7.825562,007033,Gressoney-Saint-Jean,,,,Jul 01-Aug 31 Th 08:00-14:00,,,,,
+n4193632336,monumento,cultura,,45.808577,7.823788,007033,Gressoney-Saint-Jean,,,,,,,,,
 w120676640,municipio,servizi,Municipio di Gressoney-Saint-Jean,45.777016,7.827549,007033,Gressoney-Saint-Jean,,,,,,,,,Q108107243
+n2893773298,museo,cultura,Alpenfaunamuseum,45.775594,7.827056,007033,Gressoney-Saint-Jean,Predeloasch,9,11025,,https://www.regione.vda.it/cultura/mostre_musei/musei/museo_beck_peccoz/default_i.asp,,,,Q543175
 n1352505277,panificio,spesa,Pasticceria Gran Bar Follis Dario,45.779004,7.824057,007033,Gressoney-Saint-Jean,,,,,,,,,
 w120676734,parco,tempo libero,,45.779026,7.825143,007033,Gressoney-Saint-Jean,,,,,,,,,
 w120724445,parco,tempo libero,,45.776802,7.822309,007033,Gressoney-Saint-Jean,,,,,,,,,
@@ -1737,14 +1865,19 @@ n4726224755,scuola,istruzione,,45.612265,7.737279,007034,Hône,,,,,,,,,
 n4726119142,supermercato,spesa,,45.612085,7.736652,007034,Hône,,,,,,,,,
 n4727916589,supermercato,spesa,,45.615261,7.739535,007034,Hône,,,,,,,,,
 n1828230567,alimentari,spesa,La Bottega del Paese,45.692065,7.183562,007035,Introd,Localita Norat,65,,"Mo-Sa 07:00-12:30; Tu-Sa 17:00-19:30; Su 08:00-14:00, 16:00-18:00",,,,,
+n9174680334,area archeologica,cultura,Necropoli di Champotard,45.701445,7.188012,007035,Introd,,,,,,,,,
 n7142328548,bancomat,servizi,,45.691396,7.187194,007035,Introd,,,,,,,Poste Italiane,,
 w133981493,bar caffetteria,ristorazione,,45.684005,7.152722,007035,Introd,,,,,,,,,
 n13311536394,bar caffetteria,ristorazione,La Bottega del Paese,45.692097,7.183744,007035,Introd,,,,"Mo-Sa 07:00-14:00; Tu 17:00-22:30; We-Sa 17:00-21:30; Su 08:00-14:00, 16:00-19:00",,,,,
 n13340782839,bar caffetteria,ristorazione,Maison Argentier,45.694063,7.178678,007035,Introd,,,,,,+39 0165 1827267,,,
 n7142768698,biblioteca,istruzione,Biblioteca Comunale Introd,45.691665,7.187504,007035,Introd,,,,,,,,,
+w194247919,castello,cultura,Castello di Introd,45.691315,7.186252,007035,Introd,,,,,https://www.lovevda.it/it/banca-dati/8/castelli-e-torri/introd/castello-di-introd/895,+39 0165 75301,,,Q3662635
 n5851837351,distributore carburante,servizi,,45.693075,7.181227,007035,Introd,,,,,,,Ip Services S.R.L.,Api-Ip,
 n3338218478,luogo di culto,servizi,,45.671049,7.171487,007035,Introd,,,,,,,,,
+n3629241798,monumento,cultura,Monumento ai cavalieri di Vittorio Veneto,45.69139,7.187471,007035,Introd,,,,,,,,,
 n1982616990,municipio,servizi,Munificio di Aymavilles,45.691506,7.187298,007035,Introd,Loc. Plan d'Introd,2,11010,,,,,,Q134623223
+n947041748,museo,cultura,Maison Bruil di Introd,45.694396,7.179441,007035,Introd,,,,,,,,,
+w133981461,museo,cultura,Museo Papa Giovanni Paolo II,45.683225,7.152947,007035,Introd,,,,,,,,,
 r11106479,parco,tempo libero,Parco del Castello di Introd,45.691246,7.186212,007035,Introd,,,,,,,,,
 n13310872604,parco giochi,tempo libero,,45.692616,7.179694,007035,Introd,,,,,,,,,
 w344518611,parco giochi,tempo libero,,45.69125,7.187307,007035,Introd,,,,,,,,,
@@ -1789,6 +1922,8 @@ n4539695439,asilo,istruzione,École Maternelle,45.654019,7.686611,007037,Issogne
 n4524798044,banca,servizi,,45.653936,7.684698,007037,Issogne,,,,,,,Intesa-San Paolo,,
 n2833978763,bar,ristorazione,Bar Castello,45.653989,7.685405,007037,Issogne,,,,,,,,,
 n4524798035,bar caffetteria,ristorazione,,45.654183,7.684731,007037,Issogne,,,,,,,,,
+n1316237658,castello,cultura,Castello di Issogne,45.654424,7.685492,007037,Issogne,Strada Regionale 4 Issogne,,11020,"Oct-Mar Tu-Su 10:00-13:00, 14:00-17:00; Apr-Sep Tu-Su 09:00-19:00; Dec 25 off; Jan 01 off || Jul-Aug Mo 09:00-19:00 ""aperto i lunedì di luglio e agosto""",https://www.lovevda.it/it/banca-dati/8/castelli-e-torri/issogne/castello-di-issogne/980,+39 0125 929373,,,Q1147746
+n4539695689,castello,cultura,Torre La Colombiere,45.654484,7.687947,007037,Issogne,,,,,,,,,Q67772158
 w455498505,centro sportivo,tempo libero,,45.656896,7.684795,007037,Issogne,,,,,,,,,
 n1316268747,luogo di culto,servizi,Cappella Notre Dame des Neiges,45.648403,7.645464,007037,Issogne,,,,,,,,,
 n1994084609,luogo di culto,servizi,Cappella di Saint Solutor,45.665182,7.676486,007037,Issogne,,,,,,,,,Q108285829
@@ -1806,9 +1941,22 @@ w578632729,luogo di culto,servizi,Oratorio di Sainte-Barbe,45.708519,7.26296,007
 w695560317,luogo di culto,servizi,Saint-Georges,45.713005,7.26326,007038,Jovençan,,,,,,,,,
 w161700221,luogo di culto,servizi,Sant’Orso (Jovençan),45.713563,7.274893,007038,Jovençan,adams,,,,,,,,
 n2900610797,municipio,servizi,Municipio di Jovençan,45.713975,7.274947,007038,Jovençan,,,,,,,,,Q134623222
+n2900583662,museo,cultura,Maison des anciens remèdes,45.713798,7.275081,007038,Jovençan,Hameau Les Adam,29,11020,"Sa-Su 15:00-19:00; Mo-Fr ""by appointment""",https://www.anciensremedesjovencan.it/,+39 333 358 98 63,,,Q3784231
 n2969252146,ristorante,ristorazione,Avalon,45.717861,7.276031,007038,Jovençan,,,,Th-Tu 19:00-24:00,https://pizzeria-avalon.it/,,,,
 n13110815769,ristorante,ristorazione,La Gabella,45.714933,7.274271,007038,Jovençan,,,,,https://www.lesplaisirsdantan.com/restaurant/,,,,
 n14006401902,scuola,istruzione,Scuola Elementare,45.714652,7.2743,007038,Jovençan,,,,,,,,,
+n1841073124,area archeologica,cultura,Capanna 12,45.814407,7.641424,007039,La Magdeleine,,,,,,,,,
+n1841073125,area archeologica,cultura,Capanna 13,45.814457,7.641446,007039,La Magdeleine,,,,,,,,,
+n1841073126,area archeologica,cultura,Capanna 14,45.814472,7.641406,007039,La Magdeleine,,,,,,,,,
+n1841073127,area archeologica,cultura,Capanna 21,45.814505,7.641274,007039,La Magdeleine,,,,,,,,,
+n1841073128,area archeologica,cultura,Capanna 22,45.814514,7.641269,007039,La Magdeleine,,,,,,,,,
+n1841073129,area archeologica,cultura,Capanna 23,45.814692,7.641094,007039,La Magdeleine,,,,,,,,,
+n1841073130,area archeologica,cultura,Capanna 24,45.814717,7.641054,007039,La Magdeleine,,,,,,,,,
+n1841073131,area archeologica,cultura,Capanna 6,45.814332,7.64144,007039,La Magdeleine,,,,,,,,,
+n1841073132,area archeologica,cultura,Capanne 1 2,45.814278,7.641315,007039,La Magdeleine,,,,,,,,,
+n1841073133,area archeologica,cultura,Capanne 10 11,45.81437,7.641412,007039,La Magdeleine,,,,,,,,,
+n1841073134,area archeologica,cultura,Capanne 15 16 17,45.814465,7.641324,007039,La Magdeleine,,,,,,,,,
+n1277255961,area archeologica,cultura,Villaggio Età del Ferro Tantané,45.814503,7.641337,007039,La Magdeleine,,,,,,,,,
 n7055369992,bancomat,servizi,,45.81078,7.619026,007039,La Magdeleine,,,,24/7,,,Poste Italiane,,
 w296453475,gelateria,ristorazione,,45.820115,7.604687,007039,La Magdeleine,,,,"""Winter off""",,,,,
 w169354384,luogo di culto,servizi,Cappella di Messelod,45.810498,7.613874,007039,La Magdeleine,,,,,,,,,
@@ -1818,9 +1966,14 @@ w169341058,municipio,servizi,Municipio di La Magdeleine,45.810822,7.619087,00703
 n13144754643,ricarica auto elettriche,servizi,punto ricarica ebike,45.808839,7.619358,007039,La Magdeleine,,,,,,,,ebike,
 n3711878536,alimentari,spesa,,45.745769,7.071181,007040,La Salle,,,,"Mo-Tu, Th-Sa 09:00-12:30, 15:30-19:30; Su 08:30-12:30",,,,,
 n3712040261,alimentari,spesa,Crai,45.744314,7.061822,007040,La Salle,,,,,,,,,
+w1443013031,area archeologica,cultura,,45.774319,7.1063,007040,La Salle,,,,,,,,,
+w1443013032,area archeologica,cultura,,45.774569,7.106515,007040,La Salle,,,,,,,,,
+w1443013033,area archeologica,cultura,,45.774612,7.106556,007040,La Salle,,,,,,,,,
+n13240754993,area archeologica,cultura,Villaggio Età del Ferro Punta Fetita,45.774443,7.106463,007040,La Salle,,,,,,,,,
 n3712040259,banca,servizi,,45.744082,7.061751,007040,La Salle,,,,,,,Banche Credito Cooperativo,,
 n4665152496,bar,ristorazione,La Tavernetta,45.745481,7.071417,007040,La Salle,,,,,,,,,
 n11844559456,biblioteca,istruzione,"Biblioteca comunale e Casa museo ""Maison Plassier""",45.745645,7.071938,007040,La Salle,,,,Mo-Fr 14:30-17:30; Tu 09:00-13:00; We 14:30-18:30,,,,,Q124707505
+w194247921,castello,cultura,Castello di Chatelard,45.756262,7.060769,007040,La Salle,,,,,,,,,Q691192
 n5851841544,distributore carburante,servizi,Europam,45.724236,7.096385,007040,La Salle,,,,,,,Europam S.p.A.,Europam,
 n3711880756,farmacia,salute,Farmacia S. Vittoria,45.746175,7.069354,007040,La Salle,Via Corrado Gex,14,,,,+39 0165 861945,Farmacia S. Vittoria,,
 n12063084996,gelateria,ristorazione,,45.745533,7.070869,007040,La Salle,,,,,,,,,
@@ -1834,6 +1987,7 @@ n12063084994,macelleria,spesa,,45.746622,7.069033,007040,La Salle,,,,,,,,,
 w148853678,municipio,servizi,,45.74704,7.072605,007040,La Salle,Via Col Serena,11,11015,,,,,,
 w148853681,municipio,servizi,"Comune di La Salle - Servizi demografici, Polizia Locale, Tributi",45.746966,7.072818,007040,La Salle,Via Col Serena,13,11015,,,,,,
 w148853663,municipio,servizi,"Comune di La Salle – Segreteria, Ufficio tecnico",45.746946,7.072537,007040,La Salle,Via Col Serena,9,11015,,https://www.comune.lasalle.ao.it/,+390165861908,,,
+w1552251048,museo,cultura,Museo regionale di scienze naturali della Valle d'Aosta,45.748254,7.058454,007040,La Salle,,,,,,,,,
 n12063045575,parco giochi,tempo libero,,45.747324,7.072457,007040,La Salle,,,,,,,,,
 n13112464053,ricarica auto elettriche,servizi,punto ricarica ebike,45.745842,7.070961,007040,La Salle,,,,,,,,ebike,
 n13112483932,ricarica auto elettriche,servizi,punto ricarica ebike,45.778489,7.080336,007040,La Salle,,,,,,,,ebike,
@@ -1850,6 +2004,9 @@ n1640413043,stazione ferroviaria,trasporti,La Salle,45.744607,7.062135,007040,La
 n6917519035,ufficio postale,servizi,Poste Italiane,45.746967,7.072505,007040,La Salle,Via Col Serena,7,11015,"Mo-Fr 08:20-13:45; Sa 08:20-12:45; Su, PH off",,+39 0165 861121,Poste Italiane,Poste Italiane,
 n9922779848,alimentari,spesa,compro qui,45.718701,6.947403,007041,La Thuile,,,,"Mo-Su 08:00-12:30, 16:00-19:30",,,,,
 n9532495709,ambulatorio,salute,Centro Traumatologico,45.713568,6.947799,007041,La Thuile,,,,,,,,,
+w370348566,area archeologica,cultura,Cromlech du Petit-Saint-Bernard,45.680428,6.883927,007041,La Thuile,,,,,,,,,Q3003706
+n1497260999,area archeologica,cultura,Mansio Romana,45.681738,6.884692,007041,La Thuile,,,,,,,,,Q130609843
+n13467936262,area archeologica,cultura,Mansio Romana,45.681738,6.884692,007041,La Thuile,,,,,,,,,Q130609843
 n5873790585,bancomat,servizi,,45.716668,6.948933,007041,La Thuile,,,,,,,UniCredit,,
 n8431263685,bancomat,servizi,,45.71828,6.947639,007041,La Thuile,,,,24/7,,,Poste Italiane,Postamat,
 n3398012735,bar,ristorazione,La Brasserie du Bathieu,45.716642,6.948939,007041,La Thuile,,,,,,,,,
@@ -1858,11 +2015,15 @@ n3398012740,bar caffetteria,ristorazione,Brasserie La Lisse,45.713519,6.950861,0
 n3398012736,bar caffetteria,ristorazione,Chocolat,45.716393,6.948067,007041,La Thuile,Entrèves,2,11016,"Mo-Su 08:00-13:00,15:00-20:00",https://www.chocolat-collomb.it/,,,,
 w153399267,bar caffetteria,ristorazione,Konvers Music Cafe,45.71279,6.951444,007041,La Thuile,,,,,,,,,
 n662933230,biblioteca,istruzione,,45.717891,6.948301,007041,La Thuile,,,,,,,,,
+n1495164462,castello,cultura,Fortificazioni del Colle della Croce,45.717842,6.98298,007041,La Thuile,,,,,,,,,Q90831881
+n3749412615,castello,cultura,Fortificazioni di La Thuile,45.720791,6.983068,007041,La Thuile,,,,,,,,,Q69555887
+w136277948,castello,cultura,Ricovero Capitano Sandino,45.716963,6.970962,007041,La Thuile,,,,,,,,,Q67772772
 w153360855,cinema,tempo libero,Sala manifestazioni Arly,45.714046,6.950694,007041,La Thuile,,,,,,,,,
 n9922633840,distributore carburante,servizi,Europam,45.719368,6.947551,007041,La Thuile,,,11016,,,,Europam S.p.A.,Europam,
 n8939007226,farmacia,salute,Farmacia La Thuile,45.718342,6.947451,007041,La Thuile,Via Collomb,36,,,,+39 0165 884110,Farmacia La Thuile srl,,
 w152335072,luogo di culto,servizi,Chiesa parrocchiale di San Nicola,45.718553,6.948349,007041,La Thuile,,,,,,,,,Q118315532
 w152335095,municipio,servizi,Municipio di La Thuile,45.716858,6.949043,007041,La Thuile,,,,,,,,,Q134626156
+n3696692484,museo,cultura,Maison Musée Berton,45.71581,6.947857,007041,La Thuile,,52,11016,,,,,,
 n12825132617,parco giochi,tempo libero,,45.707683,6.956002,007041,La Thuile,,,,,,,,,
 n12825132618,parco giochi,tempo libero,,45.712508,6.950883,007041,La Thuile,,,,,,,,,
 w994919843,parco giochi,tempo libero,,45.71326,6.947023,007041,La Thuile,,,,,,,,,
@@ -1911,6 +2072,7 @@ n4031773101,luogo di culto,servizi,,45.631916,7.843861,007042,Lillianes,,,,,,,,,
 w349766272,luogo di culto,servizi,,45.623642,7.83829,007042,Lillianes,,,,,,,,,
 w401639486,luogo di culto,servizi,Cappella di Santa Margherita,45.627737,7.856208,007042,Lillianes,,,,,,,,,
 w348884911,luogo di culto,servizi,Chiesa parrocchiale di San Rocco,45.633065,7.843551,007042,Lillianes,,,,,,,,,Q56550483
+n4031773176,monumento,cultura,,45.633216,7.845219,007042,Lillianes,,,,,,,,,
 n13468862523,municipio,servizi,Municipio di Lillianes,45.632768,7.845096,007042,Lillianes,,,,,,,,,Q134623233
 w348884886,parco giochi,tempo libero,,45.634145,7.845894,007042,Lillianes,,,,,,,,,
 w401632808,piscina,tempo libero,,45.628839,7.84203,007042,Lillianes,,,,,,,,,
@@ -1920,9 +2082,13 @@ n5525725624,ristorante,ristorazione,L'étoile du Berger,45.621992,7.863014,00704
 n4033284425,scuola,istruzione,,45.634641,7.846777,007042,Lillianes,,,,,,,,,
 n4031773138,ufficio postale,servizi,,45.632655,7.844814,007042,Lillianes,,,,,,,,,
 n4033348997,vigili del fuoco,servizi,Vigili del Fuoco Volontari di Lillianes,45.633596,7.843559,007042,Lillianes,,,,,,,,,
+w685646175,area archeologica,cultura,Sarcofago romano e tratto di via delle Gallie,45.731353,7.666281,007043,Montjovet,,,,,,,,,
 n3854404720,bar,ristorazione,,45.705328,7.675082,007043,Montjovet,,,,,,,,,
 n4505985914,bar caffetteria,ristorazione,Au Bourg,45.721269,7.667521,007043,Montjovet,,,,,,,,,
 n3854403613,bar caffetteria,ristorazione,Big Bar,45.705894,7.675136,007043,Montjovet,,,,,,,,,
+w120556421,castello,cultura,,45.730234,7.671885,007043,Montjovet,,,,,,,,,Q3662565
+n1316506533,castello,cultura,Castello Chenal,45.730244,7.671904,007043,Montjovet,,,,,,,,,Q3662565
+w120556372,castello,cultura,Castello di Montjovet - Saint Germain,45.723805,7.67003,007043,Montjovet,,,,,,,,,Q3662852
 n2696303189,centro sportivo,tempo libero,Campo Tsan,45.728907,7.669996,007043,Montjovet,,,,,,,,,Q3541444
 n3856997299,distributore carburante,servizi,,45.708134,7.674049,007043,Montjovet,,,,,,,Svp Benz S.R.L.,,
 n8939077642,farmacia,salute,Farmacia Farmagorà Montjovet,45.702385,7.672995,007043,Montjovet,,8,,,,+39 0166 79598,Farmagora' Montjovet S.R.L.,,
@@ -1941,6 +2107,7 @@ n4505986618,luogo di culto,servizi,Chiesa di San Rocco,45.721472,7.66695,007043,
 n3859223788,luogo di culto,servizi,Saint Fabienne et Sebastienne,45.730043,7.677225,007043,Montjovet,,,,,,,,,
 n3854403620,luogo di culto,servizi,San Giovanni San Martino,45.691024,7.67094,007043,Montjovet,,,,,,,,,Q118315545
 w152178269,luogo di culto,servizi,Visitazione di Maria,45.720061,7.647496,007043,Montjovet,,,,,,,,,
+n1721034629,monumento,cultura,,45.706431,7.674774,007043,Montjovet,,,,,,,,,
 w159990530,municipio,servizi,Municipio di Montjovet,45.704223,7.674228,007043,Montjovet,,,,,,,,,Q134626143
 n3854652019,parco giochi,tempo libero,,45.704417,7.675294,007043,Montjovet,,,,,,,,,
 n3854652021,parco giochi,tempo libero,,45.704443,7.674816,007043,Montjovet,,,,,,,,,
@@ -1961,6 +2128,9 @@ n6743954558,bar caffetteria,ristorazione,Artari,45.757506,7.029724,007044,Morgex
 n845338777,bar caffetteria,ristorazione,Bar du Chalet,45.754077,7.047149,007044,Morgex,Strada la Ruine,5,11017,,,,,,
 n4655268889,bar caffetteria,ristorazione,Pasticceria Caffetteria Sablé,45.754465,7.041245,007044,Morgex,Rue du Mont Blanc,69,11017,,https://www.facebook.com/pasticceriasable/,+39 0165 809961,,,
 w43394310,biblioteca,istruzione,Biblioteca comprensoriale di Morgex,45.758394,7.037156,007044,Morgex,,,,,,,,,Q113687396
+n3749412616,castello,cultura,Fortificazioni,45.725673,6.987394,007044,Morgex,,,,,,,,,Q67772146
+n6503617451,castello,cultura,Fortificazioni,45.74833,7.000574,007044,Morgex,,,,,,,,,Q67772291
+n6503617452,castello,cultura,Fortificazioni,45.748302,7.000142,007044,Morgex,,,,,,,,,Q67772294
 w43394309,centro sportivo,tempo libero,,45.758168,7.038442,007044,Morgex,,,,,,,,,
 n227921952,distributore carburante,servizi,Agip,45.760042,7.030118,007044,Morgex,,,,,,,Moio Anne Marie,Eni,
 n2468696430,distributore carburante,servizi,Valpetroli,45.754604,7.042043,007044,Morgex,Rue du Mont Blanc,60,11017,,,,Giacchino Elio,,
@@ -2001,10 +2171,14 @@ w363461980,supermercato,spesa,famila,45.754009,7.041661,007044,Morgex,Rue du Mon
 n559620594,ufficio postale,servizi,Poste di Morgex,45.757752,7.035297,007044,Morgex,,,,,,,Poste Italiane,,
 n6744777128,veterinario,salute,,45.753881,7.040986,007044,Morgex,,,,,,,,,
 n14005469601,alimentari,spesa,Carrefour Express,45.738449,7.464836,007045,Nus,,,,,,,,Carrefour Express,
+n4138697644,area archeologica,cultura,,45.822608,7.510494,007045,Nus,,,,,,,,,
+n3124032221,area archeologica,cultura,Villaggio Età del Ferro Pierrey,45.838655,7.537094,007045,Nus,,,,,,,,,Q88766037
 n4972445222,banca,servizi,Banca di Credito Cooperativo Valdostana,45.739802,7.467455,007045,Nus,,,,,,,,,
 n3168809954,bar,ristorazione,Bar Carla,45.739858,7.467617,007045,Nus,,,,,,,,,
 n1281352862,bar,ristorazione,Bar Chablotz,45.739894,7.467098,007045,Nus,,,,,,,,,
 n10712938799,bar caffetteria,ristorazione,Locanda La Barma,45.787583,7.479931,007045,Nus,,,,,,+39 331 4938171,,,
+w194212658,castello,cultura,Castello di Nus / Château de Nus,45.744849,7.461762,007045,Nus,,,,,,,,,Q3662767
+n2047268551,castello,cultura,Castello di Pilato,45.740307,7.468036,007045,Nus,,,,,,,,,Q3662800
 n5183583129,distributore carburante,servizi,Contoz prodotti petroliferi,45.737651,7.461098,007045,Nus,,,,,,,Contoz S.R.L. Prodotti Petroliferi,,
 n1490558320,farmacia,salute,Farmacia Fabbri Nello,45.739243,7.469198,007045,Nus,Via Circonvallazione sud,12/14,,,,+39 0165 767906,Fabbri Nello & C. S.N.C.,,
 n9935775560,gelateria,ristorazione,Gelateria Buzzi,45.738402,7.465458,007045,Nus,,,,,,,,,
@@ -2023,7 +2197,9 @@ n8536193800,luogo di culto,servizi,San Leonardo,45.74963,7.47614,007045,Nus,,,,,
 n8536193815,luogo di culto,servizi,Santa Barbara,45.753692,7.478786,007045,Nus,,,,,,,,,
 n7124655378,luogo di culto,servizi,Santa Caterina,45.747431,7.489147,007045,Nus,,,,,,,,,
 w112655886,luogo di culto,servizi,Santuario Di Cuney,45.841693,7.484396,007045,Nus,,,,,https://www.lovevda.it/it/banca-dati/7/itinerari-dello-spirito/nus/porliod-santuario-di-cuney/2869,,,,Q3471735
+n10715772004,monumento,cultura,Monumento ai Vignaioli,45.742983,7.471057,007045,Nus,,,,,,,,,
 n1281352533,municipio,servizi,Municipio di Nus,45.739231,7.466871,007045,Nus,,,,,,,,,Q134623215
+n7364511553,museo,cultura,Museo all'aperto opere Carlo Tassi,45.738675,7.46171,007045,Nus,Via Aosta,33,,,,,,,
 w164255722,palestra,tempo libero,Palestra delle Scuole,45.740598,7.465231,007045,Nus,,,,,,,,,
 n7409076766,panificio,spesa,Pane e pizza da matti,45.740062,7.467563,007045,Nus,Via Risorgimento,2,11020,,,,,,
 w787664439,parco,tempo libero,,45.738673,7.461636,007045,Nus,,,,,,,,,
@@ -2066,6 +2242,8 @@ w1313289597,parco giochi,tempo libero,Parco giochi Le Chateau,45.851161,7.385684
 n1353685368,ristorante,ristorazione,Bar ristorante La Tour,45.851085,7.382641,007047,Oyace,,,,,,,,,
 w139734049,scuola,istruzione,,45.850752,7.382569,007047,Oyace,,,,,,,,,
 n1353685313,ufficio postale,servizi,Poste Italiane,45.850827,7.382515,007047,Oyace,Strada regionale per Bionaz,1,11010,"Mo, We, Fr 08:20-13:45; Tu, Th, Sa, Su, PH off",,+39 0165 730917,Poste Italiane,Poste Italiane,
+w165570152,castello,cultura,Castello Charles,45.613047,7.807734,007048,Perloz,,,,,,,,,Q3662318
+w165570127,castello,cultura,Castello dei Vallaise,45.613765,7.808207,007048,Perloz,,,,,,,,,Q3662416
 n3549404512,luogo di culto,servizi,,45.632819,7.821585,007048,Perloz,,,,,,,,,
 n3561353624,luogo di culto,servizi,,45.623208,7.812629,007048,Perloz,,,,,,,,,
 n4889849410,luogo di culto,servizi,,45.62195,7.818043,007048,Perloz,,,,,,,,,
@@ -2080,7 +2258,12 @@ w165570085,luogo di culto,servizi,Chiesa Di San Salvatore,45.614411,7.80876,0070
 w165572165,luogo di culto,servizi,Chiesa di San Giuseppe,45.616939,7.813683,007048,Perloz,,,,,,,,,
 w165498895,luogo di culto,servizi,Santuario di Notre-Dame-de-la-Garde,45.607103,7.800972,007048,Perloz,,,,,,,,,Q3949988
 n6316038165,luogo di culto,servizi,eremo perloz,45.606183,7.794138,007048,Perloz,,,,,,,,,
+n3561511739,monumento,cultura,,45.623373,7.812675,007048,Perloz,,,,,,,,,
+n4026425273,monumento,cultura,Campana dei Partigiani,45.622188,7.812553,007048,Perloz,,,,,,,,,
+n3561510711,monumento,cultura,Monumento ai Caduti,45.613025,7.808371,007048,Perloz,,,,,,,,,
 n3561510712,municipio,servizi,Municipio di Perloz,45.613085,7.808626,007048,Perloz,,,,,,,,,Q134623232
+n14060662095,museo,cultura,Museo della resistenza Brigata Lys,45.614147,7.808223,007048,Perloz,Chef lieu,27,,,,,,,Q55677604
+n4889893959,museo,cultura,Villaggio d'Arte di Chemp,45.626845,7.818063,007048,Perloz,,,,,,,,,
 w350093953,parco giochi,tempo libero,,45.616221,7.81356,007048,Perloz,,,,,,,,,
 w399598131,parco giochi,tempo libero,,45.604122,7.80357,007048,Perloz,,,,,,,,,
 n9537857389,ricarica auto elettriche,servizi,,45.61334,7.808315,007048,Perloz,,,,,,,Be Charge,becharge,
@@ -2141,11 +2324,14 @@ n4708518559,polizia carabinieri,servizi,Stazione Forestale,45.606072,7.688725,00
 n1930399856,ristorante,ristorazione,La Louye su La Goumba,45.599433,7.686128,007050,Pontboset,loc. Crest Desot,,11020,,,,,,
 n4708518563,scuola,istruzione,,45.606017,7.689074,007050,Pontboset,,,,,,,,,
 n4708518524,ufficio postale,servizi,,45.606414,7.687561,007050,Pontboset,,,,,,,Poste Italiane,,
+n6795811712,area archeologica,cultura,,45.706305,7.566536,007051,Pontey,,,,,,,,,
+n6815341956,area archeologica,cultura,,45.717632,7.569168,007051,Pontey,,,,,,,,,
 w165238923,asilo,istruzione,Scuola Materna Don Laurent-Samuel Henriod,45.739057,7.593667,007051,Pontey,,,,,,,,,
 w312397548,centro sportivo,tempo libero,,45.737806,7.588476,007051,Pontey,,,,,,,,,
 w1553175056,centro sportivo,tempo libero,Pista La Quercia 58,45.743458,7.600748,007051,Pontey,Località Zerbio,1,11024,"We,Fr 17:00-20:30,
 Sa,Su 10:00-13:00,
 14:00-20:30",https://laquercia58.com/,,,,
+n13093066828,galleria d'arte,cultura,Vita contadina d’antan e Pontey il paese nel presepe,45.739499,7.594211,007051,Pontey,,,,,,+39 0166 30144;+39 389 7874994,,,
 w165238969,luogo di culto,servizi,,45.738748,7.588811,007051,Pontey,,,,,https://www.comune.pontey.ao.it/pubblicazione-comune/cappella/,,,,Q135943085
 w165239149,luogo di culto,servizi,Chiesa di San Martino di Tours,45.738632,7.592423,007051,Pontey,,,,,,,,,Q118315607
 w165261982,luogo di culto,servizi,Notre-Dame-de-la-Pitié,45.739253,7.605979,007051,Pontey,,,,,,,,,Q118315605
@@ -2180,6 +2366,9 @@ n3361761309,bar caffetteria,ristorazione,,45.599712,7.798687,007052,Pont-Saint-M
 n3361761363,bar caffetteria,ristorazione,,45.599992,7.797319,007052,Pont-Saint-Martin,,,,,,,,,
 n3361761514,bar caffetteria,ristorazione,Snack Bar Badery,45.600686,7.796626,007052,Pont-Saint-Martin,,,,,,,,,
 n4892216755,biblioteca,istruzione,"Biblioteca Civica ""Monsignor Giuseppe Capra""",45.597372,7.799726,007052,Pont-Saint-Martin,Via della Resistenza,5,11026,"Tu-Sa 14:00-18:00, Th,Sa 09:30-11:30",https://www.comune.pontsaintmartin.ao.it/vivere-il-comune/luoghi/biblioteca-comunale/,+39 0125 807793,,,
+n3799368262,castello,cultura,Castello Baraing,45.600343,7.798284,007052,Pont-Saint-Martin,Strada Regionale 1 di Perloz,44,11026,,,+39 0125 804199,,,Q2967831
+w358385043,castello,cultura,Castello di Pont-Saint-Martin,45.601273,7.801066,007052,Pont-Saint-Martin,,,,,,,,,Q3662810
+w165276172,castello,cultura,Castello di Suzey,45.59566,7.811099,007052,Pont-Saint-Martin,,,,,,,,,Q17624170
 n1767274850,centro sportivo,tempo libero,,45.598231,7.79861,007052,Pont-Saint-Martin,,,,,,,,,
 n3795817731,centro sportivo,tempo libero,Palazzetto dello Sport,45.600332,7.793683,007052,Pont-Saint-Martin,,,,,,,,,
 n3796963864,dentista,salute,,45.599818,7.797417,007052,Pont-Saint-Martin,,,,,,,,,
@@ -2197,7 +2386,12 @@ n3805363949,luogo di culto,servizi,Cappella di Sant'Erasmo,45.592556,7.800802,00
 w358385082,luogo di culto,servizi,Chiesa del Preziosissimo Sangue del Signore,45.601173,7.797697,007052,Pont-Saint-Martin,,,,,,,,,
 w165165496,luogo di culto,servizi,Chiesa parrocchiale di San Lorenzo,45.599647,7.796711,007052,Pont-Saint-Martin,,,,,,,,,Q118315612
 n3361761372,macelleria,spesa,,45.600072,7.797366,007052,Pont-Saint-Martin,,,,,,,,,
+n1765485088,monumento,cultura,,45.595166,7.798328,007052,Pont-Saint-Martin,,,,,,,,,
+n3794955557,monumento,cultura,,45.601384,7.791048,007052,Pont-Saint-Martin,,,,,,,,,
+n3361761506,monumento,cultura,Monumento ai martiri,45.600545,7.796451,007052,Pont-Saint-Martin,,,,,,,,,
 n3361760944,municipio,servizi,Municipio di Pont-Saint-Martin,45.59979,7.797743,007052,Pont-Saint-Martin,Via Emile Chanoux,122,11026,,https://www.comune.pontsaintmartin.ao.it/,+39 0125 830611,,,Q134626135
+n3361760945,museo,cultura,"Museo ""Cristiano Nicoletta""",45.600894,7.795629,007052,Pont-Saint-Martin,,,,,,,,,
+n5565098761,museo,cultura,Museo del Ponte Romano,45.598952,7.799731,007052,Pont-Saint-Martin,Piazza Quattro Novembre,16,11026,Mo-Su 09:00-18:00,https://www.comune.pontsaintmartin.ao.it/vivere-il-comune/luoghi/museo-del-ponte-romano/,+39 0125 830611,,,Q55677625
 n3361760979,panificio,spesa,La Bottega del Ponte,45.598787,7.799612,007052,Pont-Saint-Martin,,,,,,,,,
 n1775920873,panificio,spesa,Panificio Beltramelli,45.59624,7.79834,007052,Pont-Saint-Martin,Via della Resistenza,,,,,,,,
 n11049007805,panificio,spesa,Panificio MonteRosa,45.588391,7.801013,007052,Pont-Saint-Martin,Via Nazionale,70,,Mo-Sa 05:30-19:15; Su 05:30-12:30,,,,,
@@ -2240,6 +2434,7 @@ n9921441281,bar caffetteria,ristorazione,Ancien café Porro,45.763696,6.985936,0
 n9920916101,bar caffetteria,ristorazione,Café Crammont,45.769575,6.985156,007053,Pré-Saint-Didier,,,,,,,,,
 n14105055701,bar caffetteria,ristorazione,Parco Avventura Mont Blanc,45.758689,6.984705,007053,Pré-Saint-Didier,,,,,,,,,
 n13477810040,biblioteca,istruzione,Biblioteca comunale di Pré-Saint-Didier,45.763724,6.988028,007053,Pré-Saint-Didier,,,,,,,,,Q112913991
+n1498230355,castello,cultura,Ex Ricovero Magg. Reggiani,45.761906,6.920851,007053,Pré-Saint-Didier,,,,,,,,,Q67772063
 w161026122,luogo di culto,servizi,Chiesa di San Rocco,45.770038,6.984954,007053,Pré-Saint-Didier,,,,,,,,,
 w161031152,luogo di culto,servizi,Chiesa parrocchiale di San Lorenzo,45.764135,6.986467,007053,Pré-Saint-Didier,,,,,,,,,Q118315618
 n1967939811,municipio,servizi,,45.764085,6.985868,007053,Pré-Saint-Didier,,,,,,,,,Q134626153
@@ -2275,12 +2470,16 @@ n11196283938,supermercato,spesa,Cofruits,45.762967,6.992305,007053,Pré-Saint-Di
 w86889492,aeroporto,trasporti,Aeroporto regionale della Valle d'Aosta / Aéroport régional de la Vallée d'Aoste,45.738822,7.370785,007054,Quart,,,,,,,,,Q1430828
 n3045625641,alimentari,spesa,Aosta Factory Outlet,45.741144,7.371547,007054,Quart,,,,,,,,,
 n3045625652,alimentari,spesa,Grande muraglia,45.741149,7.371359,007054,Quart,,,,,,,,,
+n5409541120,area archeologica,cultura,Necropoli neolitica di Vollein,45.746713,7.4502,007054,Quart,,,,,,,,,Q89766918
 n11257796657,bar,ristorazione,Bar Bistrot À Quatre Pattes,45.739998,7.425937,007054,Quart,,,,,,,,,
 n13997800901,bar,ristorazione,Bar Gnu,45.74722,7.391009,007054,Quart,,,,,,,,,
 n3182755715,bar,ristorazione,Bar Pizzeria Ristorante La Grolla d'Oro,45.740184,7.394978,007054,Quart,,,,,,,,,
 n3045626021,bar caffetteria,ristorazione,,45.741177,7.373533,007054,Quart,,,,,,,,,
 n14003029601,bar caffetteria,ristorazione,BT2 Cafè & Bistrot,45.740788,7.369722,007054,Quart,,,,,,,,,
 w512996418,biblioteca,istruzione,Biblioteca,45.747317,7.391574,007054,Quart,,,,,,,,,
+w164205561,castello,cultura,Casaforte di Povil,45.74696,7.404777,007054,Quart,,,,,,,,,Q3661386
+n4537341618,castello,cultura,Castello di Quart,45.751438,7.396864,007054,Quart,,,,,,,,,Q3662824
+w194212660,castello,cultura,Castello di Quart,45.751506,7.396739,007054,Quart,,,,,,,,,Q3662824
 w378893317,centro commerciale,spesa,SELF - Quart,45.740675,7.389629,007054,Quart,,,,,,,,,
 n14352526272,distributore carburante,servizi,,45.739726,7.42208,007054,Quart,,,,,,,Svp Benz S.R.L.,SVPbenz,
 n229104708,distributore carburante,servizi,Autoporto Station,45.737563,7.369847,007054,Quart,,,11020,,,,Autoporto Valle D'Aosta - S.p.A.,,
@@ -2332,6 +2531,8 @@ w61618947,luogo di culto,servizi,,45.53602,7.100159,007055,Rhêmes-Notre-Dame,,,
 n3306642919,luogo di culto,servizi,"Cappella dei Santi Sebastiano, Fabiano e Rocco",45.55742,7.111113,007055,Rhêmes-Notre-Dame,,,,,,,,,
 n3307970654,luogo di culto,servizi,Cappella di Sant'Anna,45.587215,7.129816,007055,Rhêmes-Notre-Dame,,,,,,,,,
 w323884998,luogo di culto,servizi,Chiesa della Beata Vergine della Visitazione,45.569707,7.11781,007055,Rhêmes-Notre-Dame,,,,,,,,,Q36995292
+n3306589482,monumento,cultura,,45.569642,7.117762,007055,Rhêmes-Notre-Dame,,,,,,,,,
+w323891483,monumento,cultura,Antico Forno Comunitario,45.557642,7.110978,007055,Rhêmes-Notre-Dame,,,,,,,,,
 n3306709162,municipio,servizi,Municipio di Rhêmes-Notre-Dame,45.569702,7.11851,007055,Rhêmes-Notre-Dame,,,,,,,,,Q134623258
 w323884942,parco giochi,tempo libero,,45.569352,7.11733,007055,Rhêmes-Notre-Dame,,,,,,,,,
 w323891475,parco giochi,tempo libero,,45.557437,7.110579,007055,Rhêmes-Notre-Dame,,,,,,,,,
@@ -2348,6 +2549,7 @@ n3328150710,luogo di culto,servizi,,45.630352,7.142761,007056,Rhêmes-Saint-Geor
 n3334483466,luogo di culto,servizi,,45.651272,7.151461,007056,Rhêmes-Saint-Georges,,,,,,,,,
 n3336557463,luogo di culto,servizi,"Cappella dei santi Rocco, Fabiano, Marco e Sebastiano",45.655464,7.155192,007056,Rhêmes-Saint-Georges,,,,,,,,,
 n1312642045,luogo di culto,servizi,Chiesa Parrocchiale Rhêmes-Saint-Georges,45.657539,7.157555,007056,Rhêmes-Saint-Georges,,,,,,,,,Q36994201
+n3336557404,monumento,cultura,,45.655102,7.155331,007056,Rhêmes-Saint-Georges,,,,,,,,,
 n2648888431,municipio,servizi,Municipio di Rhêmes-Saint-Georges,45.655271,7.155238,007056,Rhêmes-Saint-Georges,,,,,,,,,Q134623253
 n3334731840,parco giochi,tempo libero,,45.651019,7.153696,007056,Rhêmes-Saint-Georges,,,,,,,,,
 n5004500921,parco giochi,tempo libero,,45.649584,7.151696,007056,Rhêmes-Saint-Georges,,,,,,,,,
@@ -2361,6 +2563,7 @@ n5752146421,supermercato,spesa,le coin du paradis,45.647191,7.152176,007056,Rhê
 n3334731922,ufficio postale,servizi,,45.652107,7.153509,007056,Rhêmes-Saint-Georges,,,11010,,,,Poste Italiane,,
 n1675029537,alimentari,spesa,La Bottega di Manuela,45.784552,7.310645,007057,Roisan,,,,,,,,,
 n1675027604,bar caffetteria,ristorazione,Bar Sport,45.783159,7.311141,007057,Roisan,,,,,,,,,
+w143112175,castello,cultura,Casaforte di Rhins,45.792262,7.307316,007057,Roisan,,,,,,,,,Q3661388
 w142520132,luogo di culto,servizi,,45.776276,7.340479,007057,Roisan,,,,,,,,,
 w143112206,luogo di culto,servizi,,45.792692,7.30726,007057,Roisan,,,,,,,,,
 w143073790,luogo di culto,servizi,Cappella di San Sebastiano e San Rocco,45.783358,7.311247,007057,Roisan,,,,,,,,,Q118315640
@@ -2379,6 +2582,7 @@ n11224611837,bar caffetteria,ristorazione,BAR Castoro,45.748125,7.3586,007058,Sa
 n14003049602,bar caffetteria,ristorazione,Bar Luana,45.740184,7.355621,007058,Saint-Christophe,,,,,,,,,
 n14002054601,bar caffetteria,ristorazione,Cafè de La Plaine,45.738248,7.351897,007058,Saint-Christophe,,,,,,,,,
 n3045175146,bar caffetteria,ristorazione,Rouge Bar,45.739314,7.350077,007058,Saint-Christophe,,,,,,,,,
+w439618026,castello,cultura,Castello / Château Passerin d'Entrèves,45.748216,7.347161,007058,Saint-Christophe,,,,,,,,,Q3662356
 n3045175143,centro commerciale,spesa,Sapore di Mare,45.739683,7.34848,007058,Saint-Christophe,,,,,,,,,
 w246825529,centro sportivo,tempo libero,"Area sportiva ""Tzan de la bara""",45.754439,7.33454,007058,Saint-Christophe,,,,,,,,,
 w307859458,centro sportivo,tempo libero,Campo di atletica / Terrain d'athlétisme,45.743352,7.361503,007058,Saint-Christophe,,,,,,,,,
@@ -2421,6 +2625,7 @@ n4090921291,supermercato,spesa,Tuodì,45.740235,7.359347,007058,Saint-Christophe
 n13446520112,ufficio postale,servizi,Poste di Saint-Christophe,45.748277,7.35803,007058,Saint-Christophe,,,,,,+39 0165 541951,,,
 n14003051402,veterinario,salute,Clinica Veterinaria Saint Christophe,45.740197,7.355742,007058,Saint-Christophe,,,,,,344 262 3563,,,
 n6587330822,alimentari,spesa,Alimentari,45.752493,7.55449,007059,Saint-Denis,Strada Regionale 12 di Saint-Denis,89,,,,,,,
+w164765085,castello,cultura,Castello di Cly,45.749229,7.560301,007059,Saint-Denis,,,,"Jul 01-Aug 31: Tu-Su 10:00-12:00, 14:30-17:30",https://www.comune.saintdenis.ao.it/turismo/territorio/il-castello-di-cly,+39 0166 546055,,,Q2969002
 w144127261,luogo di culto,servizi,Cappella di Saint-Pantaléon,45.78438,7.568937,007059,Saint-Denis,,,,,,,,,
 w164765246,luogo di culto,servizi,Chiesa di San Dionigi,45.752204,7.554114,007059,Saint-Denis,,,,,,,,,Q118315653
 w259287641,luogo di culto,servizi,Madonna degli Angeli,45.750304,7.565674,007059,Saint-Denis,,,,,,,,,
@@ -2430,7 +2635,9 @@ w144226491,luogo di culto,servizi,San Bernardo,45.774041,7.563413,007059,Saint-D
 w259281440,luogo di culto,servizi,Sant'Erasmo,45.759642,7.564468,007059,Saint-Denis,,,,,,,,,
 w164765145,municipio,servizi,Municipio di Saint-Denis,45.752176,7.557175,007059,Saint-Denis,,,,"Mo 08:00-13:00; Tu,Th 08:00-12:30,13:30-16:30; Fr 08:00-12:30",,,,,Q134623238
 n8912126919,ristorante,ristorazione,Ristorante Al Caminetto,45.773094,7.562711,007059,Saint-Denis,,121,,,,,,,
+n12144588288,area archeologica,cultura,Sito archeologico di Eteley,45.694747,7.452389,007060,Saint-Marcel,,,,,https://www.regione.vda.it/cultura/patrimonio/siti_archeologici/news/eteley_2019_i.aspx,,,,
 n6852664434,biblioteca,istruzione,Biblioteca intercomunale,45.731254,7.44465,007060,Saint-Marcel,,,,,,,,,
+w164256160,castello,cultura,Castello di Saint-Marcel,45.73267,7.453227,007060,Saint-Marcel,,,,,,,,,Q3662853
 r18109724,centro sportivo,tempo libero,,45.737789,7.439695,007060,Saint-Marcel,,,,,,,,,
 w164255661,luogo di culto,servizi,,45.730119,7.450171,007060,Saint-Marcel,,,11020,,,,,,Q118315658
 w676228530,luogo di culto,servizi,Madonna delle Nevi,45.730137,7.428248,007060,Saint-Marcel,,,,,,,,,Q111974593
@@ -2460,6 +2667,8 @@ w137408715,luogo di culto,servizi,Cappella dei santi Leonardo e Bernardo,45.7238
 n844140086,luogo di culto,servizi,Chiesa Parrocchiale di Saint Nicolas,45.711951,7.171345,007061,Saint-Nicolas,,,,,,,,,Q118323498
 w297971984,luogo di culto,servizi,Chiesa della Madonna delle Nevi,45.726336,7.135298,007061,Saint-Nicolas,,,,,,,,,
 n5760731757,municipio,servizi,,45.716628,7.168006,007061,Saint-Nicolas,,,,,,,,,Q134623240
+w161382051,museo,cultura,Museo Gerbore,45.709833,7.1882,007061,Saint-Nicolas,,,,,,,,,Q55677629
+n9174698500,museo,cultura,Museo Jean-Baptiste Cerlogne,45.717165,7.164361,007061,Saint-Nicolas,,,,,,,,,Q55377008
 w365361033,parco giochi,tempo libero,,45.715808,7.166745,007061,Saint-Nicolas,,,,,,,,,
 w367394100,parco giochi,tempo libero,,45.723434,7.188255,007061,Saint-Nicolas,,,,,,,,,
 n3578701219,ristorante,ristorazione,,45.715659,7.166201,007061,Saint-Nicolas,,,,,,,,,
@@ -2470,6 +2679,7 @@ n5760731755,scuola,istruzione,Scuola dell'Infanzia e Primaria,45.71655,7.167808,
 n1818268195,ufficio postale,servizi,,45.715715,7.167321,007061,Saint-Nicolas,,,,,,,Poste Italiane,,
 n14025073402,ufficio postale,servizi,Ufficio Postale Poste Italiane,45.716265,7.168375,007061,Saint-Nicolas,,,,,https://poste.it/,0165 908808,,,
 n2385644168,alimentari,spesa,Alimentari,45.825178,7.214036,007062,Saint-Oyen,,,,,,,,,
+n1577018410,castello,cultura,Château Verdun,45.824098,7.21531,007062,Saint-Oyen,,,,,https://www.lovevda.it/it/banca-dati/8/castelli-e-torri/saint-oyen/chateau-verdun/767,,,,Q3676136
 n1576495008,luogo di culto,servizi,Saint Oyen,45.825012,7.21406,007062,Saint-Oyen,,,,,,,,,
 n2406127202,municipio,servizi,Comune di Saint-Oyen,45.824871,7.213746,007062,Saint-Oyen,,,,,,,,,Q134623247
 n2385643317,ristorante,ristorazione,Maison de la Polenta,45.824789,7.214181,007062,Saint-Oyen,Rue du Grand Saint-Bernard,1,11014,,,,,,
@@ -2484,6 +2694,8 @@ n3287406667,bar,ristorazione,Bar Petit Coin,45.709162,7.229695,007063,Saint-Pier
 n3287393343,bar,ristorazione,Chateau,45.709046,7.227507,007063,Saint-Pierre,Via della Libertà,10,11010,,,,,,
 n1988028498,bar caffetteria,ristorazione,Cafè Sarriod,45.707237,7.224652,007063,Saint-Pierre,,,,,,,,,
 n1988119151,bar caffetteria,ristorazione,Café du Bourg,45.709195,7.233867,007063,Saint-Pierre,,114,,,,,,,
+w194247920,castello,cultura,Castello Sarriod de la Tour,45.706049,7.225285,007063,Saint-Pierre,,,,"Apr-Jun Tu-Su 09:00-19:00; Jul-Aug Mo-Su 09:00-19:00; Sep Tu-Su 09:00-19:00; Oct-Mar Tu-Su 10:00-13:00,14:00-17:00; Dec 25 off; Jan 1 off",https://valledaostaheritage.com/chateau-sarriod-de-la-tour/,+39 0165 904689,,,Q2967998
+w194247923,castello,cultura,Castello di Saint Pierre,45.710281,7.226965,007063,Saint-Pierre,,,,,,,Regione Valle d'Aosta,,Q2970574
 n1988047372,centro sportivo,tempo libero,,45.709272,7.239063,007063,Saint-Pierre,,,,,,,,,
 n14004926301,centro sportivo,tempo libero,A.S.D. Arcieri Grand Paradis,45.716557,7.2402,007063,Saint-Pierre,,,,,,338 745 8642,,,
 n14000712603,dentista,salute,Dentista Dr. Mittmann,45.712323,7.22051,007063,Saint-Pierre,Località Praximond,96,11010,,,0165 904831,,,
@@ -2498,7 +2710,10 @@ n14336346151,luogo di culto,servizi,Chiesetta di Verrogne,45.735252,7.208589,007
 r2562748,luogo di culto,servizi,Priorato di Saint-Pierre,45.709157,7.236922,007063,Saint-Pierre,,,,,,,,,
 n3287395298,macelleria,spesa,Valdigne Carni,45.709098,7.228207,007063,Saint-Pierre,Via della Libertà,14,11010,,,,,,
 n1988119157,mercato,spesa,,45.709537,7.230963,007063,Saint-Pierre,,,,,,,,,
+n9174577188,monumento,cultura,,45.708306,7.242175,007063,Saint-Pierre,,,,,,,,,
+n2004432627,monumento,cultura,Chateau Feuillet,45.707232,7.218027,007063,Saint-Pierre,,,,,,,,,
 w161609017,municipio,servizi,Municipio di Saint-Pierre,45.710502,7.22608,007063,Saint-Pierre,Località Tache,1,11010,,,,,,Q134623214
+n847296482,museo,cultura,Museo Regionale di Scienze Naturali Efisio Noussan,45.71024,7.226712,007063,Saint-Pierre,,,,"Oct-Mar Tu-Su 10:00-18:00; Apr-Jul Tu-Su 10:00-19:00; Aug Mo-Su 10:00-13:00,17:30-23:00; Sep Tu-Su 10:00-19:00",https://museoscienze.vda.it/,,,,Q3868455
 w321312413,ospedale,salute,Istituto Clinico Valle d'Aosta,45.717332,7.241235,007063,Saint-Pierre,,,,,,,,,
 n3287393345,panificio,spesa,Le delizie del pane,45.709045,7.227445,007063,Saint-Pierre,,8,,,,,,,
 n1988119152,panificio,spesa,Panificio Pitti,45.709017,7.230631,007063,Saint-Pierre,,78,,,,,,,
@@ -2532,7 +2747,10 @@ w144868342,luogo di culto,servizi,Cappella Santo Antonio da Padova,45.821825,7.1
 w145314004,luogo di culto,servizi,Chiesa di San Leonardo,45.821621,7.179478,007064,Saint-Rhémy-en-Bosses,,,,,,,,,Q118315679
 w1469625043,luogo di culto,servizi,Chiesa di San Remigio,45.835226,7.184203,007064,Saint-Rhémy-en-Bosses,,,,,,,,,Q118315680
 n2385630227,luogo di culto,servizi,Église de Saint-Léonard,45.82161,7.179522,007064,Saint-Rhémy-en-Bosses,,,,,,,,,
+w144906607,monumento,cultura,Sbarramento di San Remigio,45.841909,7.181225,007064,Saint-Rhémy-en-Bosses,,,,,,,,,Q88654901
+n2385623649,monumento,cultura,Statue de Saint Bernard,45.868322,7.164119,007064,Saint-Rhémy-en-Bosses,,,,,,,,,
 w145313959,municipio,servizi,Municipio di Saint-Rhémy-en-Bosses,45.821444,7.178459,007064,Saint-Rhémy-en-Bosses,,,,,,,,,Q134623239
+n2385630348,museo,cultura,Château de Bosses,45.821551,7.179265,007064,Saint-Rhémy-en-Bosses,,,,,,,,,
 n12045546969,parco giochi,tempo libero,,45.821625,7.178201,007064,Saint-Rhémy-en-Bosses,,,,,,,,,
 n1584955085,ristorante,ristorazione,,45.855273,7.149611,007064,Saint-Rhémy-en-Bosses,,,,,,,,,
 n11730393007,ristorante,ristorazione,Arp du Jeu,45.828633,7.156384,007064,Saint-Rhémy-en-Bosses,,,,,,,,,
@@ -2572,7 +2790,10 @@ w120459815,luogo di culto,servizi,San Grato,45.75429,7.689293,007065,Saint-Vince
 n1716109469,luogo di culto,servizi,Santuario dei Partigiani,45.760839,7.686647,007065,Saint-Vincent,,,,,,,,,
 w159201964,luogo di culto,servizi,St Barthelemy,45.747205,7.678991,007065,Saint-Vincent,,,,,,,,,
 n2883860389,macelleria,spesa,Macelleria Peaquin,45.751938,7.648525,007065,Saint-Vincent,Piazza Zerbion,27,11027,PH Th,,+39 0166 512187,,,
+n4387486657,monumento,cultura,Monumento ai Caduti,45.75117,7.64639,007065,Saint-Vincent,,,,,,,,,
+n2049996602,monumento,cultura,Ponte Romano,45.743019,7.656226,007065,Saint-Vincent,,,,,,,,,Q18288898
 w193302744,municipio,servizi,Municipio di Saint-Vincent,45.750215,7.647452,007065,Saint-Vincent,Via Vuillerminaz,7,,,,,,,Q29905175
+n4387486656,museo,cultura,Museo Mineralogico Paleontologico,45.749902,7.645627,007065,Saint-Vincent,Piazza del mercato,10,11027,,,,,,Q55677655
 n4401440668,panificio,spesa,Panetteria Glavinaz,45.75149,7.647978,007065,Saint-Vincent,Via Roma,43,11027,,,,,,
 n4401440667,panificio,spesa,Panificio Calvi,45.750777,7.648577,007065,Saint-Vincent,Via Emilio Chanoux,50,11027,,,,,,
 n2930083315,panificio,spesa,Pasticceria Benedetto,45.750874,7.648303,007065,Saint-Vincent,Via Emilio Chanoux,27,11027,,,,,,
@@ -2625,6 +2846,7 @@ n13311585023,bar caffetteria,ristorazione,Feudo di San Maurizio,45.718746,7.2611
 n2133107008,bar caffetteria,ristorazione,La Parisette,45.717861,7.257159,007066,Sarre,Frazione Tissoret,55a,11010,,,+39 345 973 9071,,,
 n831825109,bar caffetteria,ristorazione,Le Coq Hardi,45.7175,7.258113,007066,Sarre,,,,"Tu-Th 07:00-21:00; Fr,Sa 07:00-24:00; Su 08:00-13:00",,,,,
 n2133107007,biblioteca,istruzione,Biblioteca di Sarre,45.717357,7.258366,007066,Sarre,,,,"Tu 14:15-17:25; We,Fr 08:30-12:00,14:15-17:25; Sa 08:30-12:00",https://www.comune.sarre.ao.it/vivere-il-comune/luoghi/biblioteca/,,,,Q112914000
+w161681506,castello,cultura,Castello di Sarre,45.712845,7.252337,007066,Sarre,,,,"Apr-Sep: Mo-Su 09:00-19:00; Oct-Mar: Tu-Su 10:00-13:00,14:00-17:00",https://www.lovevda.it/it/banca-dati/8/castelli-e-torri/sarre/castello-reale-di-sarre/1131,+39 0165 257539,,,Q3662883
 n14000766501,centro sportivo,tempo libero,Tennis Squash Sarre,45.71808,7.262019,007066,Sarre,,,,,,,,,
 n7762630423,distributore carburante,servizi,Esso,45.715478,7.258632,007066,Sarre,,,,,,,Gestione Italia S.A.S. di Aura Blu Service S.R.L.,Esso,
 n2565948656,distributore carburante,servizi,Europam,45.71972,7.264258,007066,Sarre,,,,24/7,,,Europam S.P.A.,Europam,
@@ -2680,7 +2902,9 @@ w173008094,luogo di culto,servizi,Cappella di San Giacomo,45.790455,7.58081,0070
 w172036463,luogo di culto,servizi,Cappella di Triatel,45.818631,7.578209,007067,Torgnon,,,,,,,,,
 w172691432,luogo di culto,servizi,Chiesa Parrocchiale di San Martino,45.801617,7.57083,007067,Torgnon,,,,,,,,,Q116008674
 n1803591798,luogo di culto,servizi,Oratorio di Gilliarey,45.839348,7.586355,007067,Torgnon,,,,,,,,,
+n10796646172,monumento,cultura,Madonna degli Alpini,45.815096,7.57151,007067,Torgnon,,,,,,,,,
 w172691404,municipio,servizi,Municipio di Torgnon,45.801542,7.570392,007067,Torgnon,,,,,,,,,Q134623227
+n1254035714,museo,cultura,Museo Etnografico Petit Monde,45.818615,7.578375,007067,Torgnon,,,,,,,,,Q55358893
 n12830352401,parco giochi,tempo libero,,45.799776,7.5687,007067,Torgnon,,,,,,,,,
 w198644284,parco giochi,tempo libero,,45.805044,7.568602,007067,Torgnon,,,,,,,,,
 w1493706484,parco giochi,tempo libero,Winter Park,45.810501,7.555151,007067,Torgnon,,,,,,,Cervino Ski Paradise,,
@@ -2700,6 +2924,7 @@ n1822168594,bancomat,servizi,,45.630233,7.064592,007068,Valgrisenche,,,,,,,Banca
 n13076315467,bar caffetteria,ristorazione,,45.58495,7.030031,007068,Valgrisenche,,,,,,,,,
 n860564522,bar caffetteria,ristorazione,Bar de Aouille,45.630777,7.064372,007068,Valgrisenche,,,,,,,,,
 w676230712,bar caffetteria,ristorazione,Bistrot La Luge,45.637171,7.068084,007068,Valgrisenche,,,,Th-Tu 07:30-20:00,,,,,
+n1456226533,castello,cultura,Maison-Forte,45.626478,7.082308,007068,Valgrisenche,,,,,,,,,Q67772056
 w130854486,centro sportivo,tempo libero,,45.625993,7.063413,007068,Valgrisenche,,,,,,,,,
 n10000169452,centro sportivo,tempo libero,Croux,45.634495,7.061129,007068,Valgrisenche,,,,,,,,,
 n9039023769,fast food,ristorazione,Pizza la Barma,45.643423,7.066649,007068,Valgrisenche,,,,,https://pizzalabarma.business.site/,,,,
@@ -2714,6 +2939,7 @@ w171139949,luogo di culto,servizi,Cappella di Saint Joseph,45.626695,7.062121,00
 w168200382,luogo di culto,servizi,Cappella di Saint'Anne,45.647605,7.069423,007068,Valgrisenche,,,,,,,,,
 w130854459,luogo di culto,servizi,Chiesa di San Grato,45.630387,7.063925,007068,Valgrisenche,,,,,,,,,
 n7152205471,luogo di culto,servizi,Châtelet,45.588947,7.031948,007068,Valgrisenche,,,,,,,,,
+n5905914756,monumento,cultura,Monument 33 morts avalanche 1945,45.59763,7.002009,007068,Valgrisenche,,,,,,,,,
 n1313040075,municipio,servizi,Municipio di Valgrisenche,45.630387,7.064692,007068,Valgrisenche,,,,,,,,,Q134623248
 w439238605,parco giochi,tempo libero,,45.632076,7.065077,007068,Valgrisenche,,,,,,,,,
 n13311556361,ricarica auto elettriche,servizi,,45.637383,7.068208,007068,Valgrisenche,,,,,,,Plenitude,,
@@ -2733,6 +2959,7 @@ w1307091650,luogo di culto,servizi,Notre Dame aux Neiges,45.827101,7.325393,0070
 n4397618844,macelleria,spesa,,45.824124,7.324826,007069,Valpelline,,,,,,,,,
 n4397707725,municipio,servizi,Municipio di Valpelline,45.825628,7.325413,007069,Valpelline,,,,,,,,,Q134623225
 w140033690,municipio,servizi,Municipio di Valpelline,45.826444,7.3285,007069,Valpelline,,,,,,,,,
+n1534345397,museo,cultura,Centro Visita Fontina,45.835488,7.318828,007069,Valpelline,,,,,,,,,Q55675072
 w292171381,parco,tempo libero,Area Feste di Valpelline,45.823198,7.332944,007069,Valpelline,,,,,,,,,
 n4396920283,parco giochi,tempo libero,,45.823512,7.334436,007069,Valpelline,,,,,,,,,
 w442067861,piscina,tempo libero,,45.822952,7.324916,007069,Valpelline,,,,,,,,,
@@ -2757,7 +2984,9 @@ n1424104831,luogo di culto,servizi,Chiesa della Madonna del Carmine,45.592751,7.
 n3290457397,luogo di culto,servizi,La cappella di Le Pont,45.525518,7.201057,007070,Valsavarenche,,,,,,,,,
 w322272021,luogo di culto,servizi,Madonna Regina,45.512517,7.229939,007070,Valsavarenche,,,,,,,,,
 n2358568988,luogo di culto,servizi,Rioulaz,45.618915,7.200871,007070,Valsavarenche,,,,,,,,,
+n3292772211,monumento,cultura,Lo Stambecco,45.59228,7.209093,007070,Valsavarenche,,,,,,,,,
 n1424104332,municipio,servizi,Municipio di Valsavarenche,45.592093,7.208248,007070,Valsavarenche,Frazione Dégioz,166,11010,"Mo-Fr 08:30-12:30, Tu,Th 14:00-15:00",,,,,Q134623254
+n9174698502,museo,cultura,"Museo della Resistenza di Valsavarenche e centro di documentazione ""Emile Chanoux""",45.611038,7.201465,007070,Valsavarenche,,,,,,,,,
 n9823447217,panificio,spesa,Zambelli,45.610618,7.200568,007070,Valsavarenche,,,,,,,,,
 n1982632728,parco giochi,tempo libero,,45.593506,7.20759,007070,Valsavarenche,,,,,,,,,
 n3061677633,parco giochi,tempo libero,,45.523404,7.200128,007070,Valsavarenche,,,,,,,,,
@@ -2804,6 +3033,7 @@ n13086906616,fast food,ristorazione,,45.936386,7.629876,007071,Valtournenche,,,,
 n3835501557,fast food,ristorazione,Doctor Pizza,45.93447,7.631374,007071,Valtournenche,,,,,,,,,
 n13086906621,frutta e verdura,spesa,,45.933766,7.630394,007071,Valtournenche,,,,,,,,,
 n13316711917,frutta e verdura,spesa,,45.878453,7.626714,007071,Valtournenche,,,,,,,,,
+n13091818993,galleria d'arte,cultura,Imago,45.936875,7.629423,007071,Valtournenche,,,,,,,,,
 n12425832134,luogo di culto,servizi,,45.879813,7.639562,007071,Valtournenche,,,,,,,,,
 n12638813421,luogo di culto,servizi,,45.921645,7.622401,007071,Valtournenche,,,,,,,,,
 n13354161985,luogo di culto,servizi,,45.877486,7.624122,007071,Valtournenche,,,,,,,,,
@@ -2823,7 +3053,11 @@ n1109895154,luogo di culto,servizi,Notre Dame de Salette,45.890887,7.647606,0070
 n11381226128,luogo di culto,servizi,San Pietro,45.870072,7.634388,007071,Valtournenche,,,,,,,,,Q126721171
 n13086906606,macelleria,spesa,,45.933743,7.630433,007071,Valtournenche,,,,,,,,,
 n6697968567,macelleria,spesa,Macelleria Valcarni Berthod,45.877558,7.623093,007071,Valtournenche,Via Roma,93,11028,,,+39 0166 92039,,,
+n6683020081,monumento,cultura,Monumento ai Caduti della guerra,45.876916,7.622877,007071,Valtournenche,,,,,,,,,
 n13468596216,municipio,servizi,Municipio di Valtournenche,45.877074,7.622826,007071,Valtournenche,Piazza della Chiesa e delle Guide,1,11028,,,,,,Q134626140
+w167073465,museo,cultura,Ecomuseo del Vertice,45.915114,7.6336,007071,Valtournenche,,,,,,,,,Q89759975
+n3522522693,museo,cultura,Maison de l'Alpage - Museo,45.877351,7.622856,007071,Valtournenche,Via Roma,,11028,,,,,,
+w168502775,museo,cultura,Rascard Comunale - Maison de l'Alpage,45.877275,7.622871,007071,Valtournenche,,,,,,,,,
 n13311170419,panificio,spesa,,45.882032,7.624249,007071,Valtournenche,,,,,,,,,
 n13311170420,panificio,spesa,,45.877402,7.623332,007071,Valtournenche,,,,,,,,,
 n3835441488,panificio,spesa,Il Forno,45.933925,7.629595,007071,Valtournenche,Piazza Guido Rey,31,,,,,,,
@@ -2942,6 +3176,7 @@ w919108013,luogo di culto,servizi,San Giuseppe Artigiano,45.763673,7.501364,0070
 w260993789,luogo di culto,servizi,Santa Lucia,45.747213,7.516364,007072,Verrayes,,,,,,,,,
 n6409327806,luogo di culto,servizi,Santa Margherita,45.773446,7.520233,007072,Verrayes,,,,,,,,,
 w259803325,luogo di culto,servizi,Santi Giuseppe e Lorenzo,45.748946,7.533571,007072,Verrayes,,,,,,,,,
+n1269235971,monumento,cultura,Grenier XV secolo,45.777784,7.527674,007072,Verrayes,,,,,,,,,
 w738719190,municipio,servizi,Municipio di Verrayes,45.761718,7.532321,007072,Verrayes,,1,11020,,https://www.comune.verrayes.ao.it/,+39016643106,,,Q134626149
 w260828060,parco,tempo libero,Arboretum Vescoz,45.765279,7.52995,007072,Verrayes,,,,,,,,,Q3621361
 n11276097043,parco giochi,tempo libero,,45.781445,7.542858,007072,Verrayes,,,,,,,,,
@@ -2975,6 +3210,7 @@ n4946150021,bar caffetteria,ristorazione,Gelateria Agrimont,45.66465,7.693195,00
 n3366216491,bar caffetteria,ristorazione,Le Petit Café,45.668837,7.692008,007073,Verrès,,,,,,,,,
 n3374656831,bar caffetteria,ristorazione,Rhe Polar Express,45.660229,7.690486,007073,Verrès,,,,,,,,,
 n1994076660,biblioteca,istruzione,Biblioteca,45.667274,7.686734,007073,Verrès,,,,,,,,,
+w118079558,castello,cultura,Castello di Verrès,45.670044,7.696039,007073,Verrès,,,,"Oct-Mar Tu-Su 10:00-13:00, 14:00-17:00; Apr-Sep Tu-Su 09:00-19:00; Dec 25 off; Jan 01 off || Jul-Aug Mo 09:00-19:00 ""aperto i lunedì di luglio e agosto""",https://www.lovevda.it/it/banca-dati/8/castelli-e-torri/verres/castello-di-verres/864,+39 0125 929067,,,Q937190
 n3678965613,centro sportivo,tempo libero,"Espace loisirs ""Marino Mazza""",45.663354,7.693025,007073,Verrès,,,,,,,Comune di Verres,,
 n1732694668,centro sportivo,tempo libero,Piscina,45.665716,7.690919,007073,Verrès,Via XXVI Febbraio,10,11029,Mo-Sa 15:00-20:30,,,,,
 n3165214101,centro sportivo,tempo libero,Topopazzo Climbing House,45.670879,7.683447,007073,Verrès,Loc. Chopine,,11029,,,,,,
@@ -2995,6 +3231,15 @@ n1727885798,luogo di culto,servizi,Chiesa Di Saint Gilles,45.669129,7.691649,007
 n1989591836,macelleria,spesa,Macelleria Dublanc,45.668096,7.692601,007073,Verrès,,,,,,,,,
 n1732694528,medico,salute,ASL - Guardia Medica,45.663552,7.692036,007073,Verrès,Via Amilcare Cretier,7,11029,,,+39 0125 921562,,,
 n1732694601,medico,salute,Centro Medico,45.6656,7.688784,007073,Verrès,,,,,,,,,
+n1730527299,monumento,cultura,,45.665176,7.688287,007073,Verrès,,,,,,,,,
+n2024757021,monumento,cultura,,45.669412,7.686865,007073,Verrès,,,,,,,,,
+n2051523839,monumento,cultura,,45.65973,7.690345,007073,Verrès,,,,,,,,,
+n3679270879,monumento,cultura,,45.663864,7.691671,007073,Verrès,,,,,,,,,
+n3956604769,monumento,cultura,,45.657894,7.696385,007073,Verrès,,,,,,,,,
+n1729496880,monumento,cultura,Cascina Grangia Nuova,45.658972,7.694325,007073,Verrès,,,,,,,,,
+n3371625849,monumento,cultura,Cascina La Murasse,45.667229,7.687234,007073,Verrès,,,,,,,,,
+n3678965614,monumento,cultura,Monumento ai paracadutisti,45.662465,7.69367,007073,Verrès,,,,,,,,,
+n4423804000,monumento,cultura,Monumento al viaggiatore,45.659825,7.690316,007073,Verrès,,,,,,,,,
 n1349226699,municipio,servizi,Municipio di Verrès,45.668708,7.68993,007073,Verrès,Via Caduti Per La Libertà,,11029,,,,,,Q134626137
 n3740528835,ospedale,salute,Clinica Veterinaria di Verrès,45.664253,7.691464,007073,Verrès,Via Amilcare Cretier,16,,,,,,,
 n3383033092,panificio,spesa,Forno Valdostano,45.670419,7.683736,007073,Verrès,,,,,,,,,
@@ -3031,6 +3276,8 @@ n1982613558,banca,servizi,Intesa Sanpaolo,45.702562,7.207834,007074,Villeneuve,P
 n1828806639,bar caffetteria,ristorazione,Café Central,45.702719,7.207824,007074,Villeneuve,Piazza Emile Chanoux,9,11018,,,,,,
 n2315255323,bar caffetteria,ristorazione,Le Barmé,45.701495,7.206812,007074,Villeneuve,,,,,,+39 338 8296454,,,
 n2502775961,bar caffetteria,ristorazione,Pasticceria Dupont,45.702604,7.206995,007074,Villeneuve,Piazza Assunzione,8,11018,,,,,,
+w189184596,castello,cultura,,45.70179,7.210765,007074,Villeneuve,,,,,,,,,
+w365395705,castello,cultura,Castello di Chatel Argent,45.702066,7.211236,007074,Villeneuve,,,,,,,,,Q2971958
 n9255585667,centro sportivo,tempo libero,Centro sportivo '' Oscar Rini'',45.699732,7.200337,007074,Villeneuve,,,,,,,,,
 n14006421904,centro sportivo,tempo libero,Palestra,45.704435,7.218684,007074,Villeneuve,,,,,,,,,
 n9255585668,centro sportivo,tempo libero,Rafting Aventure Park Villeneuve,45.702444,7.217471,007074,Villeneuve,Frazione Chavonne,1,11018,,https://raftingaventure.com/,+39 345 517 9705,,,
@@ -3044,6 +3291,7 @@ w161264861,luogo di culto,servizi,Chiesa dell'Assunta,45.70218,7.207527,007074,V
 w161294786,luogo di culto,servizi,Chiesa di Santa Maria Assunta,45.704694,7.213555,007074,Villeneuve,,,,,,,,,Q3580259
 n12314473713,luogo di culto,servizi,Presentazione della Vergine,45.706364,7.196238,007074,Villeneuve,,,,,,,,,
 n2502779797,medico,salute,Azienda USL Consultorio di Villeneuve,45.700598,7.20564,007074,Villeneuve,,,,,,,,,
+w189184551,monumento,cultura,Madonna Alpini,45.7015,7.209045,007074,Villeneuve,,,,,,,,,
 w161265133,municipio,servizi,Municipio di Villeneuve,45.702763,7.207702,007074,Villeneuve,,,,,https://www.comune.villeneuve.ao.it/,+39 0165 95058,,,Q134623219
 n14007228502,parco,tempo libero,"Parco Giochi, Pic Nic, area verde - Villeneuve",45.703336,7.208989,007074,Villeneuve,,,,,,,,,
 w660755855,parco,tempo libero,Park Chavonne,45.701927,7.218161,007074,Villeneuve,,,,,,,,,

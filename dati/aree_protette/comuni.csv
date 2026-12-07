@@ -3917,7 +3917,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 039011,Fusignano,24.433,0.0,0.0,0.0,0.0,0,
 039012,Lugo,116.72,0.0,0.0,0.0,0.0,0,
 039013,Massa Lombarda,37.403,0.0,0.0,0.0,0.0,0,
-039014,Ravenna,653.085,167.902,25.71,167.822,25.7,4,"Duna Di Porto Corsini | Parco regionale Delta del Po Emilia-Romagna | Pineta di Casalborsetti, Pineta Staggioni, Duna di Porto Corsini | Valli di Comacchio"
+039014,Ravenna,653.085,167.903,25.71,167.822,25.7,4,"Duna Di Porto Corsini | Parco regionale Delta del Po Emilia-Romagna | Pineta di Casalborsetti, Pineta Staggioni, Duna di Porto Corsini | Valli di Comacchio"
 039015,Riolo Terme,44.427,9.809,22.08,9.809,22.08,7,Area Contigua Parco regionale Vena del Gesso Romagnola | Parco regionale Vena del Gesso Romagnola | Vena del Gesso Romagnola | Zona A Parco regionale Vena del Gesso Romagnola | Zona B Parco regionale Vena del Gesso Romagnola | Zona C Parco regionale Vena del Gesso Romagnola
 039016,Russi,46.105,0.0,0.0,0.0,0.0,0,
 039017,Sant'Agata sul Santerno,9.55,0.0,0.0,0.0,0.0,0,
@@ -5963,10 +5963,10 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 074018,Torchiarolo,32.395,0.0,0.0,0.0,0.0,0,
 074019,Torre Santa Susanna,54.788,0.0,0.0,0.0,0.0,0,
 074020,Villa Castelli,34.541,0.027,0.08,0.027,0.08,1,Parco Naturale Regionale Terra delle Gravine
-075002,Alessano,28.4,0.463,1.63,0.463,1.63,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075002,Alessano,28.4,0.939,3.31,0.463,1.63,3,Bosco Serra dei Cianci | Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
 075003,Alezio,16.341,0.0,0.0,0.0,0.0,0,
 075004,Alliste,23.349,0.0,0.0,0.0,0.0,1,Parco Naturale Regionale Litorale di Ugento
-075005,Andrano,15.676,0.955,6.09,0.955,6.09,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075005,Andrano,15.676,0.969,6.18,0.955,6.09,2,Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
 075006,Aradeo,8.342,0.0,0.0,0.0,0.0,0,
 075007,Arnesano,13.484,0.0,0.0,0.0,0.0,0,
 075008,Bagnolo del Salento,6.44,0.0,0.0,0.0,0.0,0,
@@ -5980,23 +5980,23 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 075016,Casarano,37.905,0.032,0.08,0.0,0.0,1,
 075017,Castri di Lecce,12.594,0.0,0.0,0.0,0.0,0,
 075018,Castrignano de' Greci,9.311,0.0,0.0,0.0,0.0,0,
-075019,Castrignano del Capo,20.441,1.778,8.7,1.778,8.7,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075019,Castrignano del Capo,20.441,1.782,8.72,1.778,8.7,2,Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
 075020,Cavallino,22.523,0.0,0.0,0.0,0.0,0,
 075021,Collepasso,12.593,0.0,0.0,0.0,0.0,0,
 075022,Copertino,58.349,0.0,0.0,0.0,0.0,0,
 075023,Corigliano d'Otranto,28.419,0.0,0.0,0.0,0.0,0,
-075024,Corsano,9.042,1.51,16.7,1.51,16.7,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075024,Corsano,9.042,2.183,24.14,1.51,16.7,2,Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
 075025,Cursi,8.483,0.0,0.0,0.0,0.0,0,
 075026,Cutrofiano,55.667,0.0,0.0,0.0,0.0,0,
-075027,Diso,11.42,1.138,9.96,1.138,9.96,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
-075028,Gagliano del Capo,16.415,3.595,21.9,3.595,21.9,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075027,Diso,11.42,1.265,11.08,1.138,9.96,2,Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075028,Gagliano del Capo,16.415,3.862,23.53,3.595,21.9,2,Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
 075029,Galatina,80.963,0.0,0.0,0.0,0.0,0,
 075030,Galatone,46.303,0.0,0.0,0.0,0.0,0,
 075031,Gallipoli,39.932,6.954,17.42,6.954,17.42,2,Isola di Sant'Andrea | Parco Naturale Regionale Isola di Sant'Andrea e Litorale di Punta Pizzo
 075032,Giuggianello,10.386,0.0,0.0,0.0,0.0,0,
 075033,Giurdignano,13.677,0.0,0.0,0.0,0.0,0,
 075034,Guagnano,37.8,0.0,0.0,0.0,0.0,0,
-075035,Lecce,235.817,15.837,6.72,15.793,6.7,3,Parco Archeologico Rudiae | Parco Naturale Regionale Bosco e Paludi di Rauccio | Riserva Naturale Statale Biogenetica San Cataldo
+075035,Lecce,235.817,17.787,7.54,15.793,6.7,5,Aquatina di Frigole | Parco Archeologico Rudiae | Parco Naturale Regionale Bosco e Paludi di Rauccio | Rauccio | Riserva Naturale Statale Biogenetica San Cataldo
 075036,Lequile,35.677,0.0,0.0,0.0,0.0,0,
 075037,Leverano,48.634,0.0,0.0,0.0,0.0,0,
 075038,Lizzanello,25.121,0.0,0.0,0.0,0.0,0,
@@ -6004,7 +6004,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 075040,Martano,21.926,0.0,0.0,0.0,0.0,0,
 075041,Martignano,6.49,0.0,0.0,0.0,0.0,0,
 075042,Matino,26.475,0.0,0.0,0.0,0.0,0,
-075043,Melendugno,90.997,0.0,0.0,0.0,0.0,0,
+075043,Melendugno,90.997,0.56,0.62,0.0,0.0,1,Torre dell'Orso
 075044,Melissano,12.687,0.0,0.0,0.0,0.0,0,
 075045,Melpignano,10.561,0.0,0.0,0.0,0.0,0,
 075046,Miggiano,7.897,0.0,0.0,0.0,0.0,0,
@@ -6013,18 +6013,18 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 075049,Montesano Salentino,8.475,0.0,0.0,0.0,0.0,0,
 075050,Morciano di Leuca,13.42,0.0,0.0,0.0,0.0,0,
 075051,Muro Leccese,16.293,0.0,0.0,0.0,0.0,0,
-075052,Nardò,190.807,11.058,5.8,11.058,5.8,1,Parco Naturale Regionale di Porto Selvaggio e Palude del Capitano
+075052,Nardò,190.807,11.129,5.83,11.058,5.8,2,Parco Naturale Regionale di Porto Selvaggio e Palude del Capitano | Torre Uluzzo
 075053,Neviano,16.233,0.0,0.0,0.0,0.0,0,
 075054,Nociglia,10.704,0.0,0.0,0.0,0.0,0,
 075055,Novoli,17.827,0.0,0.0,0.0,0.0,0,
-075056,Ortelle,10.046,0.257,2.56,0.257,2.56,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
-075057,Otranto,75.622,9.931,13.13,9.931,13.13,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075056,Ortelle,10.046,0.257,2.56,0.257,2.56,2,Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075057,Otranto,75.622,10.071,13.32,9.931,13.13,2,Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
 075058,Palmariggi,9.146,0.0,0.0,0.0,0.0,0,
 075059,Parabita,20.767,0.0,0.0,0.0,0.0,0,
 075060,Patù,8.697,0.0,0.0,0.0,0.0,0,
 075061,Poggiardo,19.73,0.0,0.0,0.0,0.0,0,
 075063,Racale,23.924,0.0,0.0,0.0,0.0,0,
-075064,Ruffano,38.857,0.0,0.0,0.0,0.0,0,
+075064,Ruffano,38.857,0.001,0.0,0.0,0.0,1,Bosco di Cardigliano
 075065,Salice Salentino,58.602,0.0,0.0,0.0,0.0,0,
 075066,Salve,32.194,0.005,0.02,0.005,0.02,1,Parco Naturale Regionale Litorale di Ugento
 075067,Sanarica,12.697,0.0,0.0,0.0,0.0,0,
@@ -6032,12 +6032,12 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 075069,San Donato di Lecce,21.311,0.0,0.0,0.0,0.0,0,
 075070,Sannicola,27.695,0.0,0.0,0.0,0.0,0,
 075071,San Pietro in Lama,8.007,0.0,0.0,0.0,0.0,0,
-075072,Santa Cesarea Terme,26.579,5.183,19.5,5.183,19.5,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075072,Santa Cesarea Terme,26.579,5.976,22.49,5.183,19.5,2,Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
 075073,Scorrano,34.97,0.0,0.0,0.0,0.0,0,
 075074,Seclì,8.821,0.0,0.0,0.0,0.0,0,
 075075,Sogliano Cavour,5.257,0.0,0.0,0.0,0.0,0,
 075076,Soleto,30.181,0.0,0.0,0.0,0.0,0,
-075077,Specchia,24.685,0.0,0.0,0.0,0.0,0,
+075077,Specchia,24.685,0.734,2.97,0.0,0.0,3,Bosco Chiuso di Presicce | Bosco Serra dei Cianci | Bosco di Cardigliano
 075078,Spongano,12.503,0.0,0.0,0.0,0.0,0,
 075079,Squinzano,30.896,0.0,0.0,0.0,0.0,0,
 075080,Sternatia,16.421,0.0,0.0,0.0,0.0,0,
@@ -6046,9 +6046,9 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 075083,Surbo,20.492,0.0,0.0,0.0,0.0,0,
 075084,Taurisano,23.516,0.0,0.0,0.0,0.0,0,
 075085,Taviano,21.904,0.0,0.0,0.0,0.0,0,
-075086,Tiggiano,7.475,0.572,7.65,0.572,7.65,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075086,Tiggiano,7.475,0.572,7.65,0.572,7.65,2,Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
 075087,Trepuzzi,23.262,0.147,0.63,0.147,0.63,2,Parco Naturale Regionale Bosco e Paludi di Rauccio
-075088,Tricase,42.321,3.731,8.82,3.731,8.82,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075088,Tricase,42.321,3.891,9.19,3.731,8.82,4,Boschetto di Tricase | Bosco Guarini | Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
 075089,Tuglie,8.37,0.0,0.0,0.0,0.0,0,
 075090,Ugento,98.412,16.141,16.4,16.141,16.4,2,Parco Naturale Regionale Litorale di Ugento | Scoglio Pazzi
 075091,Uggiano la Chiesa,14.7,0.044,0.3,0.044,0.3,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
@@ -6056,7 +6056,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 075093,Vernole,60.344,3.705,6.14,3.705,6.14,2,Riserva Naturale Statale Biogenetica San Cataldo | Riserva Naturale Statale di Popolamento Animale Le Cesine
 075094,Zollino,9.665,0.0,0.0,0.0,0.0,0,
 075095,San Cassiano,8.892,0.0,0.0,0.0,0.0,0,
-075096,Castro,4.305,1.754,40.75,1.754,40.75,1,Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
+075096,Castro,4.305,1.807,41.99,1.754,40.75,2,Costa Otranto - Santa Maria di Leuca | Parco Naturale Regionale Costa Otranto - Santa Maria di Leuca e Bosco di Tricase
 075097,Porto Cesareo,34.312,0.225,0.66,0.225,0.66,1,Riserve del Litorale Tarantino Orientale
 075098,Presicce-Acquarica,43.031,0.055,0.13,0.055,0.13,1,Parco Naturale Regionale Litorale di Ugento
 076001,Abriola,96.376,58.953,61.17,58.953,61.17,1,Parco Nazionale dell'Appennino Lucano-Val d'Agri-Lagonegrese
@@ -7124,7 +7124,7 @@ codice_istat,comune,area_comune_km2,area_protetta_km2,pct_protetta,area_parchi_r
 097038,Garlate,3.729,1.796,48.18,1.796,48.18,1,Parco Adda Nord
 097039,Imbersago,3.227,1.947,60.34,1.947,60.34,1,Parco Adda Nord
 097040,Introbio,26.108,0.367,1.41,0.367,1.41,2,Parco delle Orobie Bergamasche | Parco delle Orobie Valtellinesi
-097042,Lecco,45.118,8.247,18.28,2.967,6.58,3,Grigna Meridionale | Grigne | Parco Adda Nord
+097042,Lecco,45.118,8.246,18.28,2.967,6.58,3,Grigna Meridionale | Grigne | Parco Adda Nord
 097043,Lierna,11.303,6.891,60.97,0.026,0.23,3,Grigna Settentrionale | Grigne | Parco Regionale della Grigna Settentrionale
 097044,Lomagna,4.14,0.067,1.61,0.067,1.61,1,Parco Agricolo Nord Est
 097045,Malgrate,1.831,0.233,12.73,0.233,12.73,2,Parco Adda Nord | Parco naturale del Monte Barro
