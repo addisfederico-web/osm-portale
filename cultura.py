@@ -100,13 +100,13 @@ def numero(v: str) -> float | None:
 
 
 def comuni_per_nome() -> dict:
-    """nome normalizzato -> lista di (codice_istat, comune, nome provincia normalizzato, sigla).
+    """nome normalizzato -> lista di (codice_istat, comune, provincia normalizzata, codice regione, regione normalizzata).
     Elenco dei comuni Istat già normalizzato in istat-portale."""
     r = S.get(COMUNI_ISTAT, timeout=300)
     r.raise_for_status()
     idx: dict[str, list] = {}
     for x in csv.DictReader(io.StringIO(r.content.decode("utf-8"))):
-        voce = (x["codice_istat"], x["comune"], norm(x["provincia"]), x["sigla_provincia"])
+        voce = (x["codice_istat"], x["comune"], norm(x["provincia"]), x["codice_regione"], norm(x["regione"]))
         for n in {x["comune_completo"], x["comune"], x["comune_altra_lingua"]}:
             for parte in n.split("/") + [n]:
                 if parte.strip():
@@ -140,12 +140,14 @@ def main() -> int:
         for i in albero.query(p):
             if geoms[i].covers(p):
                 cod, nome = info[i][:2]
-                cand = {c[0] for c in per_nome.get(norm(nome), [])}
+                cand = {c[0] for c in per_nome.get(norm(nome), []) if c[3] == info[i][2]}
                 return (cand.pop(), nome) if len(cand) == 1 else (cod, nome)
         return None
 
-    def comune_da_nome(citta, prov):
+    def comune_da_nome(citta, prov, reg):
         cand = per_nome.get(norm(citta), [])
+        if len(cand) > 1 and reg:
+            cand = [c for c in cand if norm(reg).startswith(c[4][:6])] or cand
         if len(cand) > 1 and prov:
             cand = [c for c in cand if c[2] == norm(prov) or norm(prov).startswith(c[2]) or c[2].startswith(norm(prov))] or cand
         return cand[0][:2] if len(cand) == 1 else None
@@ -161,7 +163,7 @@ def main() -> int:
             lat = lon = None
         # il comune dell'indirizzo è più affidabile delle coordinate (spesso approssimate):
         # le coordinate servono per i comuni non più esistenti (fusioni) o non riconosciuti
-        com_nome = comune_da_nome(citta, prov)
+        com_nome = comune_da_nome(citta, prov, reg)
         com_punto = comune_da_punto(lon, lat) if lat is not None else None
         nota = ""
         if com_nome:
