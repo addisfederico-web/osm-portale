@@ -5,8 +5,9 @@ e giardini storici, archivi e biblioteche statali, con indirizzo, coordinate e c
 Fonte: MiC, banca dati DBUnico 2.0 "Luoghi della cultura" (statali e non statali), pubblicata come
 Linked Open Data sull'endpoint SPARQL di dati.beniculturali.it (grafo mibact/luoghi), licenza CC BY 4.0.
 
-Il comune (codice Istat) si assegna dalle coordinate con i confini Istat; per i luoghi senza
-coordinate dal nome del comune e dalla provincia dell'indirizzo.
+Il comune (codice Istat) si assegna dal comune e dalla provincia dell'indirizzo; quando il comune
+dell'indirizzo non esiste più (fusioni) o non si riconosce, dalle coordinate con i confini Istat.
+Se le coordinate cadono in un altro comune lo dice la colonna `nota` (coordinate della fonte da verificare).
 
 Uscite:
   dati/cultura/luoghi_cultura.csv   un luogo per riga
@@ -107,7 +108,7 @@ def comuni_per_nome() -> dict:
     for x in csv.DictReader(io.StringIO(r.content.decode("utf-8"))):
         voce = (x["codice_istat"], x["comune"], norm(x["provincia"]), x["sigla_provincia"])
         for n in {x["comune_completo"], x["comune"], x["comune_altra_lingua"]}:
-            for parte in n.split("/"):
+            for parte in n.split("/") + [n]:
                 if parte.strip():
                     idx.setdefault(norm(parte), [])
                     if voce not in idx[norm(parte)]:
@@ -152,22 +153,32 @@ def main() -> int:
         lat, lon = numero(r["lat"]), numero(r["lon"])
         if lat is not None and lon is not None and not (35 <= lat <= 48 and 6 <= lon <= 19) and (35 <= lon <= 48 and 6 <= lat <= 19):
             lat, lon = lon, lat  # coordinate invertite nella fonte
-        com = None
-        if lat is not None and lon is not None and 35 <= lat <= 48 and 6 <= lon <= 19:
-            com = comune_da_punto(lon, lat)
-            if com:
-                metodo["coordinate"] += 1
-        else:
+        if lat is None or lon is None or not (35 <= lat <= 48 and 6 <= lon <= 19):
             lat = lon = None
-        if com is None:
-            com = comune_da_nome(citta, prov)
-            metodo["nome del comune" if com else "non assegnato"] += 1
+        # il comune dell'indirizzo è più affidabile delle coordinate (spesso approssimate):
+        # le coordinate servono per i comuni non più esistenti (fusioni) o non riconosciuti
+        com_nome = comune_da_nome(citta, prov)
+        com_punto = comune_da_punto(lon, lat) if lat is not None else None
+        nota = ""
+        if com_nome:
+            com = com_nome
+            metodo["indirizzo"] += 1
+            if com_punto and com_punto[0] != com_nome[0]:
+                nota = f"coordinate nel comune di {com_punto[1]}"
+        elif com_punto:
+            com = com_punto
+            metodo["coordinate"] += 1
+            nota = "comune dell'indirizzo non trovato tra quelli attuali, assegnato dalle coordinate"
+        else:
+            com = None
+            metodo["non assegnato"] += 1
         cod, nome_com = com if com else ("", "")
         tipo = r["tipo"].strip()
         out.append([r["id"].strip(), r["nome"].strip(), tipo, r["indirizzo"].strip(), r["cap"].strip(),
                     citta, prov, reg, cod, nome_com,
                     f"{lat:.6f}" if lat is not None else "", f"{lon:.6f}" if lon is not None else "",
-                    r["sito"].strip(), r["telefono"].strip(), r["email"].strip(), r["s"]])
+                    r["sito"].strip(), r["telefono"].strip(), re.sub(r"^mailto:", "", r["email"].strip(), flags=re.I),
+                    nota, r["s"]])
         if cod:
             conteggi[(cod, nome_com, tipo)] += 1
     out.sort(key=lambda x: (x[8], x[1]))
@@ -181,7 +192,7 @@ def main() -> int:
     with (OUT / "luoghi_cultura.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["id_mic", "nome", "tipo", "indirizzo", "cap", "comune_fonte", "provincia_fonte", "regione_fonte",
-                    "codice_istat", "comune", "lat", "lon", "sito", "telefono", "email", "uri"])
+                    "codice_istat", "comune", "lat", "lon", "sito", "telefono", "email", "nota", "uri"])
         w.writerows(out)
     with (OUT / "comuni.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
