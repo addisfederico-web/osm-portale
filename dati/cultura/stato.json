@@ -1,11 +1,11 @@
 {
  "luoghi": 6721,
  "comune_assegnato": {
-  "indirizzo": 6604,
-  "coordinate": 96,
+  "indirizzo": 6605,
+  "coordinate": 95,
   "non assegnato": 21
  },
- "sha256": "2e7caf1a8c144298cfa56a04c57e58c4a7a4ce05c36080aeedd849a86cb60221",
+ "sha256": "b3d9b3d22c7e4cfec12ec330a95d19d838969ffe4d65ef71aed92df8f9b61071",
  "fonte": "https://dati.beniculturali.it/sparql grafo http://dati.beniculturali.it/mibact/luoghi",
  "aggiornato": "2026-12-07"
 }

@@ -3399,6 +3399,7 @@ codice_istat,comune,tipo,numero
 090078,Villanova Monteleone,Parco Archeologico,1
 090082,Viddalba,"Museo, Galleria e/o raccolta",1
 090089,Stintino,"Museo, Galleria e/o raccolta",1
+090092,San Teodoro,"Museo, Galleria e/o raccolta",1
 091001,Aritzo,"Museo, Galleria e/o raccolta",2
 091003,Atzara,"Museo, Galleria e/o raccolta",1
 091007,Belvì,Altro,1
@@ -3769,4 +3770,3 @@ codice_istat,comune,tipo,numero
 111104,Villasalto,"Museo, Galleria e/o raccolta",1
 111105,Villasimius,Architettura Fortificata,1
 111105,Villasimius,"Museo, Galleria e/o raccolta",1
-113021,San Teodoro,"Museo, Galleria e/o raccolta",1
