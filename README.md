@@ -11,7 +11,7 @@ Punti di interesse e località da OpenStreetMap, assegnati al comune Istat, aggi
 | `dati/riepilogo_comuni.csv` | Numero di punti per comune e categoria |
 | `categorie.csv` | Categorie estratte (tag OSM → categoria e gruppo). Per aggiungerne una basta una riga. |
 
-Gruppi: istruzione, salute, spesa, ristorazione, servizi, tempo libero, trasporti. Le fermate degli autobus non sono qui: sono nel repo dei dati GTFS, con le frequenze.
+Gruppi: istruzione, salute, spesa, ristorazione, servizi, tempo libero, trasporti, cultura (musei, gallerie d'arte, aree archeologiche, castelli, monumenti). Le fermate degli autobus non sono qui: sono nel repo dei dati GTFS, con le frequenze.
 
 ## Aggiornamento
 
@@ -37,3 +37,17 @@ Per chi compra terreni o ristruttura: in area protetta valgono vincoli edilizi e
 | `dati/infrastrutture/comuni.csv` | Per ogni comune: km di linee ad alta tensione, tensione massima, numero di antenne |
 
 Per chi compra: la distanza da elettrodotti e ripetitori è una delle domande più frequenti. Fonte: OpenStreetMap (ODbL); la mappatura delle antenne in OSM non è completa.
+
+## Luoghi della cultura (Ministero della Cultura)
+
+| File | Contenuto |
+|---|---|
+| `dati/cultura/luoghi_cultura.csv` | Musei, gallerie e raccolte, aree e parchi archeologici, monumenti, ville e palazzi storici, architetture fortificate, chiese, parchi e giardini storici, archivi e biblioteche statali: `id_mic, nome, tipo, indirizzo, cap, comune_fonte, provincia_fonte, regione_fonte, codice_istat, comune, lat, lon, sito, telefono, email, nota, uri` |
+| `dati/cultura/comuni.csv` | Numero di luoghi per comune e tipo |
+| `dati/cultura/stato.json` | Numero di luoghi, come è stato assegnato il comune, data |
+
+Sono le schede ufficiali dei luoghi della cultura statali e non statali (circa 6.700) della banca dati DBUnico 2.0 del Ministero, lette dall'endpoint SPARQL di dati.beniculturali.it. Completano i punti di interesse OpenStreetMap del gruppo cultura con dati verificati, contatti e tipo di luogo.
+
+Il comune si prende dall'indirizzo della scheda; se quel comune non esiste più (fusioni) o non si riconosce, dalle coordinate con i confini Istat. Quando le coordinate della scheda cadono in un altro comune la colonna `nota` lo segnala: in quei casi le coordinate della fonte sono da verificare. Una ventina di schede, senza coordinate e con un comune soppresso, restano senza codice Istat.
+
+Il workflow `cultura.yml` gira ogni lunedì e riscrive i file solo se qualcosa è cambiato. Fonte: Ministero della Cultura, DBUnico 2.0 - Luoghi della cultura, licenza CC BY 4.0.
