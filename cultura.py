@@ -25,6 +25,7 @@ import sys
 import time
 import unicodedata
 from collections import Counter
+import os
 from datetime import date
 from pathlib import Path
 
@@ -36,6 +37,8 @@ OUT = Path("dati") / "cultura"
 STATO = OUT / "stato.json"
 COMUNI_ISTAT = "https://raw.githubusercontent.com/addisfederico-web/istat-portale/main/dati/comuni/comuni_italiani.csv"
 BLOCCO = 1000
+GIORNI_TRA_AGGIORNAMENTI = 7  # si controlla ogni giorno, ma si scarica al massimo una volta a settimana
+GIORNI_MASSIMI_SENZA_FONTE = 21  # oltre, una fonte che non risponde diventa un errore da guardare
 
 QUERY = """
 PREFIX cis: <http://dati.beniculturali.it/cis/>
@@ -116,16 +119,40 @@ def comuni_per_nome() -> dict:
     return idx
 
 
+def giorni_da(stato: dict, chiave: str) -> int | None:
+    try:
+        return (date.today() - date.fromisoformat(stato[chiave])).days
+    except (KeyError, ValueError, TypeError):
+        return None
+
+
 def main() -> int:
+    stato = json.loads(STATO.read_text(encoding="utf-8")) if STATO.exists() else {}
+    # "controllato": ultima lettura riuscita della fonte (anche senza cambiamenti); prima esisteva solo "aggiornato"
+    ultimo = giorni_da(stato, "controllato")
+    if ultimo is None:
+        ultimo = giorni_da(stato, "aggiornato")
+    if ultimo is not None and ultimo < GIORNI_TRA_AGGIORNAMENTI and os.environ.get("FORZA") != "1":
+        print(f"luoghi della cultura: controllati {ultimo} giorni fa, prossimo controllo tra "
+              f"{GIORNI_TRA_AGGIORNAMENTI - ultimo} giorni")
+        return 0
     righe: list[dict] = []
     offset = 0
-    while True:
-        blocco = interroga(QUERY % (GRAFO, BLOCCO, offset))
-        righe += blocco
-        print(f"  {len(righe)} luoghi letti", flush=True)
-        if len(blocco) < BLOCCO:
-            break
-        offset += BLOCCO
+    try:
+        while True:
+            blocco = interroga(QUERY % (GRAFO, BLOCCO, offset))
+            righe += blocco
+            print(f"  {len(righe)} luoghi letti", flush=True)
+            if len(blocco) < BLOCCO:
+                break
+            offset += BLOCCO
+    except RuntimeError as e:
+        # server del MiC giù (502): i dati restano quelli attuali e si riprova al run di domani
+        if ultimo is not None and ultimo <= GIORNI_MASSIMI_SENZA_FONTE:
+            print(f"::warning::{e}: dati invariati, si riprova domani (ultima lettura riuscita {ultimo} giorni fa)")
+            return 0
+        print(f"::error::{e} da oltre {GIORNI_MASSIMI_SENZA_FONTE} giorni")
+        return 1
     if len(righe) < 1000:
         print(f"solo {len(righe)} luoghi: risposta incompleta, non sovrascrivo")
         return 1
@@ -189,9 +216,10 @@ def main() -> int:
             conteggi[(cod, nome_com, tipo)] += 1
     out.sort(key=lambda x: (x[8], x[1]))
     impronta = hashlib.sha256(repr(out).encode()).hexdigest()
-    stato = json.loads(STATO.read_text(encoding="utf-8")) if STATO.exists() else {}
     print(f"comune assegnato: {dict(metodo)}")
     if stato.get("sha256") == impronta:
+        stato["controllato"] = str(date.today())
+        STATO.write_text(json.dumps(stato, indent=1, ensure_ascii=False), encoding="utf-8")
         print("luoghi della cultura: invariati")
         return 0
     OUT.mkdir(parents=True, exist_ok=True)
@@ -205,7 +233,8 @@ def main() -> int:
         w.writerow(["codice_istat", "comune", "tipo", "numero"])
         w.writerows(sorted([*k, v] for k, v in conteggi.items()))
     STATO.write_text(json.dumps({"luoghi": len(out), "comune_assegnato": dict(metodo), "sha256": impronta,
-                                 "fonte": f"{SPARQL} grafo {GRAFO}", "aggiornato": str(date.today())},
+                                 "fonte": f"{SPARQL} grafo {GRAFO}", "aggiornato": str(date.today()),
+                                 "controllato": str(date.today())},
                                 indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"luoghi della cultura: {len(out)}, tipi: {Counter(x[2] for x in out).most_common()}")
     return 0

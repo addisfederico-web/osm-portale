@@ -1,9 +1,12 @@
 name: Aggiorna luoghi della cultura (MiC)
 
-# Ogni lunedì: musei, aree archeologiche, monumenti e altri luoghi della cultura dal DBUnico 2.0 del Ministero della Cultura
+# Musei, aree archeologiche, monumenti e altri luoghi della cultura dal DBUnico 2.0 del Ministero della Cultura.
+# Controllo ogni giorno, ma i dati si scaricano al massimo una volta a settimana: se il server del MiC è giù
+# (502) i dati restano invariati e si riprova il giorno dopo, invece di aspettare il lunedì successivo.
+# Avvio a mano: scarica subito, anche se l'ultimo controllo è recente.
 on:
   schedule:
-    - cron: "29 5 * * 1"
+    - cron: "29 5 * * *"
   workflow_dispatch:
 
 permissions:
@@ -31,6 +34,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Scarica ed elabora
+        env:
+          FORZA: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
         run: python cultura.py
 
       - name: Salva i dati
