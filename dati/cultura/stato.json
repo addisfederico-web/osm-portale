@@ -5,7 +5,8 @@
   "coordinate": 95,
   "non assegnato": 21
  },
- "sha256": "b3d9b3d22c7e4cfec12ec330a95d19d838969ffe4d65ef71aed92df8f9b61071",
+ "sha256": "58c22eb62e7708b030f6e33e93bccfa2003ddd327bf3644fb1c808ad61f144ec",
  "fonte": "https://dati.beniculturali.it/sparql grafo http://dati.beniculturali.it/mibact/luoghi",
- "aggiornato": "2026-12-07"
+ "aggiornato": "2026-12-15",
+ "controllato": "2026-12-15"
 }
